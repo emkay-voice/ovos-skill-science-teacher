@@ -1,0 +1,7 @@
+# Halving (grade 9), half-lives in years (grade 10).
+- id: halvings
+  grade: g9
+  params: {forms: [halvings]}
+- id: years
+  grade: g10
+  params: {forms: [halvings, years]}

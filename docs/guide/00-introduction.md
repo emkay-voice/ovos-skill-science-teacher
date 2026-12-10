@@ -37,9 +37,17 @@ So far it has:
   triangle.
 - **Magnets** – from 2nd grade: what a magnet pulls on, the poles and the
   compass.
-- **Seven experiments at home** – the jumping pepper, the lid and the paper,
-  the kitchen scale, the red cabbage, the fridge magnet, the cup upside down
-  and ice cubes with salt – each as *guess → do → see → explain*.
+- **Waves and sound** – how far away the lightning is, and v = f · λ.
+- **Speed** – how fast, how long and how far with the s-v-t triangle, and
+  kilometres per hour into metres per second.
+- **Levers and the seesaw** – from 4th grade: where to sit, and the
+  crowbar's force.
+- **Forces and Newton's law** – F = m · a, and a falling stone.
+- **Half-life** – from 9th grade: halving again and again.
+- **Ten experiments at home** – the jumping pepper, the lid and the paper,
+  the kitchen scale, the red cabbage, the fridge magnet, the cup upside down,
+  ice cubes with salt, the rainbow in a glass, the ruler seesaw and the book
+  on a towel – each as *guess → do → see → explain*.
 
 Every idea is explained at three levels, with a picture in your head (current
 as water in a pipe), and **"explain it simpler"** and **"more technical"**

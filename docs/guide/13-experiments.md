@@ -1,6 +1,6 @@
 # The experiments
 
-7 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
+10 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
 
 The guess is never wrong: whatever the child guessed, the teacher says what happened and why, and "you thought something else – that's what experiments are for".
 
@@ -157,3 +157,69 @@ The guess is never wrong: whatever the child guessed, the teacher says what happ
 - *Simple:* Salt makes ice melt at a lower temperature. So the ice with salt melts, even though it's just as cold. That's why salt is put on the roads in winter!
 - *Normal:* Pure water freezes at 0 degrees. When salt dissolves in the water on the ice's surface, the freezing point goes down – salt water can be several degrees below 0 without freezing. So the ice with salt melts, even though the temperature is the same. That's why roads are salted when it freezes.
 - *Technical:* The salt dissolves in the thin film of water on the ice and lowers the freezing point – a colligative property that depends on the number of dissolved particles, not on which they are. Sodium chloride gives two ions per formula unit and can lower the freezing point to about minus 21 degrees. As the ice melts it takes latent heat from around it, so the mixture gets colder than 0 degrees – that's how ice cream was made with ice and salt before there were freezers.
+
+## The rainbow in a glass
+
+*Now we're going to see if we can make a rainbow in the kitchen!*
+
+**Grade:** grade 5 · **About:** Light · **Grown-up:** ask first
+
+**You need:** three glasses, water from the tap, a white piece of paper, a sunny window – or a torch.
+
+**Guess.** You'll put a glass of water in the sun with a white paper next to it. What do you think shows up on the paper: colours, just white light, or nothing?
+
+1. Fill the glass right up with water from the tap. Tell me when it's full.
+2. Put the glass on the windowsill where the sun shines in, and lay the paper on the floor or the table below it. Tell me when you're ready.
+3. Move the paper around a bit until you find the light that has gone through the glass. Look closely! Tell me when you've seen it.
+
+**See.** What did you see on the paper? Colours, just white light, or nothing? – What usually happens is that a little rainbow shows up on the paper: red at one side and violet at the other. If there's no sun, try a torch in a dark room.
+
+**Explain** (at the learner's level):
+
+- *Simple:* White light is all the colours of the rainbow mixed together. When the light goes through the water, the colours bend a little differently – so they split up. It's the same thing that happens in raindrops when you see a rainbow!
+- *Normal:* Light bends when it goes from air into water and out again – that's called refraction. White light is made of all the colours, and each colour bends a tiny bit differently: violet the most and red the least. So the glass spreads the colours out on the paper. A rainbow in the sky is the same, just in millions of raindrops.
+- *Technical:* Water's refractive index depends on the wavelength – that's called dispersion. Shorter wavelengths like violet (about 400 nanometres) are refracted more than long ones like red (about 700 nanometres), so the white light is spread into a spectrum. In a raindrop the light is refracted in, reflected off the back and refracted out again, and the red bow is seen about 42 degrees from the point straight opposite the sun.
+
+## The ruler seesaw
+
+*Now we're going to build a seesaw from a ruler and see how it balances!*
+
+**Grade:** grade 4 · **About:** The lever · **Grown-up:** ask first
+
+**You need:** a ruler, a pencil, three coins that are the same.
+
+**Guess.** There are two coins on one side of the seesaw. Where do you think one coin has to go on the other side to balance it: closer to the middle, further out, or just as far out?
+
+1. Lay the pencil on the table and the ruler on top, so it tips on the pencil in the middle. Tell me when it's balanced.
+2. Put two coins on top of each other five centimetres from the middle on one side. Tell me when you've done it.
+3. Now put the last coin on the other side, and move it until the ruler balances again. Tell me when you've found the place.
+
+**See.** Where was the one coin when the ruler balanced? Closer to the middle, further out, or just as far out? – What usually happens is that the one coin has to be twice as far out – about ten centimetres from the middle.
+
+**Explain** (at the learner's level):
+
+- *Simple:* Two coins are twice as heavy as one. So the one coin has to sit twice as far out to press just as much. That's why a dad sits closer to the middle of the seesaw than his child!
+- *Normal:* A seesaw balances when weight times distance is the same on both sides. Two coins times five centimetres is the same as one coin times ten centimetres. That's the law of the lever – and it's why a long arm makes it easy to lift heavy things with a crowbar.
+- *Technical:* Each weight gives a moment about the pivot: force times arm. The ruler is in equilibrium when the moments add up to zero, so F₁ · a₁ = F₂ · a₂. With two coins at 5 centimetres and one at 10 centimetres the moments are equal. The same principle gives the mechanical advantage in scissors, a wheelbarrow and a door handle.
+
+## The book and the towel
+
+*Now we're going to feel friction – the force that slows down things that slide!*
+
+**Grade:** grade 4 · **About:** Friction · **Grown-up:** ask first
+
+**You need:** a book, a tea towel or a towel.
+
+**Guess.** You'll push a book with one finger, first on the table and then on a towel. Where do you think it's hardest: on the table, on the towel, or just as hard?
+
+1. Put the book on the table and push it slowly across the table with one finger. Feel how hard you have to push. Tell me when you've tried.
+2. Lay the towel flat on the table and put the book on top. Tell me when you're ready.
+3. Now push the book across the towel with one finger in the same way. Tell me when you've tried.
+
+**See.** Where was it hardest? On the table, on the towel, or just as hard? – What usually happens is that it's harder to push the book on the towel than on the smooth table.
+
+**Explain** (at the learner's level):
+
+- *Simple:* The towel is rough with lots of little threads that grab the book. The smooth table doesn't grab as much. What slows it down is called friction – and it's why you can walk without slipping!
+- *Normal:* Friction is a force that works against two surfaces sliding over each other. Rough surfaces have lots of little bumps that catch on each other, so the friction is bigger. Without friction we couldn't walk, cycle or hold a cup – and with too much friction things wear out and get hot.
+- *Technical:* The friction force is roughly proportional to the force pressing the surfaces together: F = μ · N, where μ is the coefficient of friction. It depends on the two materials and is bigger for cloth against paper than for a smooth table against paper. Static friction is bigger than sliding friction, so it takes the most force to get the book moving. The energy becomes heat in the surfaces.

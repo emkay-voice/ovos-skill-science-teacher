@@ -385,3 +385,20 @@ def test_forces_answers():
     assert by["pressure"].problem_for({"f": 600, "a": 2}).answer == 300
     assert by["pressure"].problem_for({"h": 30}).answer == 3
     assert by["magnetism"].problem_for({"material_m": "copper_wire"}).answer == "not_attracted"
+
+
+@pytest.mark.parametrize("lang,said,engine,data", [
+    ("da-DK", "hvor langt væk er lynet, hvis tordenen kommer efter 6 sekunder", "thunder", {"t": 6}),
+    ("en-US", "how far away is the lightning if the thunder comes after 9 seconds", "thunder", {"t": 9}),
+    ("da-DK", "hvad er farten, hvis man kører 120 kilometer på 2 timer", "motion", {"s": 120, "t": 2}),
+    ("en-US", "how long does it take to drive 90 kilometres at 60 kilometres per hour", "motion", {"s": 90, "v": 60}),
+    ("da-DK", "hvor mange meter i sekundet er 72 kilometer i timen", "motion", {"kmh": 72}),
+    ("en-US", "what is the force when 2 kilograms speeds up by 3 metres per second squared", "newton",
+     {"m": 2, "a": 3}),
+    ("da-DK", "hvor hurtigt falder en sten efter 3 sekunder", "newton", {"t": 3, "fall": "speed"}),
+])
+def test_motion_homework(lang, said, engine, data):
+    found = getattr(homework, engine)(said, lang, voc(lang))
+    assert found == data
+    eid = {"thunder": "waves"}.get(engine, engine)
+    assert next(e for e in ENGINES if e.id == eid).problem_for(found) is not None

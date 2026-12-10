@@ -98,7 +98,10 @@ class ScienceTeacherSkill(TeacherSkill):
                           ("temperature", lambda u: homework.temperature(u, self.lang, self._phrases())),
                           ("energy", lambda u: homework.energy(u, self.lang, self._phrases())),
                           ("pressure", lambda u: homework.pressure(u, self.lang, self._phrases())),
-                          ("magnetism", lambda u: homework.magnetic(u, self._phrases(), list(load("magnetic"))))):
+                          ("magnetism", lambda u: homework.magnetic(u, self._phrases(), list(load("magnetic")))),
+                          ("waves", lambda u: homework.thunder(u, self.lang, self._phrases())),
+                          ("motion", lambda u: homework.motion(u, self.lang, self._phrases())),
+                          ("newton", lambda u: homework.newton(u, self.lang, self._phrases()))):
             found = find(utterance)
             p = self.engines[eid].problem_for(found) if found else None
             if p:

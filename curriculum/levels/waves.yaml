@@ -1,0 +1,14 @@
+# How far away the lightning is (grade 5), the speed of a wave (grade 8),
+# wavelength and frequency of sound (grade 9).
+- id: thunder
+  grade: g5
+  params: {forms: [thunder]}
+- id: wave_speed
+  grade: g8
+  params: {forms: [speed]}
+- id: sound
+  grade: g9
+  params: {forms: [wavelength, frequency]}
+- id: everything
+  grade: a
+  params: {forms: [thunder, speed, wavelength, frequency], units: true}

@@ -11,6 +11,9 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 4
 
+- levers and the seesaw (seesaw)
+- *Do the experiment with the ruler seesaw: say "let's do the experiment with the ruler".*
+- *Do the experiment with the book and the towel: say "let's do the experiment with the book".*
 - magnets (poles)
 - *Do the experiment with the cup upside down: say "let's do the experiment with the cup".*
 - weight on other worlds (moon)
@@ -18,6 +21,9 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 5
 
+- waves and sound (thunder)
+- speed and motion (speed)
+- *Do the experiment with the rainbow in a glass: say "let's do the experiment with the rainbow".*
 - magnets (compass)
 - *Do the experiment with the ice cubes: say "let's do the experiment with the ice cubes".*
 - float or sink (what floats)
@@ -27,12 +33,15 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 6
 
+- speed and motion (time and distance)
 - the periodic table (first names), the periodic table (metals and gases)
 - the pH scale (in the kitchen)
 - weight on other worlds (giants), weight on other worlds (every world)
 
 ## Grade 7
 
+- levers and the seesaw (where to sit)
+- speed and motion (all three)
 - temperature (kelvin), temperature (both ways)
 - pressure (under water)
 - the periodic table (protons), the periodic table (symbols)
@@ -43,6 +52,10 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 8
 
+- waves and sound (wave speed)
+- speed and motion (metres per second)
+- levers and the seesaw (crowbar)
+- forces and Newton's law (force)
 - temperature (fahrenheit)
 - energy and kilowatt-hours (kilowatt hours)
 - pressure (with the air)
@@ -53,6 +66,10 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 9
 
+- waves and sound (sound)
+- forces and Newton's law (acceleration)
+- forces and Newton's law (falling)
+- radioactivity and half-life (halvings)
 - temperature (fahrenheit both)
 - energy and kilowatt-hours (minutes), energy and kilowatt-hours (with units)
 - pressure (force and area)
@@ -63,10 +80,12 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 10
 
+- radioactivity and half-life (years)
 - Ohm's law (milliamperes)
 
 ## Adult
 
+- waves and sound (everything), speed and motion (everything), levers and the seesaw (everything), forces and Newton's law (everything)
 - temperature (everything), energy and kilowatt-hours (joules), pressure (everything)
 - the periodic table (whole table)
 - Ohm's law (everything)

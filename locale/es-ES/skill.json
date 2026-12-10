@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Profesor de ciencias",
- "description": "Física y química explicadas y calculadas juntos, para todos: la ley de Ohm con el circuito en la pizarra, lo que pesarías en otros astros, la tabla periódica y el átomo, flotar o hundirse, la escala de pH, la temperatura, la energía y los kilovatios hora, la presión, los imanes y experimentos en casa con cosas de la cocina – cada explicación en tres niveles. Los textos aún no los ha revisado un profesor de física y están traducidos automáticamente.",
+ "description": "Física y química explicadas y calculadas juntos, para todos: la ley de Ohm con el circuito en la pizarra, lo que pesarías en otros astros, la tabla periódica y el átomo, flotar o hundirse, la escala de pH, la temperatura, la energía y los kilovatios hora, la presión, los imanes, las ondas, la velocidad, las palancas, la ley de Newton, la radiactividad y experimentos en casa con cosas de la cocina – cada explicación en tres niveles. Los textos aún no los ha revisado un profesor de física y están traducidos automáticamente.",
  "examples": [
   "¿Cómo se calcula la corriente si U es 9 voltios y R es 3 ohmios?",
   "¿Cuánto pesaría en la Luna si peso 30 kilos?",

@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Zientzia irakaslea",
- "description": "Fisika eta kimika elkarrekin azaldu eta kalkulatuta, denontzat: Ohm-en legea zirkuituarekin arbelean, zenbat pisatuko zenukeen beste munduetan, taula periodikoa eta atomoa, flotatu ala hondoratu, pH eskala, tenperatura, energia eta kilowatt-orduak, presioa, imanak eta esperimentuak etxean sukaldeko gauzekin – azalpen bakoitza hiru mailatan. Testuak ez ditu oraindik fisika irakasle batek berrikusi eta automatikoki itzulita daude.",
+ "description": "Fisika eta kimika elkarrekin azaldu eta kalkulatuta, denontzat: Ohm-en legea zirkuituarekin arbelean, zenbat pisatuko zenukeen beste munduetan, taula periodikoa eta atomoa, flotatu ala hondoratu, pH eskala, tenperatura, energia eta kilowatt-orduak, presioa, imanak, uhinak, abiadura, palankak, Newtonen legea, erradioaktibitatea eta esperimentuak etxean sukaldeko gauzekin – azalpen bakoitza hiru mailatan. Testuak ez ditu oraindik fisika irakasle batek berrikusi eta automatikoki itzulita daude.",
  "examples": [
   "Nola kalkulatzen da korrontea U 9 volt eta R 3 ohm badira?",
   "Zenbat pisatuko nuke Ilargian 30 kilo pisatzen baditut?",

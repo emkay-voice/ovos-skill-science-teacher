@@ -24,6 +24,9 @@ Every number the teacher uses has a source and the date it was checked, on its o
 | Standard acceleration of gravity (exact, by definition) | 9.80665 m/s² | NIST CODATA, physics.nist.gov/cuu/Constants | 2026-12-10 |
 | G rounded for working out in your head – our own rounding, not a constant | 10 m/s² | own | 2026-12-10 |
 | Elementary charge (exact, by definition) | 1.602176634e-19 C | NIST CODATA, physics.nist.gov/cuu/Constants | 2026-12-10 |
+| Speed of sound in dry air at 20 °C | 343 m/s | NASA Glenn Research Center, Speed of Sound, grc.nasa.gov/www/k-12/airplane/sound.html | 2026-12-10 |
+| Speed of sound rounded for working out in your head – our own rounding | 340 m/s | own | 2026-12-10 |
+| Speed of light in vacuum (exact, by definition) | 299792458 m/s | NIST CODATA, physics.nist.gov/cuu/Constants | 2026-12-10 |
 
 ## The elements
 

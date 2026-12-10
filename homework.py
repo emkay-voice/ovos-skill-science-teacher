@@ -13,7 +13,7 @@ import re
 
 from ovos_number_parser import extract_number
 
-from .units import VOC, to_base
+from .units import VOC, tidy, to_base
 
 NUMBER = r"-?\d+(?:[.,]\d+)?"
 QUANTITY = {"A": "i", "V": "u", "Ω": "r", "W": "p"}
@@ -272,3 +272,48 @@ def magnetic(utterance: str, phrases, things):
         return None
     tid = _longest(utterance, {t: phrases(f"material_m_{t}") or [] for t in things})
     return {"material_m": tid} if tid else None
+
+
+def thunder(utterance: str, lang: str, phrases):
+    """{"t"} for "how far away is the lightning if the thunder comes after 6 seconds?" – or None."""
+    if not said(utterance, phrases, "find_thunder"):
+        return None
+    seconds = [v for v, s in measures(utterance, lang, phrases) if s == "s"]
+    return {"t": seconds[0]} if seconds else None
+
+
+def motion(utterance: str, lang: str, phrases):
+    """Two of {"s" (km), "t" (h), "v" (km/h)} for "what is the speed if you drive 120 km in
+    2 hours?", or {"kmh"} for "how many metres per second is 72 km/h?" – or None."""
+    if not said(utterance, phrases, "find_motion") and not said(utterance, phrases, "unit_metre_per_second"):
+        return None
+    got = {}
+    for value, symbol in measures(utterance, lang, phrases):
+        if symbol == "km":
+            got.setdefault("s", value)
+        elif symbol in ("h", "min"):
+            got.setdefault("t", to_base(value, symbol)[0])
+        elif symbol == "km/h":
+            got.setdefault("v", value)
+    if len(got) >= 2:
+        return got
+    if list(got) == ["v"] and said(utterance, phrases, "unit_metre_per_second"):
+        return {"kmh": got["v"]}
+    return None
+
+
+def newton(utterance: str, lang: str, phrases):
+    """{"m", "a"} for "what is the force when 2 kg speeds up by 3 m/s²?", {"f", "m"} for the
+    acceleration, {"t", "fall"} for "how fast does a stone fall after 3 seconds?" – or None."""
+    got = {}
+    for value, symbol in measures(utterance, lang, phrases):
+        base_value, base = to_base(value, symbol)
+        got.setdefault({"kg": "m", "m/s²": "a", "N": "f", "h": "t"}.get(base, base), base_value)
+    if got.get("m") and got.get("a") and said(utterance, phrases, "find_force"):
+        return {"m": got["m"], "a": got["a"]}
+    if got.get("f") and got.get("m") and said(utterance, phrases, "find_acceleration"):
+        return {"f": got["f"], "m": got["m"]}
+    if got.get("t") and said(utterance, phrases, "find_fall"):
+        far = said(utterance, phrases, "find_fall_distance")
+        return {"t": tidy(got["t"] * 3600), "fall": "distance" if far else "speed"}
+    return None

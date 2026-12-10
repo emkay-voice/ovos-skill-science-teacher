@@ -5,3 +5,6 @@
 g_n:   {value: 9.80665, unit: "m/s²", name: "standard acceleration of gravity (exact, by definition)", source: "NIST CODATA, physics.nist.gov/cuu/Constants", checked: 2026-12-10}
 g_school: {value: 10, unit: "m/s²", name: "g rounded for working out in your head – our own rounding, not a constant", source: "own", checked: 2026-12-10}
 e:     {value: 1.602176634e-19, unit: "C", name: "elementary charge (exact, by definition)", source: "NIST CODATA, physics.nist.gov/cuu/Constants", checked: 2026-12-10}
+sound_air: {value: 343, unit: "m/s", name: "speed of sound in dry air at 20 °C", source: "NASA Glenn Research Center, Speed of Sound, grc.nasa.gov/www/k-12/airplane/sound.html", checked: 2026-12-10}
+sound_school: {value: 340, unit: "m/s", name: "speed of sound rounded for working out in your head – our own rounding", source: "own", checked: 2026-12-10}
+c:     {value: 299792458, unit: "m/s", name: "speed of light in vacuum (exact, by definition)", source: "NIST CODATA, physics.nist.gov/cuu/Constants", checked: 2026-12-10}

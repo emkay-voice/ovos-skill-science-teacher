@@ -40,13 +40,25 @@ into the other twelve (see [Languages](#languages)):
   top, and p = F : A with the p-F-A triangle.
 - **Magnets** – from 2nd grade: what a magnet pulls on (not all metals!), the
   poles, and why the compass points north.
-- **Seven experiments at home** – the jumping pepper, the lid and the paper,
-  the kitchen scale, the red cabbage, the fridge magnet, the cup upside down
-  and ice cubes with salt – each as *guess → do → see → explain*.
+- **Waves and sound** – how far away the lightning is (a kilometre for every
+  three seconds), and v = f · λ with the v-f-λ triangle for water waves and sound.
+- **Speed** – kilometres per hour, how long and how far with the s-v-t
+  triangle, and from 8th grade metres per second.
+- **Levers and the seesaw** – from 4th grade: where dad has to sit, then
+  weight times distance, and the crowbar's force.
+- **Forces and Newton's law** – F = m · a, and how fast and how far a stone
+  falls.
+- **Half-life** – from 9th grade: halving again and again, in half-lives and
+  in years.
+- **Ten experiments at home** – the jumping pepper, the lid and the paper,
+  the kitchen scale, the red cabbage, the fridge magnet, the cup upside down,
+  ice cubes with salt, the rainbow in a glass, the ruler seesaw and the book
+  on a towel – each as *guess → do → see → explain*.
 - **Explanations at three levels** – simple, normal and technical – for Ohm's
   law, voltage, current, resistance, power, mass and weight, gravity, static
   electricity, falling, the atom, elements, the periodic table, density, acids
-  and bases, pH, magnetism, temperature, energy, pressure and the vacuum. **"Explain it simpler"** and **"more technical"** always
+  and bases, pH, magnetism, temperature, energy, pressure, the vacuum, light, sound, waves, speed,
+  friction, the lever, Newton's laws and radioactivity. **"Explain it simpler"** and **"more technical"** always
   work – teacher-core's levels and commands, shared with the other teachers.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
@@ -70,6 +82,8 @@ you practise.
 - "Does ice float?", "what is the density of a block of 30 grams and 40 cubic centimetres?", "flyder is i vand?"
 - "Is vinegar acidic?", "is pH 9 acidic or basic?", "er eddike surt?"
 - "How many kelvin is 20 degrees Celsius?", "how many kilowatt hours does a 2000 watt kettle use in 6 minutes?", "hvad er trykket 30 meter under vandet?", "er kobber magnetisk?"
+- "How far away is the lightning if the thunder comes after 9 seconds?", "what is the speed if I drive 120 kilometres in 2 hours?", "hvor hurtigt falder en sten efter 3 sekunder?"
+- "Teach me levers", "what is friction?", "hvad er radioaktivitet?"
 - "Let's do an experiment", "let's do the experiment with the pepper", "lad os lave forsøget med rødkål"
 - "Show me all the physics examples"
 - "How am I doing in physics?", "it's Sofie's turn"
@@ -105,7 +119,8 @@ Only harmless things from an ordinary kitchen: a plastic spoon, salt and
 pepper, a plate, the lid of a plastic box, kitchen roll, a kitchen scale, an
 apple, red cabbage, glasses, vinegar, baking soda, tap water, a fridge magnet,
 a metal spoon, kitchen foil, a plastic cup, a piece of a cereal box, a bowl,
-ice cubes and two plates. Never fire,
+ice cubes, two plates, white paper, a sunny window or a torch, a ruler, a
+pencil, three coins, a book and a towel. Never fire,
 sockets or chemicals that aren't in an ordinary kitchen. The teacher always
 asks the child to ask a grown-up before taking the things, and a grown-up has
 to be there when something is hot or sharp – in the red cabbage experiment a
@@ -119,7 +134,8 @@ Every number has a source and the date it was checked, on its own line in
 
 - **Gravity** on every world: the [NASA Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
   (US government work).
-- **Constants**: [NIST CODATA](https://physics.nist.gov/cuu/Constants/) (US government work).
+- **Constants**: [NIST CODATA](https://physics.nist.gov/cuu/Constants/) (US government work), and the
+  speed of sound in air from [NASA Glenn](https://www.grc.nasa.gov/www/k-12/airplane/sound.html) (US government work).
 - **The elements**: the [PubChem Periodic Table](https://pubchem.ncbi.nlm.nih.gov/periodic-table/)
   (NIH/NLM, US government work), with their names in every language from
   [Wikidata](https://www.wikidata.org) (CC0) – written by `tools/fetch_elements.py`.

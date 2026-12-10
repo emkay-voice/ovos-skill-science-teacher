@@ -162,6 +162,70 @@ Every idea is explained at three levels, with a picture in your head. The teache
 
 **Technical.** A perfect vacuum doesn't exist; even the space between galaxies has a few atoms per cubic metre. A vacuum has zero pressure, so the forces come from the pressure around it: a suction cup is held by the air's 101 kilopascals. Otto von Guericke showed it in 1654 with two half-spheres that 16 horses couldn't pull apart once the air had been pumped out. Light can go through a vacuum because it is electromagnetic waves, but sound needs something to vibrate in.
 
+## Light
+
+**Simple.** Light is what lets us see. It comes from the sun, lamps and fire, and it goes straight ahead until it hits something. White light is all the colours of the rainbow mixed together. Light is the fastest thing there is.
+
+**Normal.** Light is electromagnetic waves that our eyes can see. It travels about 300,000 kilometres a second – from the Sun to the Earth in about eight minutes. Light bounces off mirrors (reflection) and bends when it goes from air into water or glass (refraction). White light is made of all the colours, and a thing has the colour it bounces back.
+
+**Technical.** Visible light is electromagnetic radiation with wavelengths from about 400 to 700 nanometres, a small part of the spectrum from radio waves to gamma rays. The speed of light in a vacuum is exactly 299,792,458 metres per second and is the basis of the metre's definition. Light behaves both as waves and as particles, photons, whose energy is Planck's constant times the frequency.
+
+## Sound
+
+**Simple.** Sound is air wobbling. When you hit a drum, the drum skin shakes the air, and the shaking reaches your ear. Deep sounds wobble slowly, high sounds wobble fast.
+
+**Normal.** Sound is waves of pressure moving through air, water or solids. In air sound travels about 340 metres a second – much slower than light, so the thunder comes after the lightning. The frequency sets the note: people can hear from about 20 to 20,000 hertz. Sound can't go through a vacuum, because there's nothing to wobble.
+
+**Technical.** Sound is longitudinal pressure waves, where the molecules move back and forth along the wave's direction. The speed of sound depends on the medium: about 343 metres per second in air at 20 degrees, about 1500 in water and over 5000 in steel. Loudness is measured in decibels on a logarithmic scale, where 10 decibels more is ten times the energy. An echo is sound bounced back.
+
+## Waves
+
+**Simple.** A wave is a wobble that moves on – like rings in the water when you throw in a stone. The water stays almost in place and just bobs up and down, but the wave moves.
+
+**Normal.** A wave moves energy, not stuff. The wavelength is the distance from one top to the next, and the frequency is how many tops go past every second, measured in hertz. A wave's speed is frequency times wavelength: v = f · λ. Sound, light, water waves and radio waves are all waves.
+
+**Technical.** Waves are either transverse, where the wobble is across the direction (light, waves on a string), or longitudinal, where it's along it (sound). They can be reflected, refracted, bent round corners (diffraction) and added together (interference). Mechanical waves need a medium; electromagnetic waves also go through a vacuum.
+
+## Speed
+
+**Simple.** Speed is how fast something moves: how far it gets in a certain time. A car going 60 kilometres an hour gets 60 kilometres in an hour.
+
+**Normal.** Speed is distance divided by time: v = s : t. It's measured in kilometres per hour or metres per second – you divide by 3.6 to go from one to the other. Acceleration is how fast the speed changes. The average speed is the whole trip divided by the whole time, even if you go faster and slower on the way.
+
+**Technical.** Velocity is a vector – speed with a direction – and is the derivative of position with respect to time. Acceleration is the derivative of velocity, measured in metres per second squared. With constant acceleration, s = v₀ · t + ½ · a · t². At very high speeds close to the speed of light, Einstein's relativity applies instead of Newton's mechanics.
+
+## Friction
+
+**Simple.** Friction is what slows things down when two things rub against each other. That's why a ball rolls slower on grass than on a floor, and why your shoes don't slip.
+
+**Normal.** Friction is a force that works against two surfaces sliding, or about to slide, over each other. Rough surfaces give more friction than smooth ones. Friction lets us walk and brake, but it also wears things out and makes heat – that's why you rub your hands when you're cold. Oil and ice make friction smaller.
+
+**Technical.** The friction force is about μ times the normal force, where μ is the coefficient of friction for the two materials. Static friction is bigger than sliding friction. Air resistance is a kind of friction too and grows with the speed squared, so falling things reach a terminal velocity. Friction turns kinetic energy into heat.
+
+## The lever
+
+**Simple.** A lever is a bar that can tip about a point – like a seesaw at the playground. With a long bar you can lift something very heavy with a small force.
+
+**Normal.** A lever balances when weight times distance is the same on both sides. That's why the heavy one sits closest to the middle of the seesaw. With a crowbar you swap distance for force: you push a long way down with a small force, and the stone lifts a little with a big force. Scissors, a wheelbarrow and a door handle are levers too.
+
+**Technical.** The law of the lever says the moments are equal in equilibrium: F₁ · a₁ = F₂ · a₂. The mechanical advantage is the ratio of the arms. The work is the same on both sides – force times distance – so a lever saves force, not energy. Archimedes is said to have said: give me a place to stand, and I shall move the Earth.
+
+## Newton's laws
+
+**Simple.** Things stay still until something pushes them, and they keep moving until something stops them. The harder you push, the faster they speed up. And when you push on something, it pushes back on you.
+
+**Normal.** Newton's first law: something at rest stays at rest, and something moving keeps moving, if no force acts – that's called inertia. The second law: force is mass times acceleration, F = m · a. The third law: when you push on something, it pushes back just as hard – that's why a rocket flies. Force is measured in newtons.
+
+**Technical.** Newton's second law really says that force is the change in momentum per time; with constant mass it is F = m · a. A newton is the force that gives 1 kilo an acceleration of 1 metre per second squared. Together with the law of gravity, the laws explain the planets' orbits. At very high speeds and for very small things, relativity and quantum mechanics apply instead.
+
+## Radioactivity
+
+**Simple.** Some atoms are unstable and break apart by themselves. When they do, they give off invisible radiation. That's called radioactivity. There's a little of it everywhere in nature, and doctors use it to take pictures and treat illnesses.
+
+**Normal.** Radioactive atoms have an unstable nucleus that decays and turns into another element. The half-life is the time it takes for half of it to decay – from fractions of a second to billions of years. The radiation can harm cells, so people keep their distance and use shielding. It's also used for nuclear power, for dating finds with carbon-14, and in hospitals.
+
+**Technical.** In alpha decay the nucleus gives off a helium nucleus, in beta decay an electron or a positron, and gamma rays are high-energy photons. Decay is random for a single atom, but for many atoms the amount halves every half-life: N = N₀ · (½)^(t : T). Carbon-14 has a half-life of about 5700 years. Radiation dose is measured in sieverts.
+
 ## The picture in your head
 
 Ohm's law is drawn as water in a pipe while it is said:

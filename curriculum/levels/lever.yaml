@@ -1,0 +1,14 @@
+# The seesaw – closer or further out (grade 4), where to sit (grade 7), the
+# crowbar's force (grade 8).
+- id: seesaw
+  grade: g4
+  params: {forms: [seesaw]}
+- id: where_to_sit
+  grade: g7
+  params: {forms: [seesaw_distance]}
+- id: crowbar
+  grade: g8
+  params: {forms: [force]}
+- id: everything
+  grade: a
+  params: {forms: [seesaw_distance, force], units: true}

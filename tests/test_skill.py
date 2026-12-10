@@ -141,3 +141,17 @@ def test_forces_answered_in_the_pipeline(skill, monkeypatch):
     lang(monkeypatch, "en-US")
     a = skill.answer_question("how many kilowatt hours does a 2000 watt kettle use in 6 minutes")
     assert a["answer"] == "It uses 0.2 kilowatt-hours."
+
+
+def test_motion_answered_in_the_pipeline(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    a = skill.answer_question("hvor langt væk er lynet, hvis tordenen kommer efter 6 sekunder")
+    assert a["answer"] == "Lynet er omkring 2 kilometer væk."
+    assert skill.answer_question("hvad er farten, hvis man kører 120 kilometer på 2 timer")["answer"] == \
+        "Farten er 60 kilometer i timen."
+    assert skill.answer_question("hvad er friktion")["experiment"] == "book_friction"
+    assert skill.answer_question("hvad er en vægtstang")["experiment"] == "ruler_seesaw"
+    lang(monkeypatch, "en-US")
+    assert skill.answer_question("what is light")["experiment"] == "rainbow_glass"
+    assert skill.answer_question("what is the force when 2 kilograms speeds up by 3 metres per second squared")[
+        "answer"] == "The force is 6 newtons."

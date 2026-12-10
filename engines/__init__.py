@@ -5,15 +5,20 @@ levels in ``curriculum/levels/<id>.yaml`` and its texts in ``locale/``.
 """
 from .density import Density
 from .energy import Energy
+from .half_life import HalfLife
+from .lever import Lever
 from .magnetism import Magnetism
+from .motion import Motion
+from .newton import Newton
 from .ohms_law import OhmsLaw
 from .periodic_table import PeriodicTable
 from .ph_scale import PhScale
 from .planet_weight import PlanetWeight
 from .pressure import Pressure
 from .temperature import Temperature
+from .waves import Waves
 
 
 def all_engines():
     return [PlanetWeight(), OhmsLaw(), PeriodicTable(), Density(), PhScale(), Temperature(), Energy(), Pressure(),
-            Magnetism()]
+            Magnetism(), Waves(), Motion(), Lever(), Newton(), HalfLife()]

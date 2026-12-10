@@ -1,0 +1,17 @@
+# Speed from distance and time (grade 5), time and distance (grade 6),
+# km/h into m/s (grade 8), all with units (grown-ups).
+- id: speed
+  grade: g5
+  params: {forms: [speed]}
+- id: time_and_distance
+  grade: g6
+  params: {forms: [time, distance]}
+- id: all_three
+  grade: g7
+  params: {forms: [speed, time, distance]}
+- id: metres_per_second
+  grade: g8
+  params: {forms: [convert]}
+- id: everything
+  grade: a
+  params: {forms: [speed, time, distance, convert], units: true}

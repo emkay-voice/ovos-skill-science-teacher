@@ -15,6 +15,14 @@ g2:
     kind: practical
     activity: activity_pepper_spoon
 g4:
+  - goal: the_seesaw
+    practise: [lever/seesaw]
+  - goal: seesaw_with_a_ruler
+    kind: practical
+    activity: activity_ruler_seesaw
+  - goal: friction
+    kind: practical
+    activity: activity_book_friction
   - goal: magnet_poles
     practise: [magnetism/poles]
   - goal: air_pressure
@@ -26,6 +34,13 @@ g4:
     kind: practical
     activity: activity_scale_press
 g5:
+  - goal: thunder_and_lightning
+    practise: [waves/thunder]
+  - goal: speed
+    practise: [motion/speed]
+  - goal: rainbow_in_a_glass
+    kind: practical
+    activity: activity_rainbow_glass
   - goal: the_compass
     practise: [magnetism/compass]
   - goal: melting_ice
@@ -41,6 +56,8 @@ g5:
   - goal: gravity_on_other_worlds
     practise: [planet_weight/moon_and_mars]
 g6:
+  - goal: time_and_distance
+    practise: [motion/time_and_distance]
   - goal: elements
     practise: [periodic_table/first_names, periodic_table/metals_and_gases]
   - goal: acids_in_the_kitchen
@@ -48,6 +65,10 @@ g6:
   - goal: mass_and_weight
     practise: [planet_weight/giants, planet_weight/every_world]
 g7:
+  - goal: where_to_sit
+    practise: [lever/where_to_sit]
+  - goal: speed_distance_time
+    practise: [motion/all_three]
   - goal: kelvin
     practise: [temperature/kelvin, temperature/both_ways]
   - goal: water_pressure
@@ -63,6 +84,14 @@ g7:
   - goal: ohms_law
     practise: [ohms_law/current, ohms_law/voltage]
 g8:
+  - goal: wave_speed
+    practise: [waves/wave_speed]
+  - goal: metres_per_second
+    practise: [motion/metres_per_second]
+  - goal: the_crowbar
+    practise: [lever/crowbar]
+  - goal: newtons_second_law
+    practise: [newton/force]
   - goal: fahrenheit
     practise: [temperature/fahrenheit]
   - goal: kilowatt_hours
@@ -78,6 +107,14 @@ g8:
   - goal: gravity_on_other_worlds_in_newtons
     practise: [planet_weight/newton_worlds]
 g9:
+  - goal: sound_waves
+    practise: [waves/sound]
+  - goal: acceleration
+    practise: [newton/acceleration]
+  - goal: falling
+    practise: [newton/falling]
+  - goal: half_life
+    practise: [half_life/halvings]
   - goal: temperature_both_ways
     practise: [temperature/fahrenheit_both]
   - goal: energy_in_minutes
@@ -93,9 +130,13 @@ g9:
   - goal: electric_power
     practise: [ohms_law/decimals, ohms_law/power, ohms_law/current_then_power]
 g10:
+  - goal: half_life_in_years
+    practise: [half_life/years]
   - goal: small_currents
     practise: [ohms_law/milliamperes]
 a:
+  - goal: waves_motion_forces
+    practise: [waves/everything, motion/everything, lever/everything, newton/everything]
   - goal: heat_energy_pressure
     practise: [temperature/everything, energy/joules, pressure/everything]
   - goal: the_whole_table

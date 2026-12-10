@@ -11,7 +11,7 @@
 
 kitchen: [plastic_spoon, salt, pepper, plate, plastic_lid, kitchen_paper, kitchen_scale, apple, red_cabbage, glasses,
           vinegar, baking_soda, water, fridge_magnet, metal_spoon, aluminium_foil, plastic_cup, cardboard,
-          bowl, ice_cubes, plates]
+          bowl, ice_cubes, plates, white_paper, sunny_window, ruler, pencil, coins, book, towel]
 
 experiments:
   pepper_spoon:
@@ -77,3 +77,30 @@ experiments:
     guess: [salted_first, plain_first, same]
     see: [salted_first, plain_first, same]
     expected: salted_first
+  rainbow_glass:
+    concept: light
+    grade: g5
+    things: [glasses, water, white_paper, sunny_window]
+    adult: none
+    do: 3
+    guess: [colours, white_light, nothing]
+    see: [colours, white_light, nothing]
+    expected: colours
+  ruler_seesaw:
+    concept: lever
+    grade: g4
+    things: [ruler, pencil, coins]
+    adult: none
+    do: 3
+    guess: [closer, further, same_distance]
+    see: [closer, further, same_distance]
+    expected: further
+  book_friction:
+    concept: friction
+    grade: g4
+    things: [book, towel]
+    adult: none
+    do: 3
+    guess: [table, towel, same]
+    see: [table, towel, same]
+    expected: towel

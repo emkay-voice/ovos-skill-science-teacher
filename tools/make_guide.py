@@ -34,11 +34,14 @@ GUIDE = join(ROOT, "docs", "guide")
 PICS = join(GUIDE, "boards")
 LANG = "en-US"
 PREFIX = {"ohms_law": "oh_", "planet_weight": "pw_", "periodic_table": "pt_", "density": "dn_", "ph_scale": "ph_",
-          "temperature": "tc_", "energy": "en_", "pressure": "pr_", "magnetism": "mg_"}
+          "temperature": "tc_", "energy": "en_", "pressure": "pr_", "magnetism": "mg_",
+          "waves": "wv_", "motion": "mo_", "lever": "lv_", "newton": "nw_", "half_life": "hl_"}
 #: the topics in the guide, and the level whose lesson is shown
 SHOWN = [("ohms_law", "with_units"), ("planet_weight", "moon_and_mars"), ("periodic_table", "protons"),
          ("density", "float_or_sink"), ("ph_scale", "more_acidic"), ("temperature", "fahrenheit"),
-         ("energy", "minutes"), ("pressure", "with_the_air"), ("magnetism", "what_sticks")]
+         ("energy", "minutes"), ("pressure", "with_the_air"), ("magnetism", "what_sticks"),
+         ("waves", "thunder"), ("motion", "all_three"), ("lever", "where_to_sit"), ("newton", "falling"),
+         ("half_life", "years")]
 GENERATED = ["10-topics.md", "11-curriculum-map.md", "12-explanations.md", "13-experiments.md",
              "14-data-and-sources.md", "15-questions.md"]
 
@@ -190,7 +193,7 @@ def topics_page():
         out += ["", f"**{cap(line('topic_' + e.id))}:**", ""]
         for k in names:
             m = k[len("mistake_name_"):]
-            if m.startswith(PREFIX[e.id]) or (m in ("forgot_unit", "wrong_unit") and e.id in ("ohms_law", "planet_weight", "density", "temperature", "energy", "pressure")):
+            if m.startswith(PREFIX[e.id]) or (m in ("forgot_unit", "wrong_unit") and e.id in ("ohms_law", "planet_weight", "density", "temperature", "energy", "pressure", "waves", "motion", "lever", "newton")):
                 out.append(f"- **{line(k)}**")
     return "\n".join(out)
 
@@ -312,7 +315,12 @@ def questions_page():
              "What is the density of a block of 30 grams and 40 cubic centimetres?", "Is vinegar acidic?",
              "What is pH?", "How many kelvin is 20 degrees Celsius?",
              "How many kilowatt hours does a 2000 watt kettle use in 6 minutes?",
-             "What is the pressure 30 metres under water?", "Is copper magnetic?", "What is a vacuum?"]
+             "What is the pressure 30 metres under water?", "Is copper magnetic?", "What is a vacuum?",
+             "How far away is the lightning if the thunder comes after 9 seconds?",
+             "What is the speed if I drive 120 kilometres in 2 hours?",
+             "What is the force on 3 kilos with an acceleration of 2 metres per second squared?",
+             "How fast does a stone fall after 3 seconds?", "What is friction?", "What is a lever?",
+             "What is radioactivity?"]
     out = ["# Questions it answers", "", "Asked of the assistant at any time – not only in a lesson – the science "
            "teacher answers these through OpenVoiceOS' common query, before Wikipedia and the like, with the same "
            "lines the lessons say, and then offers more: to show how it's worked out, an experiment, or a lesson. "

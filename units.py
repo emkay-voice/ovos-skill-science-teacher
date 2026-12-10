@@ -25,6 +25,7 @@ UNITS = {
     "Pa": ("Pa", 1), "kPa": ("Pa", 1000), "bar": ("Pa", 100000),
     "m²": ("m²", 1), "cm²": ("m²", 0.0001),
     "h": ("h", 1), "min": ("h", 1 / 60), "s": ("h", 1 / 3600), "m": ("m", 1),
+    "km": ("m", 1000), "km/h": ("m/s", 1 / 3.6), "m/s": ("m/s", 1), "m/s²": ("m/s²", 1), "Hz": ("Hz", 1),
 }
 
 #: the voc file that hears each unit (locale/<lang>/unit_<name>.voc)
@@ -34,7 +35,9 @@ VOC = {"A": "ampere", "mA": "milliampere", "V": "volt", "mV": "millivolt", "kV":
        "g/cm³": "gram_per_cm3", "kg/m³": "kilogram_per_m3", "cm³": "cubic_centimetre", "ml": "millilitre",
        "l": "litre", "°C": "celsius", "K": "kelvin", "°F": "fahrenheit", "kWh": "kilowatt_hour",
        "Wh": "watt_hour", "J": "joule", "kJ": "kilojoule", "MJ": "megajoule", "Pa": "pascal", "kPa": "kilopascal",
-       "bar": "bar", "m²": "square_metre", "cm²": "square_centimetre", "h": "hour", "min": "minute", "s": "second", "m": "metre"}
+       "bar": "bar", "m²": "square_metre", "cm²": "square_centimetre", "h": "hour", "min": "minute", "s": "second", "m": "metre",
+       "km": "kilometre", "km/h": "kilometre_per_hour", "m/s": "metre_per_second", "m/s²": "metre_per_second_squared",
+       "Hz": "hertz"}
 
 
 class Measured(float):
@@ -62,6 +65,8 @@ class UnitCheck:
         from ovos_teacher_core.engine import Check, Engine, Verdict
         if answer is None:
             return Check(Verdict.WRONG)
+        if problem.choices:                      # a named choice – nothing to measure
+            return Engine.check(self, problem, answer)
         unit = getattr(answer, "unit", "?")
         want = problem.data.get("unit")
         value = float(answer)

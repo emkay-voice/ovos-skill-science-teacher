@@ -1,0 +1,14 @@
+# F = m · a (grade 8), the acceleration (grade 9), falling speed (grade 9),
+# falling distance (grown-ups).
+- id: force
+  grade: g8
+  params: {forms: [force]}
+- id: acceleration
+  grade: g9
+  params: {forms: [force, acceleration]}
+- id: falling
+  grade: g9
+  params: {forms: [fall_speed]}
+- id: everything
+  grade: a
+  params: {forms: [force, acceleration, fall_speed, fall_distance], units: true}

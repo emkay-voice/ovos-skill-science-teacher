@@ -315,6 +315,8 @@ def draw(board: dict, lang: str = "en-US", words=None) -> str:
         return planet_svg(board, lang, words)
     if kind in _forces.DRAW:
         return _forces.DRAW[kind](board, lang, words)
+    if kind in _motion.DRAW:
+        return _motion.DRAW[kind](board, lang, words)
     if kind in ("element", "glass", "ph"):
         return {"element": _matter.element_svg, "glass": _matter.glass_svg, "ph": _matter.ph_svg}[kind](board, lang, words)
     if kind == "picture" and (board.get("drawing") or {}).get("name") in PICTURES:
@@ -323,6 +325,7 @@ def draw(board: dict, lang: str = "en-US", words=None) -> str:
 
 
 from . import drawing_forces as _forces  # noqa: E402
+from . import drawing_motion as _motion  # noqa: E402
 from . import drawing_matter as _matter  # noqa: E402
 from .drawing_matter import MATTER_PICTURES  # noqa: E402 – the pictures for matter, drawn with the helpers above
 

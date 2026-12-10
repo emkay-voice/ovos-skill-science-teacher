@@ -441,6 +441,246 @@ Every topic is taught the same way – I show you, we do one together, you pract
 ![](boards/magnetism-what_sticks-0.svg) ![](boards/magnetism-what_sticks-1.svg)
 
 
+## 10. Waves and sound
+
+*A wave is a wobble that travels – on water, along a rope, through the air as sound. A wave's speed is its frequency times its wavelength: v = f · λ. And sound is slow next to light: you see the lightning at once, but the thunder comes about a kilometre for every three seconds.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| thunder | grade 5 | forms: thunder |
+| wave speed | grade 8 | forms: speed |
+| sound | grade 9 | forms: wavelength, frequency |
+| everything | adult | forms: thunder, speed, wavelength, frequency; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Waves and sound, here we go, Ida!  
+> **Emkay:** A wave is a wobble that travels – on water, along a rope, through the air as sound. A wave's speed is its frequency times its wavelength: v = f · λ. And sound is slow next to light: you see the lightning at once, but the thunder comes about a kilometre for every three seconds.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** You see the lightning and count 15 seconds before the thunder comes. How many kilometres away is the lightning?  
+> **Emkay:** The light from the lightning arrives at once. Sound travels about 340 metres a second – that's about a kilometre in three seconds. So we divide the seconds by 3.  
+> **Emkay:** 15 divided by 3 is about 5 kilometres.  
+> **Emkay:** The lightning is about 5 kilometres away.  
+> **Emkay:** Now you help me with this one.  
+> **Emkay:** You see the lightning and count 12 seconds before the thunder comes. How many kilometres away is the lightning?  
+> **Emkay:** The light from the lightning arrives at once. Sound travels about 340 metres a second – that's about a kilometre in three seconds. So we divide the seconds by 3.  
+> **Emkay:** What is 12 divided by 3?  
+> *Learner:* 4  
+> **Emkay:** Spot on.  
+> **Emkay:** 12 divided by 3 is about 4 kilometres.  
+> **Emkay:** So what do we get?  
+> *Learner:* 8  
+> **Emkay:** The lightning is about 4 kilometres away.  
+> **Emkay:** Now it's your turn. I've got 2 for you.  
+> **Emkay:** You see the lightning and count 6 seconds before the thunder comes. How many kilometres away is the lightning?  
+> *Learner:* 2  
+> **Emkay:** Good thinking – 2.  
+> **Emkay:** Next one.  
+> **Emkay:** You see the lightning and count 21 seconds before the thunder comes. How many kilometres away is the lightning?  
+> *Learner:* 7  
+> **Emkay:** Well done, 7 is right.  
+> **Emkay:** 2 of 2 right today, Ida.  
+> **Emkay:** Good work. See you next time!  
+
+**On the screen:**
+
+![](boards/waves-thunder-0.svg) ![](boards/waves-thunder-1.svg)
+
+
+## 11. Speed and motion
+
+*Speed is how far you get in a certain time: distance divided by time, v = s : t. If a car drives 120 kilometres in 2 hours, it goes 60 kilometres an hour. With the triangle you can find the time and the distance too.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| speed | grade 5 | forms: speed |
+| time and distance | grade 6 | forms: time, distance |
+| all three | grade 7 | forms: speed, time, distance |
+| metres per second | grade 8 | forms: convert |
+| everything | adult | forms: speed, time, distance, convert; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Speed and motion, here we go, Ida!  
+> **Emkay:** Speed is how far you get in a certain time: distance divided by time, v = s : t. If a car drives 120 kilometres in 2 hours, it goes 60 kilometres an hour. With the triangle you can find the time and the distance too.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** You travel 90 kilometres in 1.5 hours. What is your speed in kilometres per hour?  
+> **Emkay:** We know the distance, 90 kilometres, and the time, 1.5 hours.  
+> **Emkay:** Cover v in the triangle, and s is over t: speed is distance divided by time.  
+> **Emkay:** 90 divided by 1.5 is 60 kilometres per hour.  
+> **Emkay:** The speed is 60 kilometres per hour.  
+> **Emkay:** Now let's do one together.  
+> **Emkay:** You go 60 kilometres per hour for 2 hours. How many kilometres do you get?  
+> **Emkay:** We know the speed, 60 kilometres per hour, and the time, 2 hours.  
+> **Emkay:** Cover s in the triangle, and v is next to t: distance is speed times time.  
+> **Emkay:** What is 60 times 2?  
+> *Learner:* 120  
+> **Emkay:** Right.  
+> **Emkay:** 60 times 2 is 120 kilometres.  
+> **Emkay:** And the answer is?  
+> *Learner:* 240  
+> **Emkay:** You get 120 kilometres.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** You have 10 kilometres to go at 5 kilometres per hour. How many hours does it take?  
+> *Learner:* 2  
+> **Emkay:** Correct!  
+> **Emkay:** Number 2.  
+> **Emkay:** You travel 60 kilometres in 0.5 hours. What is your speed in kilometres per hour?  
+> *Learner:* 120  
+> **Emkay:** Yes, 120!  
+> **Emkay:** 2 of 2 right today, Ida.  
+> **Emkay:** Thanks for today!  
+
+**On the screen:**
+
+![](boards/motion-all_three-0.svg) ![](boards/motion-all_three-1.svg)
+
+
+## 12. Levers and the seesaw
+
+*A lever is a bar that turns about a point – like a seesaw or a crowbar. It balances when weight times distance is the same on both sides. That's why the heavy one sits closest to the middle, and why a long arm gives a big force.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| seesaw | grade 4 | forms: seesaw |
+| where to sit | grade 7 | forms: seesaw_distance |
+| crowbar | grade 8 | forms: force |
+| everything | adult | forms: seesaw_distance, force; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Levers and the seesaw, here we go, Ida!  
+> **Emkay:** A lever is a bar that turns about a point – like a seesaw or a crowbar. It balances when weight times distance is the same on both sides. That's why the heavy one sits closest to the middle, and why a long arm gives a big force.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** On a seesaw, a child of 20 kilos sits 2 metres from the middle. How far from the middle must someone of 20 kilos sit for the seesaw to balance?  
+> **Emkay:** The seesaw balances when weight times distance is the same on both sides.  
+> **Emkay:** On one side: 20 times 2 is 40.  
+> **Emkay:** So 20 times the distance must make 40 too: 40 divided by 20 is 2 metres.  
+> **Emkay:** The one of 20 kilos must sit 2 metres from the middle.  
+> **Emkay:** Now let's do one together.  
+> **Emkay:** On a seesaw, a child of 30 kilos sits 2 metres from the middle. How far from the middle must someone of 40 kilos sit for the seesaw to balance?  
+> **Emkay:** The seesaw balances when weight times distance is the same on both sides.  
+> **Emkay:** What is 30 times 2?  
+> *Learner:* 60  
+> **Emkay:** Right.  
+> **Emkay:** On one side: 30 times 2 is 60.  
+> **Emkay:** What is 60 divided by 40?  
+> *Learner:* 3  
+> **Emkay:** Let's look at it together:  
+> **Emkay:** So 40 times the distance must make 60 too: 60 divided by 40 is 1.5 metres.  
+> **Emkay:** And the answer is?  
+> *Learner:* 1.5  
+> **Emkay:** Right! It's 1.5.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** On a seesaw, a child of 30 kilos sits 3 metres from the middle. How far from the middle must someone of 60 kilos sit for the seesaw to balance?  
+> *Learner:* 1.5  
+> **Emkay:** Yes, 1.5!  
+> **Emkay:** Here's the next.  
+> **Emkay:** On a seesaw, a child of 35 kilos sits 4 metres from the middle. How far from the middle must someone of 70 kilos sit for the seesaw to balance?  
+> *Learner:* 2  
+> **Emkay:** Exactly!  
+> **Emkay:** 2 of 2 right today, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/lever-where_to_sit-0.svg) ![](boards/lever-where_to_sit-1.svg)
+
+
+## 13. Forces and Newton's law
+
+*Newton's second law: force is mass times acceleration, F = m · a. The harder you push, the faster something speeds up – and the heavier it is, the harder you have to push. And when something falls without air, it goes about 10 metres per second faster every second.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| force | grade 8 | forms: force |
+| acceleration | grade 9 | forms: force, acceleration |
+| falling | grade 9 | forms: fall_speed |
+| everything | adult | forms: force, acceleration, fall_speed, fall_distance; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Forces and Newton's law, here we go, Ida!  
+> **Emkay:** Newton's second law: force is mass times acceleration, F = m · a. The harder you push, the faster something speeds up – and the heavier it is, the harder you have to push. And when something falls without air, it goes about 10 metres per second faster every second.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** A stone falls for 5 seconds without air resistance. How fast is it falling then – in metres per second?  
+> **Emkay:** Without air, everything goes about 10 metres per second faster every second. So the speed is 10 times the seconds.  
+> **Emkay:** 10 times 5 is 50 metres per second.  
+> **Emkay:** It's falling at 50 metres per second.  
+> **Emkay:** Now you help me with this one.  
+> **Emkay:** A stone falls for 4 seconds without air resistance. How fast is it falling then – in metres per second?  
+> **Emkay:** Without air, everything goes about 10 metres per second faster every second. So the speed is 10 times the seconds.  
+> **Emkay:** What is 10 times 4?  
+> *Learner:* 40  
+> **Emkay:** Spot on.  
+> **Emkay:** 10 times 4 is 40 metres per second.  
+> **Emkay:** So what do we get?  
+> *Learner:* 80  
+> **Emkay:** It's falling at 40 metres per second.  
+> **Emkay:** Now it's your turn. I've got 2 for you.  
+> **Emkay:** A stone falls for 2 seconds without air resistance. How fast is it falling then – in metres per second?  
+> *Learner:* 20  
+> **Emkay:** Good thinking – 20.  
+> **Emkay:** Next one.  
+> **Emkay:** A stone falls for 6 seconds without air resistance. How fast is it falling then – in metres per second?  
+> *Learner:* 60  
+> **Emkay:** Well done, 60 is right.  
+> **Emkay:** 2 of 2 right today, Ida.  
+> **Emkay:** Good work. See you next time!  
+
+**On the screen:**
+
+![](boards/newton-falling-0.svg) ![](boards/newton-falling-1.svg)
+
+
+## 14. Radioactivity and half-life
+
+*A radioactive substance decays: its atoms turn into other atoms and give off radiation. The half-life is the time it takes for half of it to decay. After one half-life there's half left, after two a quarter, and so on.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| halvings | grade 9 | forms: halvings |
+| years | grade 10 | forms: halvings, years |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Radioactivity and half-life, here we go, Ida!  
+> **Emkay:** A radioactive substance decays: its atoms turn into other atoms and give off radiation. The half-life is the time it takes for half of it to decay. After one half-life there's half left, after two a quarter, and so on.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** There are 4800 grams of a radioactive substance. How many grams are left after 3 half-lives?  
+> **Emkay:** Every half-life leaves half as much. 3 half-lives is dividing by 2 3 times – that's dividing by 8.  
+> **Emkay:** Halve and halve: 4800 → 2400 → 1200 → 600. There are 600 grams left.  
+> **Emkay:** There are 600 grams left.  
+> **Emkay:** Now you help me with this one.  
+> **Emkay:** A radioactive substance has a half-life of 100 years. There are 800 grams. How many grams are left after 200 years?  
+> **Emkay:** How many times does 100 go into 200?  
+> *Learner:* 2  
+> **Emkay:** Good.  
+> **Emkay:** 200 years is 200 divided by 100 – that's 2 half-lives.  
+> **Emkay:** Every half-life leaves half as much. 2 half-lives is dividing by 2 2 times – that's dividing by 4.  
+> **Emkay:** What is 800 divided by 4?  
+> *Learner:* 400  
+> **Emkay:** That's all right. Look:  
+> **Emkay:** Halve and halve: 800 → 400 → 200. There are 200 grams left.  
+> **Emkay:** And the answer is?  
+> *Learner:* 200  
+> **Emkay:** Exactly!  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** There are 4800 grams of a radioactive substance. How many grams are left after 4 half-lives?  
+> *Learner:* 300  
+> **Emkay:** Good thinking – 300.  
+> **Emkay:** Number 2.  
+> **Emkay:** There are 640 grams of a radioactive substance. How many grams are left after 4 half-lives?  
+> *Learner:* 40  
+> **Emkay:** Yes, 40!  
+> **Emkay:** 2 of 2 right today, Ida.  
+> **Emkay:** Thanks for today!  
+
+**On the screen:**
+
+![](boards/half_life-years-0.svg) ![](boards/half_life-years-1.svg)
+
+
 ## Typical mistakes
 
 When an answer is wrong in a way we know, the teacher says what probably happened instead of just "no":
@@ -526,3 +766,45 @@ When an answer is wrong in a way we know, the teacher says what probably happene
 - **Thinks the north end points south**
 - **Thinks all metals are magnetic**
 - **Swaps pull and push**
+
+**Waves and sound:**
+
+- **Forgets the unit**
+- **Wrong unit**
+- **Multiplies where you divide**
+- **Answers with the seconds**
+- **Times 3 instead of divided by 3**
+- **Divides the wrong way round**
+
+**Speed and motion:**
+
+- **Forgets the unit**
+- **Times 3.6**
+- **Divides where you multiply**
+- **Multiplies where you divide**
+- **Divides the wrong way round**
+- **Wrong unit**
+
+**Levers and the seesaw:**
+
+- **Forgets the unit**
+- **Puts the heavy one furthest out**
+- **Swaps the arms**
+- **Swaps the weights**
+- **Wrong unit**
+
+**Forces and Newton's law:**
+
+- **Forgets the unit**
+- **Divides where you multiply**
+- **Forgets the half**
+- **Forgets to square the time**
+- **Multiplies where you divide**
+- **Divides the wrong way round**
+- **Wrong unit**
+
+**Radioactivity and half-life:**
+
+- **Divides by twice the number**
+- **Halves only once**
+- **Takes away half the start each time**
