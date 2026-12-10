@@ -3,6 +3,11 @@
 # curriculum. Each goal names the levels that practise it; practical goals
 # give an experiment at home instead.
 g2:
+  - goal: what_magnets_pull
+    practise: [magnetism/what_sticks]
+  - goal: magnets_in_the_kitchen
+    kind: practical
+    activity: activity_fridge_magnet
   - goal: things_fall
     kind: practical
     activity: activity_falling_paper
@@ -10,12 +15,22 @@ g2:
     kind: practical
     activity: activity_pepper_spoon
 g4:
+  - goal: magnet_poles
+    practise: [magnetism/poles]
+  - goal: air_pressure
+    kind: practical
+    activity: activity_upside_glass
   - goal: weight_on_the_moon
     practise: [planet_weight/moon]
   - goal: what_a_scale_measures
     kind: practical
     activity: activity_scale_press
 g5:
+  - goal: the_compass
+    practise: [magnetism/compass]
+  - goal: melting_ice
+    kind: practical
+    activity: activity_salty_ice
   - goal: what_floats
     practise: [density/what_floats]
   - goal: acid_or_base
@@ -33,6 +48,10 @@ g6:
   - goal: mass_and_weight
     practise: [planet_weight/giants, planet_weight/every_world]
 g7:
+  - goal: kelvin
+    practise: [temperature/kelvin, temperature/both_ways]
+  - goal: water_pressure
+    practise: [pressure/under_water]
   - goal: atoms
     practise: [periodic_table/protons, periodic_table/symbols]
   - goal: float_or_sink
@@ -44,6 +63,12 @@ g7:
   - goal: ohms_law
     practise: [ohms_law/current, ohms_law/voltage]
 g8:
+  - goal: fahrenheit
+    practise: [temperature/fahrenheit]
+  - goal: kilowatt_hours
+    practise: [energy/kilowatt_hours]
+  - goal: pressure_and_air
+    practise: [pressure/with_the_air]
   - goal: neutrons
     practise: [periodic_table/neutrons]
   - goal: density
@@ -53,6 +78,12 @@ g8:
   - goal: gravity_on_other_worlds_in_newtons
     practise: [planet_weight/newton_worlds]
 g9:
+  - goal: temperature_both_ways
+    practise: [temperature/fahrenheit_both]
+  - goal: energy_in_minutes
+    practise: [energy/minutes, energy/with_units]
+  - goal: force_and_area
+    practise: [pressure/force_and_area]
   - goal: the_whole_atom
     practise: [periodic_table/every_question]
   - goal: density_decimals
@@ -65,6 +96,8 @@ g10:
   - goal: small_currents
     practise: [ohms_law/milliamperes]
 a:
+  - goal: heat_energy_pressure
+    practise: [temperature/everything, energy/joules, pressure/everything]
   - goal: the_whole_table
     practise: [periodic_table/whole_table]
   - goal: all_of_it

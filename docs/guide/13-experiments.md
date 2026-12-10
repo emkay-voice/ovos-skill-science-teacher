@@ -1,6 +1,6 @@
 # The experiments
 
-4 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
+7 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
 
 The guess is never wrong: whatever the child guessed, the teacher says what happened and why, and "you thought something else – that's what experiments are for".
 
@@ -91,3 +91,69 @@ The guess is never wrong: whatever the child guessed, the teacher says what happ
 - *Simple:* Red cabbage has a colour in it that changes. In something acidic, like vinegar, it turns pink. In something basic, like baking soda, it turns green or blue. So the red cabbage water can tell you whether something is acidic or basic!
 - *Normal:* Red cabbage contains a colouring called anthocyanin. It changes colour depending on how acidic or basic things are around it – that's called an indicator. Vinegar is acidic, with a pH of about 3, and turns the colour pink. Baking soda in water is basic, with a pH of about 9, and turns it blue or green. Tap water is nearly neutral, so the third glass stayed purple. You can try lemon juice or a fizzy drink and see where on the scale they are.
 - *Technical:* The colourings in red cabbage are anthocyanins. Their molecules take up or give off hydrogen ions depending on how many hydrogen ions there are in the solution, and each form absorbs light of a different wavelength. In an acidic solution a red form dominates, around neutral a purple one, and in a basic solution blue and green forms – in a very basic one even yellow. pH is minus the base-ten logarithm of the concentration of hydrogen ions, so every step on the scale is a factor of ten. Vinegar at pH 3 therefore has about a million times more hydrogen ions than the baking soda solution at pH 9.
+
+## The magnet hunt
+
+*Now we're going to find out what a magnet really pulls on!*
+
+**Grade:** grade 2 · **About:** Magnetism · **Grown-up:** ask first
+
+**You need:** a fridge magnet, a metal spoon, a plastic spoon, a piece of kitchen foil.
+
+**Guess.** You'll hold the fridge magnet near a metal spoon, a plastic spoon and a piece of kitchen foil. What do you think about the foil – does the magnet stick, or doesn't it stick?
+
+1. Put the metal spoon, the plastic spoon and the foil on the table. Tell me when you're ready.
+2. Hold the magnet near the metal spoon and then near the plastic spoon. Can you feel whether it pulls? Tell me when you've tried.
+3. Now hold the magnet near the foil. Watch closely! Tell me when you've seen it.
+
+**See.** What happened with the foil? Did the magnet stick, or didn't it stick? – What usually happens is that the magnet pulls on the metal spoon, but not at all on the foil or the plastic spoon. Some stainless steel spoons aren't magnetic either – then try a tin can.
+
+**Explain** (at the learner's level):
+
+- *Simple:* Kitchen foil is a metal, but it's made of aluminium – and magnets only pull on iron and a few other metals. The spoon is steel, and steel is mostly iron. That's why!
+- *Normal:* Only a few metals are magnetic at room temperature: iron, nickel and cobalt – and steel, because it's mostly iron. In them the tiny magnets in the atoms can line up when a magnet comes close, and then they're pulled. Aluminium, copper, gold and silver can't, so kitchen foil isn't pulled, even though it's a metal.
+- *Technical:* Iron, nickel and cobalt are ferromagnetic: the electrons' magnetic moments are ordered in small regions, domains, which an outside field can line up, so the material is pulled strongly. Aluminium is paramagnetic and pulled so weakly you can't feel it, and copper, silver and gold are diamagnetic and pushed away a tiny bit. Austenitic stainless steel has a different crystal structure and is often not magnetic at all.
+
+## The cup upside down
+
+*Now we're going to see whether air can hold water up!*
+
+**Grade:** grade 4 · **About:** Pressure · **Grown-up:** ask first
+
+**You need:** a plastic cup, water from the tap, a piece of card from a cereal box, a big bowl or the kitchen sink.
+
+**Guess.** You'll fill a cup with water, put a piece of card on top and turn it upside down. What do you think happens when you let go of the card? Does the water fall out, or does it stay in the cup?
+
+1. Fill the plastic cup right to the brim with water from the tap. Tell me when it's full.
+2. Put the card on top of the cup and hold it with one hand. Then turn the cup upside down over the bowl or the sink. Tell me when you're ready.
+3. Now carefully take your hand off the card – and only hold the cup. Watch closely! Tell me when you've seen what happens.
+
+**See.** What happened? Did the water fall out, or did it stay in the cup? – What usually happens is that the card stays put and the water stays in the cup. Did it fall out? Then there was probably air in the cup – try again, and fill it right up.
+
+**Explain** (at the learner's level):
+
+- *Simple:* The air all around us presses on everything from every side – also from underneath on the card. That push is stronger than the water in the cup, so the card is held up!
+- *Normal:* The air above us actually weighs something: it presses with about 1 bar, as much as 10 metres of water. The air presses on the card from underneath. Inside the cup there's only water and no air to press back, so the air's push from underneath is bigger than the water's weight – and the card stays put.
+- *Technical:* The atmosphere's pressure is about 101 kilopascals, so on a card of 50 square centimetres the air presses with about 500 newtons – many times more than the weight of the water in the cup. Inside the cup the pressure at the card can only drop if air gets in; the water's surface tension at the rim keeps it sealed. If a bubble of air gets in, the pressures even out and the water falls.
+
+## The ice cubes
+
+*Now we're going to see what salt does to ice!*
+
+**Grade:** grade 5 · **About:** Temperature · **Grown-up:** ask first
+
+**You need:** two ice cubes, two plates, a little salt.
+
+**Guess.** You'll put an ice cube on each plate and sprinkle salt on one of them. What do you think – does the one with salt melt first, the one without salt first, or do they melt just as fast?
+
+1. Put an ice cube on each plate. Tell me when you're ready.
+2. Sprinkle a little salt on one of the ice cubes. Leave the other one as it is. Tell me when you've done it.
+3. Wait five minutes, then look closely at both ice cubes. Tell me when you've seen them.
+
+**See.** What did you see? Did the one with salt melt first, the one without salt first, or just as fast? – What usually happens is that the ice cube with salt melts faster – there's more water on the plate, and it gets smaller.
+
+**Explain** (at the learner's level):
+
+- *Simple:* Salt makes ice melt at a lower temperature. So the ice with salt melts, even though it's just as cold. That's why salt is put on the roads in winter!
+- *Normal:* Pure water freezes at 0 degrees. When salt dissolves in the water on the ice's surface, the freezing point goes down – salt water can be several degrees below 0 without freezing. So the ice with salt melts, even though the temperature is the same. That's why roads are salted when it freezes.
+- *Technical:* The salt dissolves in the thin film of water on the ice and lowers the freezing point – a colligative property that depends on the number of dissolved particles, not on which they are. Sodium chloride gives two ions per formula unit and can lower the freezing point to about minus 21 degrees. As the ice melts it takes latent heat from around it, so the mixture gets colder than 0 degrees – that's how ice cream was made with ice and salt before there were freezers.

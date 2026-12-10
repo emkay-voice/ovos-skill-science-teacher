@@ -29,7 +29,7 @@ from . import explain, homework, speech
 from .drawing import draw
 from .engines import all_engines
 from .sessions import Again, Experiment, Explain, experiment_for, experiments
-from .tables import gravity, materials, ph
+from .tables import gravity, load, materials, ph
 
 
 class ScienceTeacherSkill(TeacherSkill):
@@ -94,7 +94,11 @@ class ScienceTeacherSkill(TeacherSkill):
                 return "planet_weight", p
         for eid, find in (("periodic_table", lambda u: homework.periodic(u, self.lang, self._phrases())),
                           ("density", lambda u: homework.density(u, self.lang, self._phrases(), list(materials()))),
-                          ("ph_scale", lambda u: homework.ph_question(u, self.lang, self._phrases(), list(ph())))):
+                          ("ph_scale", lambda u: homework.ph_question(u, self.lang, self._phrases(), list(ph()))),
+                          ("temperature", lambda u: homework.temperature(u, self.lang, self._phrases())),
+                          ("energy", lambda u: homework.energy(u, self.lang, self._phrases())),
+                          ("pressure", lambda u: homework.pressure(u, self.lang, self._phrases())),
+                          ("magnetism", lambda u: homework.magnetic(u, self._phrases(), list(load("magnetic"))))):
             found = find(utterance)
             p = self.engines[eid].problem_for(found) if found else None
             if p:

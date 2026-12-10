@@ -1,0 +1,14 @@
+# Water pressure under the surface (grade 7), the air's bar on top (grade 8),
+# p = F : A (grade 9).
+- id: under_water
+  grade: g7
+  params: {forms: [depth]}
+- id: with_the_air
+  grade: g8
+  params: {forms: [depth, depth_total]}
+- id: force_and_area
+  grade: g9
+  params: {forms: [force_area]}
+- id: everything
+  grade: a
+  params: {forms: [depth_total, force_area], units: true}

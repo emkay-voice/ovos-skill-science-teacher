@@ -20,7 +20,7 @@ from .units import VOC, Measured, written
 #: data fields that hold an id, and the dialog that says it
 WORDS = {"thing": "thing_", "body": "body_", "unit": "unitword_", "kind": "word_", "state": "word_",
          "material": "material_", "thing_ph": "phthing_", "thing_ph_2": "phthing_", "lower": "phthing_",
-         "shape": "shape_"}
+         "shape": "shape_", "device": "device_", "material_m": "material_m_", "pole_a": "pole_", "pole_b": "pole_"}
 #: fields whose value may be any choice: an element, a thing on the pH scale or a word
 CHOICE_FIELDS = ("answer", "choices")
 

@@ -350,3 +350,38 @@ def test_matter_homework(lang, said, engine, data):
              "density": lambda: homework.density(said, lang, voc(lang), list(materials())),
              "ph": lambda: homework.ph_question(said, lang, voc(lang), list(ph()))}[engine]()
     assert found == data
+
+
+@pytest.mark.parametrize("lang,said,engine,data", [
+    ("da-DK", "hvor mange kelvin er 20 grader celsius", "temperature", {"value": 20, "from": "°C", "to": "K"}),
+    ("da-DK", "hvad er minus 40 grader celsius i fahrenheit", "temperature",
+     {"value": -40, "from": "°C", "to": "°F"}),
+    ("en-US", "how many degrees celsius is 300 kelvin", "temperature", {"value": 300, "from": "K", "to": "°C"}),
+    ("da-DK", "hvor mange kilowatttimer bruger 2000 watt i 6 minutter", "energy",
+     {"w": 2000, "hours": 0.1, "minutes": 6}),
+    ("en-US", "how many kilowatt hours does a 100 watt tv use in 3 hours", "energy",
+     {"w": 100, "hours": 3, "minutes": None}),
+    ("da-DK", "hvad er trykket 30 meter under vandet", "pressure", {"h": 30}),
+    ("en-US", "what is the pressure when 600 newtons press on 2 square metres", "pressure", {"f": 600, "a": 2}),
+    ("da-DK", "er kobber magnetisk", "magnetic", {"material_m": "copper_wire"}),
+    ("en-US", "is a paper clip magnetic", "magnetic", {"material_m": "paper_clip"}),
+])
+def test_forces_homework(lang, said, engine, data):
+    from ovos_skill_science_teacher.tables import load
+    found = {"temperature": lambda: homework.temperature(said, lang, voc(lang)),
+             "energy": lambda: homework.energy(said, lang, voc(lang)),
+             "pressure": lambda: homework.pressure(said, lang, voc(lang)),
+             "magnetic": lambda: homework.magnetic(said, voc(lang), list(load("magnetic")))}[engine]()
+    assert found == data
+    eid = {"magnetic": "magnetism"}.get(engine, engine)
+    assert next(e for e in ENGINES if e.id == eid).problem_for(found) is not None
+
+
+def test_forces_answers():
+    by = {e.id: e for e in ENGINES}
+    assert by["temperature"].problem_for({"value": 20, "from": "°C", "to": "K"}).answer == 293
+    assert by["temperature"].problem_for({"value": -40, "from": "°C", "to": "°F"}).answer == -40
+    assert by["energy"].problem_for({"w": 2000, "hours": 0.1, "minutes": 6}).answer == 0.2
+    assert by["pressure"].problem_for({"f": 600, "a": 2}).answer == 300
+    assert by["pressure"].problem_for({"h": 30}).answer == 3
+    assert by["magnetism"].problem_for({"material_m": "copper_wire"}).answer == "not_attracted"

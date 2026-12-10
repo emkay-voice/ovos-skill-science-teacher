@@ -6,19 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Naturwissenschaftslehrer",
- "description": "Physik und Chemie gemeinsam erklärt und ausgerechnet, für alle: das ohmsche Gesetz mit dem Stromkreis an der Tafel, was du auf anderen Himmelskörpern wiegen würdest, das Periodensystem und das Atom, schwimmen oder sinken, die pH-Skala und Versuche zu Hause mit Dingen aus der Küche – jede Erklärung in drei Stufen. Die Texte sind noch nicht von einer Physiklehrkraft geprüft und maschinell übersetzt.",
+ "description": "Physik und Chemie gemeinsam erklärt und ausgerechnet, für alle: das ohmsche Gesetz mit dem Stromkreis an der Tafel, was du auf anderen Himmelskörpern wiegen würdest, das Periodensystem und das Atom, schwimmen oder sinken, die pH-Skala, Temperatur, Energie und Kilowattstunden, Druck und Magnete, und Versuche zu Hause mit Dingen aus der Küche – jede Erklärung in drei Stufen. Die Texte sind noch nicht von einer Physiklehrkraft geprüft und maschinell übersetzt.",
  "examples": [
-  "Bring mir Physik bei.",
-  "Kannst du mir das ohmsche Gesetz beibringen?",
-  "Wollen wir ein paar Aufgaben zu Gewicht auf anderen Himmelskörpern machen?",
-  "Erklär mir das Periodensystem noch mal.",
-  "Lass uns schwimmen oder sinken wiederholen.",
-  "Es ist Schulzeit!",
-  "Was lernen wir heute?",
   "Wie rechnet man den Strom aus, wenn U 9 Volt und R 3 Ohm ist?",
   "Was wiege ich auf dem Mond, wenn ich 30 Kilogramm wiege?",
   "Was ist das ohmsche Gesetz?",
+  "Erklär es einfacher.",
   "Technischer.",
+  "Lass uns ein Experiment machen.",
   "Was ist der Unterschied zwischen Masse und Gewicht?"
  ],
  "tags": [

@@ -245,6 +245,202 @@ Every topic is taught the same way – I show you, we do one together, you pract
 ![](boards/ph_scale-more_acidic-0.svg) ![](boards/ph_scale-more_acidic-1.svg)
 
 
+## 6. Temperature
+
+*Temperature is measured in degrees. We use Celsius: water freezes at 0 and boils at 100. Kelvin has steps of the same size, but starts at absolute zero, minus 273 degrees Celsius, where nothing can get colder. And in the USA they use Fahrenheit, where the steps are smaller.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| kelvin | grade 7 | forms: c_to_k; range: everyday |
+| both ways | grade 7 | forms: c_to_k, k_to_c; range: wide |
+| fahrenheit | grade 8 | forms: c_to_f; range: everyday |
+| fahrenheit both | grade 9 | forms: c_to_f, f_to_c; range: wide; units |
+| everything | adult | forms: c_to_k, k_to_c, c_to_f, f_to_c; range: extreme; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Temperature, here we go, Ida!  
+> **Emkay:** Temperature is measured in degrees. We use Celsius: water freezes at 0 and boils at 100. Kelvin has steps of the same size, but starts at absolute zero, minus 273 degrees Celsius, where nothing can get colder. And in the USA they use Fahrenheit, where the steps are smaller.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** How many degrees Fahrenheit is 15 degrees Celsius?  
+> **Emkay:** Fahrenheit has smaller steps: 9 Fahrenheit degrees for every 5 Celsius degrees, and 0 degrees Celsius is 32 Fahrenheit. So first times 9 and divide by 5, then add 32.  
+> **Emkay:** 15 times 9 divided by 5 is 27.  
+> **Emkay:** 27 plus 32 is 59 degrees Fahrenheit.  
+> **Emkay:** 15 degrees Celsius is 59 degrees Fahrenheit.  
+> **Emkay:** Now let's do one together.  
+> **Emkay:** How many degrees Fahrenheit is 5 degrees Celsius?  
+> **Emkay:** Fahrenheit has smaller steps: 9 Fahrenheit degrees for every 5 Celsius degrees, and 0 degrees Celsius is 32 Fahrenheit. So first times 9 and divide by 5, then add 32.  
+> **Emkay:** What is 5 times 9 divided by 5?  
+> *Learner:* 9  
+> **Emkay:** Right.  
+> **Emkay:** 5 times 9 divided by 5 is 9.  
+> **Emkay:** What is 9 plus 32?  
+> *Learner:* 82  
+> **Emkay:** Let's look at it together:  
+> **Emkay:** 9 plus 32 is 41 degrees Fahrenheit.  
+> **Emkay:** And the answer is?  
+> *Learner:* 41  
+> **Emkay:** Right! It's 41.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** How many degrees Fahrenheit is -20 degrees Celsius?  
+> *Learner:* -4  
+> **Emkay:** Yes, -4!  
+> **Emkay:** Here's the next.  
+> **Emkay:** How many degrees Fahrenheit is 20 degrees Celsius?  
+> *Learner:* 68  
+> **Emkay:** Exactly!  
+> **Emkay:** 2 of 2 right today, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/temperature-fahrenheit-0.svg) ![](boards/temperature-fahrenheit-1.svg)
+
+
+## 7. Energy and kilowatt-hours
+
+*Energy is power times time. A 2000-watt kettle boiling for half an hour uses 2 kilowatts times half an hour – that's 1 kilowatt-hour. Kilowatt-hours are what you pay for on the electricity bill.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| kilowatt hours | grade 8 | forms: kwh_hours |
+| minutes | grade 9 | forms: kwh_minutes, kwh_hours |
+| with units | grade 9 | forms: kwh_minutes, kwh_hours; units |
+| joules | adult | forms: joules, kwh_minutes; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Energy and kilowatt-hours, here we go, Ida!  
+> **Emkay:** Energy is power times time. A 2000-watt kettle boiling for half an hour uses 2 kilowatts times half an hour – that's 1 kilowatt-hour. Kilowatt-hours are what you pay for on the electricity bill.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** A TV uses 100 watts and is on for 90 minutes. How many kilowatt-hours does it use?  
+> **Emkay:** The power is 100 watts, and the time is 90 minutes.  
+> **Emkay:** First watts into kilowatts: 1000 watts is 1 kilowatt, so 100 watts is 0.1 kilowatts.  
+> **Emkay:** Then minutes into hours: 60 minutes is 1 hour, so 90 minutes is 1.5 hours.  
+> **Emkay:** Energy is power times time: 0.1 kilowatts times 1.5 hours is 0.15 kilowatt-hours.  
+> **Emkay:** It uses 0.15 kilowatt-hours.  
+> **Emkay:** Now you help me with this one.  
+> **Emkay:** A toaster uses 900 watts and is on for 12 minutes. How many kilowatt-hours does it use?  
+> **Emkay:** The power is 900 watts, and the time is 12 minutes.  
+> **Emkay:** How many kilowatts is 900 watts?  
+> *Learner:* 0.9  
+> **Emkay:** Right.  
+> **Emkay:** First watts into kilowatts: 1000 watts is 1 kilowatt, so 900 watts is 0.9 kilowatts.  
+> **Emkay:** How many hours is 12 minutes?  
+> *Learner:* 0.4  
+> **Emkay:** Let's look at it together:  
+> **Emkay:** Then minutes into hours: 60 minutes is 1 hour, so 12 minutes is 0.2 hours.  
+> **Emkay:** What is 0.9 times 0.2?  
+> *Learner:* 0.18  
+> **Emkay:** Yes!  
+> **Emkay:** Energy is power times time: 0.9 kilowatts times 0.2 hours is 0.18 kilowatt-hours.  
+> **Emkay:** And the answer is?  
+> *Learner:* 0.18  
+> **Emkay:** Right! It's 0.18.  
+> **Emkay:** Now you try on your own. 2 of them.  
+> **Emkay:** A phone charger uses 20 watts and is on for 2 hours. How many kilowatt-hours does it use?  
+> *Learner:* 0.04  
+> **Emkay:** Exactly!  
+> **Emkay:** And another.  
+> **Emkay:** A vacuum cleaner uses 800 watts and is on for 45 minutes. How many kilowatt-hours does it use?  
+> *Learner:* 0.6  
+> **Emkay:** That's it!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Thanks for today!  
+
+**On the screen:**
+
+![](boards/energy-minutes-0.svg) ![](boards/energy-minutes-1.svg)
+
+
+## 8. Pressure
+
+*Pressure is how hard something presses on an area: the force divided by the area. The same weight on a small area presses much harder – that's why a knife cuts, and why you don't sink into the snow with snowshoes. And under water the water above presses: every 10 metres adds about 1 bar.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| under water | grade 7 | forms: depth |
+| with the air | grade 8 | forms: depth, depth_total |
+| force and area | grade 9 | forms: force_area |
+| everything | adult | forms: depth_total, force_area; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Pressure, here we go, Ida!  
+> **Emkay:** Pressure is how hard something presses on an area: the force divided by the area. The same weight on a small area presses much harder – that's why a knife cuts, and why you don't sink into the snow with snowshoes. And under water the water above presses: every 10 metres adds about 1 bar.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** How much more pressure is there 25 metres under water than at the surface – in bar?  
+> **Emkay:** For every 10 metres of water the pressure goes up by about 1 bar – as much as all the air above us.  
+> **Emkay:** 25 metres is 25 divided by 10 – so 2.5 bar more.  
+> **Emkay:** The pressure is about 2.5 bar more.  
+> **Emkay:** Now you help me with this one.  
+> **Emkay:** How much more pressure is there 5 metres under water than at the surface – in bar?  
+> **Emkay:** For every 10 metres of water the pressure goes up by about 1 bar – as much as all the air above us.  
+> **Emkay:** What is 5 divided by 10?  
+> *Learner:* 0.5  
+> **Emkay:** Spot on.  
+> **Emkay:** 5 metres is 5 divided by 10 – so 0.5 bar more.  
+> **Emkay:** So what do we get?  
+> *Learner:* 1  
+> **Emkay:** The pressure is about 0.5 bar more.  
+> **Emkay:** Now it's your turn. I've got 2 for you.  
+> **Emkay:** A diver is 10 metres under water. How big is the pressure altogether, when the air above the water presses 1 bar too?  
+> *Learner:* 2  
+> **Emkay:** Good thinking – 2.  
+> **Emkay:** Next one.  
+> **Emkay:** How much more pressure is there 50 metres under water than at the surface – in bar?  
+> *Learner:* 5  
+> **Emkay:** Well done, 5 is right.  
+> **Emkay:** 2 of 2 right today, Ida.  
+> **Emkay:** Good work. See you next time!  
+
+**On the screen:**
+
+![](boards/pressure-with_the_air-0.svg) ![](boards/pressure-with_the_air-1.svg)
+
+
+## 9. Magnets
+
+*A magnet pulls on iron – and on steel, which is mostly iron. But not on all metals: aluminium, copper, gold and silver aren't magnetic at all. Every magnet has a north pole and a south pole. Opposite poles pull on each other, and the same poles push each other away.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| what sticks | grade 2 | forms: attracts |
+| poles | grade 4 | forms: poles, attracts |
+| compass | grade 5 | forms: compass, poles, attracts |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Magnets, here we go, Ida!  
+> **Emkay:** A magnet pulls on iron – and on steel, which is mostly iron. But not on all metals: aluminium, copper, gold and silver aren't magnetic at all. Every magnet has a north pole and a south pole. Opposite poles pull on each other, and the same poles push each other away.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** Does a magnet pull on a steel spoon?  
+> **Emkay:** A steel spoon is made of iron or steel, and iron is magnetic. So the magnet pulls on it.  
+> **Emkay:** A steel spoon: the magnet pulls on it.  
+> **Emkay:** The next one we'll do together.  
+> **Emkay:** If you hold a magnet near an iron nail – is it pulled to the magnet?  
+> *Learner:* pulls on it  
+> **Emkay:** Well done, pulls on it is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** Does a magnet pull on kitchen foil?  
+> *Learner:* 1  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** Think of whether it's made of iron or steel.  
+> **Emkay:** What do you think now?  
+> *Learner:* doesn't pull on it  
+> **Emkay:** That's it – doesn't pull on it. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** If you hold a magnet near a piece of paper – is it pulled to the magnet?  
+> *Learner:* doesn't pull on it  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/magnetism-what_sticks-0.svg) ![](boards/magnetism-what_sticks-1.svg)
+
+
 ## Typical mistakes
 
 When an answer is wrong in a way we know, the teacher says what probably happened instead of just "no":
@@ -295,3 +491,38 @@ When an answer is wrong in a way we know, the teacher says what probably happene
 - **Thinks a higher pH is more acidic**
 - **Swaps acidic and basic**
 - **Multiplies the steps by ten**
+
+**Temperature:**
+
+- **Forgets the unit**
+- **Forgets the 32**
+- **Forgets the 9/5**
+- **Turns 9/5 upside down**
+- **Adds where you take away**
+- **Wrong unit**
+
+**Energy and kilowatt-hours:**
+
+- **Divides instead of multiplying**
+- **Answers in kilojoules**
+- **Forgets both kilowatts and hours**
+- **Forgets minutes into hours**
+- **Forgets to divide by 1000**
+- **Forgets the unit**
+- **Wrong unit**
+
+**Pressure:**
+
+- **Forgets the unit**
+- **Forgets the air's pressure**
+- **Multiplies force and area**
+- **Ten times too much at depth**
+- **Divides the wrong way round**
+- **Wrong unit**
+
+**Magnets:**
+
+- **Swaps magnetic and not magnetic**
+- **Thinks the north end points south**
+- **Thinks all metals are magnetic**
+- **Swaps pull and push**

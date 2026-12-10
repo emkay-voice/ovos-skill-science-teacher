@@ -122,6 +122,46 @@ Every idea is explained at three levels, with a picture in your head. The teache
 
 **Technical.** pH is minus the base-ten logarithm of the concentration of hydrogen ions, in moles per litre. Pure water at 25 degrees has a concentration of 10 to the minus 7, so pH 7. Because the scale is logarithmic, one step is a factor of ten. The ocean's pH has fallen from about 8.2 to 8.1 since industrialisation, because the ocean takes up carbon dioxide – it sounds little, but it is about 25 percent more hydrogen ions. The body keeps the blood very precisely between 7.35 and 7.45 with its buffers.
 
+## Magnetism
+
+**Simple.** A magnet can pull on things made of iron without touching them. Every magnet has two ends, a north pole and a south pole. Two different ends pull on each other, two of the same push each other away. The Earth is a giant magnet too – that's why a compass works.
+
+**Normal.** A magnet has a magnetic field around it, strongest at the poles. Opposite poles attract, the same poles repel. Only a few materials are magnetic: iron, nickel and cobalt, and steel, because it's mostly iron. The Earth has a magnetic field because there's liquid iron deep inside it – and that makes the compass needle point north. A current in a wire makes a magnetic field too: that's how an electromagnet and an electric motor work.
+
+**Technical.** Magnetism comes from moving electric charges and from the electrons' own magnetic moment, their spin. In ferromagnetic materials like iron the moments are ordered in domains, which an outside field can line up. Above the Curie temperature, 770 degrees for iron, the order disappears. The Earth's field is made by currents in the liquid outer core – a geodynamo – and flips polarity at irregular intervals of hundreds of thousands of years. Magnetic field strength is measured in tesla.
+
+## Temperature
+
+**Simple.** Temperature is how hot or cold something is. We measure it in degrees with a thermometer. Water freezes into ice at 0 degrees and boils at 100 degrees. The hotter something is, the faster the tiny bits in it move.
+
+**Normal.** Temperature tells you how fast the molecules in a substance are moving – the hotter, the faster they dance. We use Celsius, where water freezes at 0 and boils at 100. Kelvin has the same steps, but starts at absolute zero, minus 273 degrees Celsius, where the molecules almost stand still. In the USA they use Fahrenheit: water freezes at 32 and boils at 212. Heat always moves from the hot towards the cold.
+
+**Technical.** Temperature is a measure of the average kinetic energy of a substance's particles. Kelvin is the SI unit, and its zero is absolute zero, minus 273.15 degrees Celsius, which can never quite be reached. Heat moves by conduction, by convection in liquids and gases, and by radiation. When a substance melts or boils, the heat added goes into breaking bonds, so the temperature stands still until it has all melted or boiled away.
+
+## Energy
+
+**Simple.** Energy is what makes things happen: things moving, shining, making a noise or getting hot. Energy never disappears – it just changes form. When you switch on a lamp, electrical energy becomes light and a bit of heat.
+
+**Normal.** Energy comes in many forms: movement, heat, light, electricity and the chemical energy in food and fuel. It can't be made or destroyed, only changed – that's called conservation of energy. Energy is measured in joules. On the electricity bill you pay for kilowatt-hours: a kilowatt-hour is 1000 watts for an hour, for example a 2000-watt kettle for half an hour. Renewable energy like wind and sun keeps coming; fossil energy like oil and coal runs out.
+
+**Technical.** Energy is the ability to do work and is measured in joules: one joule is one newton through one metre, or one watt for one second. A kilowatt-hour is 3.6 million joules. In every change some of the energy goes into heat that can't be used again; the ratio of the useful energy to the energy put in is the efficiency. An LED bulb turns about 40 percent of the electricity into light, an old incandescent bulb only about 5.
+
+## Pressure
+
+**Simple.** Pressure is how hard something presses on a spot. If you stand on one toe, you press much harder on the floor than with your whole foot – it's the same weight on a smaller spot. The air presses on us all the time too, and water presses harder the deeper you dive.
+
+**Normal.** Pressure is force divided by area: p equals F divided by A, measured in pascals. The same force on a small area gives a big pressure – that's why a sharp knife cuts and why snowshoes don't sink. The air above us presses with about 1 bar. In water the pressure goes up by about 1 bar for every 10 metres. That's why your ears pop when you dive or fly.
+
+**Technical.** Pressure is force per area; a pascal is a newton per square metre, and a bar is 100,000 pascals. In a liquid the pressure at depth h equals rho times g times h on top of the pressure at the surface, whatever the container's shape. Air pressure at sea level is about 101 kilopascals and falls with height – at 5.5 kilometres it is halved. Pressure differences drive the wind, and a pressure cooker raises water's boiling point to about 120 degrees.
+
+## Vacuum
+
+**Simple.** A vacuum is a space with no air at all. Out in space it is almost a vacuum – that's why astronauts wear suits. Sound can't get through a vacuum, so space is completely silent.
+
+**Normal.** A vacuum is a space with no matter in it, not even air. It doesn't suck by itself – it's the air outside that presses. When you drink through a straw, you take air out of the straw, and then the air's pressure on the drink in the glass pushes it up. Sound is vibrations in the air, so it can't go through a vacuum. Space is almost a vacuum, and astronauts need suits with air and pressure.
+
+**Technical.** A perfect vacuum doesn't exist; even the space between galaxies has a few atoms per cubic metre. A vacuum has zero pressure, so the forces come from the pressure around it: a suction cup is held by the air's 101 kilopascals. Otto von Guericke showed it in 1654 with two half-spheres that 16 horses couldn't pull apart once the air had been pumped out. Light can go through a vacuum because it is electromagnetic waves, but sound needs something to vibrate in.
+
 ## The picture in your head
 
 Ohm's law is drawn as water in a pipe while it is said:

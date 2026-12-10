@@ -1,0 +1,13 @@
+# Energy and kWh on the electricity bill (grade 8–9), joules for grown-ups.
+- id: kilowatt_hours
+  grade: g8
+  params: {forms: [kwh_hours]}
+- id: minutes
+  grade: g9
+  params: {forms: [kwh_minutes, kwh_hours]}
+- id: with_units
+  grade: g9
+  params: {forms: [kwh_minutes, kwh_hours], units: true}
+- id: joules
+  grade: a
+  params: {forms: [joules, kwh_minutes], units: true}

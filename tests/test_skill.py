@@ -129,3 +129,15 @@ def test_matter_answered_in_the_pipeline(skill, monkeypatch):
     lang(monkeypatch, "en-US")
     assert skill.answer_question("does gold float")["answer"] == "Gold sinks in water."
     assert "26 protons" in skill.answer_question("how many protons does iron have")["answer"]
+
+
+def test_forces_answered_in_the_pipeline(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    assert skill.answer_question("hvor mange kelvin er 20 grader celsius")["answer"] == "20 grader celsius er 293 kelvin."
+    assert skill.answer_question("er kobber magnetisk")["answer"] == "En kobbertråd: magneten trækker ikke i det."
+    assert skill.answer_question("hvad er trykket 30 meter under vandet")["answer"] == "Trykket er omkring 3 bar større."
+    assert skill.answer_question("hvad er tryk")["experiment"] == "upside_glass"
+    assert skill.answer_question("hvad er magnetisme")["experiment"] == "fridge_magnet"
+    lang(monkeypatch, "en-US")
+    a = skill.answer_question("how many kilowatt hours does a 2000 watt kettle use in 6 minutes")
+    assert a["answer"] == "It uses 0.2 kilowatt-hours."

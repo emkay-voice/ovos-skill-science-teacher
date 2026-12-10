@@ -6,19 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Naturfaglærer",
- "description": "Fysikk og kjemi forklart og regnet ut sammen for alle: Ohms lov med kretsen på tavla, hva du ville veid på andre kloder, det periodiske systemet og atomet, flyte eller synke, pH-skalaen, og forsøk hjemme med ting fra kjøkkenet – hver forklaring i tre nivåer. Tekstene er ikke gjennomgått av en fysikklærer ennå og er maskinoversatt.",
+ "description": "Fysikk og kjemi forklart og regnet ut sammen for alle: Ohms lov med kretsen på tavla, hva du ville veid på andre kloder, det periodiske systemet og atomet, flyte eller synke, pH-skalaen, temperatur, energi og kilowattimer, trykk og magneter, og forsøk hjemme med ting fra kjøkkenet – hver forklaring i tre nivåer. Tekstene er ikke gjennomgått av en fysikklærer ennå og er maskinoversatt.",
  "examples": [
-  "Lær meg naturfag.",
-  "Kan du lære meg ohms lov?",
-  "Skal vi gjøre noen oppgaver i vekt på andre kloder?",
-  "Forklar det periodiske systemet en gang til.",
-  "La oss repetere flyte eller synke.",
-  "Det er skoletid!",
-  "Hva skal vi lære i dag?",
   "Hvordan regner man ut strømmen når U er 9 volt og R er 3 ohm?",
   "Hva veier jeg på månen hvis jeg veier 30 kilo?",
   "Hva er Ohms lov?",
+  "Forklar det enklere.",
   "Mer teknisk.",
+  "La oss gjøre et forsøk.",
   "Hva er forskjellen på masse og vekt?"
  ],
  "tags": [

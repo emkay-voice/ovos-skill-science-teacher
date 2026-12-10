@@ -1,0 +1,11 @@
+# Magnets from the youngest: what they pull on (grade 2), poles (grade 4),
+# the compass (grade 5).
+- id: what_sticks
+  grade: g2
+  params: {forms: [attracts]}
+- id: poles
+  grade: g4
+  params: {forms: [poles, attracts]}
+- id: compass
+  grade: g5
+  params: {forms: [compass, poles, attracts]}

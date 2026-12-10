@@ -1,0 +1,15 @@
+# Does a fridge magnet pull on it? At room temperature only iron, nickel and
+# cobalt are ferromagnetic (and steel, which is mostly iron); other metals are
+# not. Our own small table of everyday things – the source says why.
+iron_nail:      {magnetic: true,  metal: true,  source: "own: iron is ferromagnetic (Wikidata Q677, Q184742)", checked: 2026-12-10}
+steel_spoon:    {magnetic: true,  metal: true,  source: "own: most steel is mostly iron and ferromagnetic (Wikidata Q11427); some stainless steel is not", checked: 2026-12-10}
+paper_clip:     {magnetic: true,  metal: true,  source: "own: paper clips are steel wire (Wikidata Q11427)", checked: 2026-12-10}
+tin_can:        {magnetic: true,  metal: true,  source: "own: tin cans are tin-plated steel (Wikidata Q11427)", checked: 2026-12-10}
+aluminium_foil: {magnetic: false, metal: true,  source: "own: aluminium is paramagnetic, not ferromagnetic (Wikidata Q663)", checked: 2026-12-10}
+copper_wire:    {magnetic: false, metal: true,  source: "own: copper is diamagnetic (Wikidata Q753)", checked: 2026-12-10}
+gold_ring:      {magnetic: false, metal: true,  source: "own: gold is diamagnetic (Wikidata Q897)", checked: 2026-12-10}
+silver_ring:    {magnetic: false, metal: true,  source: "own: silver is diamagnetic (Wikidata Q1090)", checked: 2026-12-10}
+plastic_spoon:  {magnetic: false, metal: false, source: "own: plastic is not magnetic", checked: 2026-12-10}
+wooden_spoon:   {magnetic: false, metal: false, source: "own: wood is not magnetic", checked: 2026-12-10}
+glass:          {magnetic: false, metal: false, source: "own: glass is not magnetic", checked: 2026-12-10}
+paper:          {magnetic: false, metal: false, source: "own: paper is not magnetic", checked: 2026-12-10}

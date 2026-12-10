@@ -33,10 +33,12 @@ ROOT = dirname(dirname(os.path.abspath(__file__)))
 GUIDE = join(ROOT, "docs", "guide")
 PICS = join(GUIDE, "boards")
 LANG = "en-US"
-PREFIX = {"ohms_law": "oh_", "planet_weight": "pw_", "periodic_table": "pt_", "density": "dn_", "ph_scale": "ph_"}
+PREFIX = {"ohms_law": "oh_", "planet_weight": "pw_", "periodic_table": "pt_", "density": "dn_", "ph_scale": "ph_",
+          "temperature": "tc_", "energy": "en_", "pressure": "pr_", "magnetism": "mg_"}
 #: the topics in the guide, and the level whose lesson is shown
 SHOWN = [("ohms_law", "with_units"), ("planet_weight", "moon_and_mars"), ("periodic_table", "protons"),
-         ("density", "float_or_sink"), ("ph_scale", "more_acidic")]
+         ("density", "float_or_sink"), ("ph_scale", "more_acidic"), ("temperature", "fahrenheit"),
+         ("energy", "minutes"), ("pressure", "with_the_air"), ("magnetism", "what_sticks")]
 GENERATED = ["10-topics.md", "11-curriculum-map.md", "12-explanations.md", "13-experiments.md",
              "14-data-and-sources.md", "15-questions.md"]
 
@@ -188,7 +190,7 @@ def topics_page():
         out += ["", f"**{cap(line('topic_' + e.id))}:**", ""]
         for k in names:
             m = k[len("mistake_name_"):]
-            if m.startswith(PREFIX[e.id]) or (m in ("forgot_unit", "wrong_unit") and e.id in ("ohms_law", "planet_weight", "density")):
+            if m.startswith(PREFIX[e.id]) or (m in ("forgot_unit", "wrong_unit") and e.id in ("ohms_law", "planet_weight", "density", "temperature", "energy", "pressure")):
                 out.append(f"- **{line(k)}**")
     return "\n".join(out)
 
@@ -286,6 +288,10 @@ def data_page():
     out += ["", "## The pH scale", "", "| Thing | pH, about | Source | Checked |", "|---|---|---|---|"]
     for tid, v in ph().items():
         out.append(f"| {line('phthing_' + tid)} | {v['ph']} | {v['source']} | {v['checked']} |")
+    out += ["", "## What a magnet pulls on", "", "| Thing | Magnetic | Source | Checked |", "|---|---|---|---|"]
+    for tid, v in load("magnetic").items():
+        out.append(f"| {line('board_material_m_' + tid)} | {'yes' if v['magnetic'] else 'no'} | {v['source']} | "
+                   f"{v['checked']} |")
     out += ["", "## Other sources", "",
             "- **OpenStax** (CC BY 4.0) may be read as a source; every text here is our own.",
             "- **PhET** simulations will only ever be a link, with credit, once their licence has been checked – "
@@ -304,7 +310,9 @@ def questions_page():
              "Which element has the atomic number 8?", "How many protons does carbon have?",
              "How many neutrons does iron have?", "Is sodium a metal?", "Does ice float?",
              "What is the density of a block of 30 grams and 40 cubic centimetres?", "Is vinegar acidic?",
-             "What is pH?"]
+             "What is pH?", "How many kelvin is 20 degrees Celsius?",
+             "How many kilowatt hours does a 2000 watt kettle use in 6 minutes?",
+             "What is the pressure 30 metres under water?", "Is copper magnetic?", "What is a vacuum?"]
     out = ["# Questions it answers", "", "Asked of the assistant at any time – not only in a lesson – the science "
            "teacher answers these through OpenVoiceOS' common query, before Wikipedia and the like, with the same "
            "lines the lessons say, and then offers more: to show how it's worked out, an experiment, or a lesson. "

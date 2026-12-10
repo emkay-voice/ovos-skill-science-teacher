@@ -30,12 +30,23 @@ into the other twelve (see [Languages](#languages)):
   of water on the board: does ice float? does a block of 30 g and 40 cm³?
 - **The pH scale** – acidic, neutral or basic, which is more acidic, and ten
   times for every step – drawn in the red cabbage's colours.
-- **Four experiments at home** – the jumping pepper, the lid and the paper,
-  the kitchen scale and the red cabbage – each as *guess → do → see → explain*.
+- **Temperature** – Celsius to kelvin and back, and Fahrenheit both ways,
+  with two thermometers side by side on the board; "minus 40 degrees" is heard
+  as -40.
+- **Energy and kilowatt-hours** – what a kettle, a TV or a heater uses: watts
+  into kilowatts, minutes into hours, kilowatt-hours as an area on the board –
+  and joules for grown-ups.
+- **Pressure** – 1 bar more for every 10 metres of water, the air's bar on
+  top, and p = F : A with the p-F-A triangle.
+- **Magnets** – from 2nd grade: what a magnet pulls on (not all metals!), the
+  poles, and why the compass points north.
+- **Seven experiments at home** – the jumping pepper, the lid and the paper,
+  the kitchen scale, the red cabbage, the fridge magnet, the cup upside down
+  and ice cubes with salt – each as *guess → do → see → explain*.
 - **Explanations at three levels** – simple, normal and technical – for Ohm's
   law, voltage, current, resistance, power, mass and weight, gravity, static
   electricity, falling, the atom, elements, the periodic table, density, acids
-  and bases, and pH. **"Explain it simpler"** and **"more technical"** always
+  and bases, pH, magnetism, temperature, energy, pressure and the vacuum. **"Explain it simpler"** and **"more technical"** always
   work – teacher-core's levels and commands, shared with the other teachers.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
@@ -58,6 +69,7 @@ you practise.
 - "Which element has number 8?", "how many neutrons does iron have?", "is sodium a metal?", "hvor mange protoner har kulstof?"
 - "Does ice float?", "what is the density of a block of 30 grams and 40 cubic centimetres?", "flyder is i vand?"
 - "Is vinegar acidic?", "is pH 9 acidic or basic?", "er eddike surt?"
+- "How many kelvin is 20 degrees Celsius?", "how many kilowatt hours does a 2000 watt kettle use in 6 minutes?", "hvad er trykket 30 meter under vandet?", "er kobber magnetisk?"
 - "Let's do an experiment", "let's do the experiment with the pepper", "lad os lave forsøget med rødkål"
 - "Show me all the physics examples"
 - "How am I doing in physics?", "it's Sofie's turn"
@@ -91,7 +103,9 @@ resistance, stopping at the current.
 
 Only harmless things from an ordinary kitchen: a plastic spoon, salt and
 pepper, a plate, the lid of a plastic box, kitchen roll, a kitchen scale, an
-apple, red cabbage, glasses, vinegar, baking soda and tap water. Never fire,
+apple, red cabbage, glasses, vinegar, baking soda, tap water, a fridge magnet,
+a metal spoon, kitchen foil, a plastic cup, a piece of a cereal box, a bowl,
+ice cubes and two plates. Never fire,
 sockets or chemicals that aren't in an ordinary kitchen. The teacher always
 asks the child to ask a grown-up before taking the things, and a grown-up has
 to be there when something is hot or sharp – in the red cabbage experiment a
@@ -112,6 +126,8 @@ Every number has a source and the date it was checked, on its own line in
 - **Mass numbers** of the most common isotopes: [NIST Atomic Weights and Isotopic Compositions](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl).
 - **Densities** of the materials: Wikidata (CC0).
 - **pH** of everyday things: NOAA PMEL's [pH scale with some common examples](https://www.pmel.noaa.gov/co2/file/The+pH+scale+with+some+common+examples) (US government work).
+- **What a magnet pulls on**: our own small table, each line saying why
+  (iron, nickel and cobalt are ferromagnetic – Wikidata).
 - Our own small tables – the rules of thumb, the kitchen list – say so.
 - [OpenStax](https://openstax.org) (CC BY 4.0) may be read as a source; every
   text here is our own.

@@ -89,6 +89,23 @@ All 118 elements are in [data/elements.yaml](../../data/elements.yaml), written 
 | seawater | 8.1 | NOAA PMEL, The pH scale with some common examples (average surface ocean) | 2026-12-10 |
 | baking soda dissolved in water | 9 | NOAA PMEL, The pH scale with some common examples | 2026-12-10 |
 
+## What a magnet pulls on
+
+| Thing | Magnetic | Source | Checked |
+|---|---|---|---|
+| nail | yes | own: iron is ferromagnetic (Wikidata Q677, Q184742) | 2026-12-10 |
+| steel spoon | yes | own: most steel is mostly iron and ferromagnetic (Wikidata Q11427); some stainless steel is not | 2026-12-10 |
+| paper clip | yes | own: paper clips are steel wire (Wikidata Q11427) | 2026-12-10 |
+| tin can | yes | own: tin cans are tin-plated steel (Wikidata Q11427) | 2026-12-10 |
+| kitchen foil | no | own: aluminium is paramagnetic, not ferromagnetic (Wikidata Q663) | 2026-12-10 |
+| copper wire | no | own: copper is diamagnetic (Wikidata Q753) | 2026-12-10 |
+| gold ring | no | own: gold is diamagnetic (Wikidata Q897) | 2026-12-10 |
+| silver ring | no | own: silver is diamagnetic (Wikidata Q1090) | 2026-12-10 |
+| plastic spoon | no | own: plastic is not magnetic | 2026-12-10 |
+| wooden spoon | no | own: wood is not magnetic | 2026-12-10 |
+| glass | no | own: glass is not magnetic | 2026-12-10 |
+| paper | no | own: paper is not magnetic | 2026-12-10 |
+
 ## Other sources
 
 - **OpenStax** (CC BY 4.0) may be read as a source; every text here is our own.

@@ -29,8 +29,17 @@ So far it has:
   of water on the board.
 - **The pH scale** – acidic, neutral or basic, which is more acidic, and ten
   times for every step – drawn in the red cabbage's colours.
-- **Four experiments at home** – the jumping pepper, the lid and the paper,
-  the kitchen scale and the red cabbage – each as *guess → do → see → explain*.
+- **Temperature** – Celsius, kelvin and Fahrenheit, with two thermometers
+  side by side on the board.
+- **Energy and kilowatt-hours** – what a kettle or a TV uses, the
+  kilowatt-hours drawn as an area: power times time.
+- **Pressure** – deeper under water, and force over area with the p-F-A
+  triangle.
+- **Magnets** – from 2nd grade: what a magnet pulls on, the poles and the
+  compass.
+- **Seven experiments at home** – the jumping pepper, the lid and the paper,
+  the kitchen scale, the red cabbage, the fridge magnet, the cup upside down
+  and ice cubes with salt – each as *guess → do → see → explain*.
 
 Every idea is explained at three levels, with a picture in your head (current
 as water in a pipe), and **"explain it simpler"** and **"more technical"**
@@ -41,7 +50,7 @@ R is 3 ohms?"* – the teacher answers, and offers to show how it's done.
 
 ## Who it is for
 
-From about 2nd grade (the experiments) to grown-ups (Ohm's law with power and
+From about 2nd grade (the experiments and magnets) to grown-ups (Ohm's law with power and
 milliamperes, and the technical explanations). The teacher picks its level
 from the learner's grade, which a parent sets in the control panel or by
 voice ("Sofie goes to 5th grade").

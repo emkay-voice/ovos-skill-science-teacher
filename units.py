@@ -20,6 +20,11 @@ UNITS = {
     "N": ("N", 1),
     "g/cm³": ("g/cm³", 1), "kg/m³": ("g/cm³", 0.001),
     "cm³": ("cm³", 1), "ml": ("cm³", 1), "l": ("cm³", 1000),
+    "°C": ("°C", 1), "K": ("K", 1), "°F": ("°F", 1),
+    "kWh": ("kWh", 1), "Wh": ("kWh", 0.001), "J": ("J", 1), "kJ": ("J", 1000), "MJ": ("J", 1000000),
+    "Pa": ("Pa", 1), "kPa": ("Pa", 1000), "bar": ("Pa", 100000),
+    "m²": ("m²", 1), "cm²": ("m²", 0.0001),
+    "h": ("h", 1), "min": ("h", 1 / 60), "s": ("h", 1 / 3600), "m": ("m", 1),
 }
 
 #: the voc file that hears each unit (locale/<lang>/unit_<name>.voc)
@@ -27,7 +32,9 @@ VOC = {"A": "ampere", "mA": "milliampere", "V": "volt", "mV": "millivolt", "kV":
        "Ω": "ohm", "kΩ": "kiloohm", "W": "watt", "kW": "kilowatt",
        "kg": "kilogram", "g": "gram", "N": "newton",
        "g/cm³": "gram_per_cm3", "kg/m³": "kilogram_per_m3", "cm³": "cubic_centimetre", "ml": "millilitre",
-       "l": "litre"}
+       "l": "litre", "°C": "celsius", "K": "kelvin", "°F": "fahrenheit", "kWh": "kilowatt_hour",
+       "Wh": "watt_hour", "J": "joule", "kJ": "kilojoule", "MJ": "megajoule", "Pa": "pascal", "kPa": "kilopascal",
+       "bar": "bar", "m²": "square_metre", "cm²": "square_centimetre", "h": "hour", "min": "minute", "s": "second", "m": "metre"}
 
 
 class Measured(float):
@@ -44,6 +51,7 @@ class Measured(float):
 
 class UnitCheck:
     """``check`` for an engine whose answers have a unit (``problem.data["unit"]``).
+    A right value in another unit of the same quantity counts (300 kPa for 3 bar).
 
     A right number in another unit of the same kind (250 mA for 0.25 A) is
     right. A right number with a unit of another kind ("3 volt" for a current)
@@ -59,6 +67,8 @@ class UnitCheck:
         value = float(answer)
         if unit not in ("?", None) and unit in UNITS:
             value, base = to_base(value, unit)
+            if want in UNITS and UNITS[want][0] == base:
+                value, base = round(value / UNITS[want][1], 9), want     # 300 kPa for 3 bar
             if base != want:
                 plain = Engine.check(self, problem, tidy(value))
                 if plain.right:

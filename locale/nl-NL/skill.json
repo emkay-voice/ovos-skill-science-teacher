@@ -6,19 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Natuurkundeleraar",
- "description": "Natuurkunde en scheikunde samen uitgelegd en uitgerekend, voor iedereen: de wet van Ohm met de stroomkring op het bord, wat je op andere hemellichamen zou wegen, het periodiek systeem en het atoom, drijven of zinken, de pH-schaal en proefjes thuis met dingen uit de keuken – elke uitleg in drie niveaus. De teksten zijn nog niet nagekeken door een natuurkundeleraar en zijn machinaal vertaald.",
+ "description": "Natuurkunde en scheikunde samen uitgelegd en uitgerekend, voor iedereen: de wet van Ohm met de stroomkring op het bord, wat je op andere hemellichamen zou wegen, het periodiek systeem en het atoom, drijven of zinken, de pH-schaal, temperatuur, energie en kilowatturen, druk, magneten en proefjes thuis met dingen uit de keuken – elke uitleg in drie niveaus. De teksten zijn nog niet nagekeken door een natuurkundeleraar en zijn machinaal vertaald.",
  "examples": [
-  "Leer me natuurkunde.",
-  "Kun je me de wet van Ohm leren?",
-  "Zullen we wat opgaven over gewicht op andere hemellichamen doen?",
-  "Leg het periodiek systeem nog een keer uit.",
-  "Laten we drijven of zinken herhalen.",
-  "Het is schooltijd!",
-  "Wat gaan we vandaag leren?",
   "Hoe reken je de stroom uit als U 9 volt is en R 3 ohm?",
   "Wat weeg ik op de maan als ik 30 kilo weeg?",
   "Wat is de wet van Ohm?",
+  "Leg het eenvoudiger uit.",
   "Technischer.",
+  "Laten we een proefje doen.",
   "Wat is het verschil tussen massa en gewicht?"
  ],
  "tags": [

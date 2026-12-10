@@ -10,7 +10,8 @@
 # exp_<id>_result and exp_<id>_why_<simple|normal|technical>.
 
 kitchen: [plastic_spoon, salt, pepper, plate, plastic_lid, kitchen_paper, kitchen_scale, apple, red_cabbage, glasses,
-          vinegar, baking_soda, water]
+          vinegar, baking_soda, water, fridge_magnet, metal_spoon, aluminium_foil, plastic_cup, cardboard,
+          bowl, ice_cubes, plates]
 
 experiments:
   pepper_spoon:
@@ -49,3 +50,30 @@ experiments:
     guess: [pink, green, purple]
     see: [pink, green, purple]
     expected: pink
+  fridge_magnet:
+    concept: magnetism
+    grade: g2
+    things: [fridge_magnet, metal_spoon, plastic_spoon, aluminium_foil]
+    adult: none
+    do: 3
+    guess: [sticks, not_sticks]
+    see: [sticks, not_sticks]
+    expected: not_sticks
+  upside_glass:
+    concept: pressure
+    grade: g4
+    things: [plastic_cup, water, cardboard, bowl]
+    adult: none
+    do: 3
+    guess: [falls, stays]
+    see: [falls, stays]
+    expected: stays
+  salty_ice:
+    concept: temperature
+    grade: g5
+    things: [ice_cubes, plates, salt]
+    adult: none
+    do: 3
+    guess: [salted_first, plain_first, same]
+    see: [salted_first, plain_first, same]
+    expected: salted_first

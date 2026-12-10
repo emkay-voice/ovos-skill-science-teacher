@@ -19,11 +19,18 @@ NUMBER = r"-?\d+(?:[.,]\d+)?"
 QUANTITY = {"A": "i", "V": "u", "Ω": "r", "W": "p"}
 
 
+#: "minus" in Emkay's languages – "minus 40 grader"
+MINUS = r"(?:minus|moins|menos|meno|menys|ken)"
+
+
 def _number(text: str, lang: str):
-    """A number at the end of ``text`` – digits, or a number said in words."""
+    """A number at the end of ``text`` – digits, or a number said in words; "minus 40" is -40."""
     m = re.search(rf"({NUMBER})\s*$", text)
     if m:
-        return float(m.group(1).replace(",", "."))
+        value = float(m.group(1).replace(",", "."))
+        if value > 0 and re.search(rf"\b{MINUS}\s*$", text[:m.start()]):
+            value = -value
+        return value
     words = text.split()
     for n in (3, 2, 1):                      # "tre", "two hundred and fifty"
         if len(words) >= n:
@@ -197,3 +204,71 @@ def ph_question(utterance: str, lang: str, phrases, things):
         if numbers and 0 <= numbers[0] <= 14:
             return {"ph": int(numbers[0]) if numbers[0].is_integer() else numbers[0]}
     return None
+
+
+TEMPERATURES = ("°C", "K", "°F")
+
+
+def _units_named(utterance: str, phrases, symbols):
+    """The units among ``symbols`` that are named, with or without a number, in the order said."""
+    text = " " + re.sub(r"\s+", " ", (utterance or "").lower()) + " "
+    found = []
+    for symbol in symbols:
+        for p in _phrases(phrases, "unit_" + VOC[symbol]):
+            for m in re.finditer(rf"(?<![\w]){re.escape(p)}(?![\w])", text):
+                found.append((m.end() - m.start(), m.start(), m.end(), symbol))
+    named, taken = [], []
+    for _, start, end, symbol in sorted(found, key=lambda f: (-f[0], f[1])):
+        if not any(start < b and a < end for a, b in taken):
+            named.append((start, symbol))
+            taken.append((start, end))
+    return [s for _, s in sorted(named)]
+
+
+def temperature(utterance: str, lang: str, phrases):
+    """{"value", "from", "to"} for "how many kelvin is 20 degrees Celsius?" – or None."""
+    given = [(v, s) for v, s in measures(utterance, lang, phrases) if s in TEMPERATURES]
+    if not given:
+        return None
+    value, src = given[0]
+    dst = next((s for s in _units_named(utterance, phrases, TEMPERATURES) if s != src), None)
+    return {"value": value, "from": src, "to": dst} if dst else None
+
+
+def energy(utterance: str, lang: str, phrases):
+    """{"w", "hours", "minutes"} for "how many kWh does a 2000 W kettle use in 6 minutes?" – or None."""
+    if not said(utterance, phrases, "find_energy"):
+        return None
+    watts = hours = minutes = None
+    for value, symbol in measures(utterance, lang, phrases):
+        base_value, base = to_base(value, symbol)
+        if base == "W" and watts is None:
+            watts = base_value
+        elif base == "h" and hours is None:
+            hours = base_value
+            minutes = value if symbol == "min" else None
+    return {"w": watts, "hours": hours, "minutes": minutes} if watts and hours else None
+
+
+def pressure(utterance: str, lang: str, phrases):
+    """{"h"} for "what is the pressure 30 metres under water?", {"f", "a"} for
+    "what is the pressure when 600 N presses on 2 m²?" – or None."""
+    if not (said(utterance, phrases, "find_pressure") or said(utterance, phrases, "under_water")):
+        return None
+    got = {}
+    for value, symbol in measures(utterance, lang, phrases):
+        base_value, base = to_base(value, symbol)
+        got.setdefault(base, base_value)
+    if got.get("N") and got.get("m²"):
+        return {"f": got["N"], "a": got["m²"]}
+    if got.get("m") and said(utterance, phrases, "under_water"):
+        return {"h": got["m"]}
+    return None
+
+
+def magnetic(utterance: str, phrases, things):
+    """{"material_m"} for "is copper magnetic?" – or None."""
+    if not said(utterance, phrases, "find_magnetic"):
+        return None
+    tid = _longest(utterance, {t: phrases(f"material_m_{t}") or [] for t in things})
+    return {"material_m": tid} if tid else None

@@ -1,0 +1,17 @@
+# Celsius and kelvin from grade 6–7, Fahrenheit from grade 8 (energy and heat
+# in physics/chemistry), the whole range for grown-ups.
+- id: kelvin
+  grade: g7
+  params: {forms: [c_to_k], range: everyday}
+- id: both_ways
+  grade: g7
+  params: {forms: [c_to_k, k_to_c], range: wide}
+- id: fahrenheit
+  grade: g8
+  params: {forms: [c_to_f], range: everyday}
+- id: fahrenheit_both
+  grade: g9
+  params: {forms: [c_to_f, f_to_c], range: wide, units: true}
+- id: everything
+  grade: a
+  params: {forms: [c_to_k, k_to_c, c_to_f, f_to_c], range: extreme, units: true}

@@ -6,19 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professeur de sciences",
- "description": "La physique et la chimie expliquées et calculées ensemble, pour tous : la loi d'Ohm avec le circuit au tableau, ce que tu pèserais sur d'autres astres, le tableau périodique et l'atome, flotter ou couler, l'échelle de pH, et des expériences à la maison avec des choses de la cuisine – chaque explication à trois niveaux. Les textes n'ont pas encore été relus par un professeur de physique et sont traduits automatiquement.",
+ "description": "La physique et la chimie expliquées et calculées ensemble, pour tous : la loi d'Ohm avec le circuit au tableau, ce que tu pèserais sur d'autres astres, le tableau périodique et l'atome, flotter ou couler, l'échelle de pH, la température, l'énergie et les kilowattheures, la pression et les aimants, et des expériences à la maison avec des choses de la cuisine – chaque explication à trois niveaux. Les textes n'ont pas encore été relus par un professeur de physique et sont traduits automatiquement.",
  "examples": [
-  "Apprends-moi physique.",
-  "Tu peux m'apprendre la loi d'Ohm ?",
-  "On fait quelques exercices du poids sur d'autres astres ?",
-  "Explique-moi encore le tableau périodique.",
-  "On révise flotter ou couler ?",
-  "C'est l'heure de l'école !",
-  "Qu'est-ce qu'on apprend aujourd'hui ?",
   "Comment on calcule le courant quand U vaut 9 volts et R 3 ohms ?",
   "Combien je pèserais sur la Lune si je pèse 30 kilos ?",
   "C'est quoi la loi d'Ohm ?",
+  "Explique plus simplement.",
   "Plus technique.",
+  "Faisons une expérience.",
   "Quelle est la différence entre masse et poids ?"
  ],
  "tags": [

@@ -6,20 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professor de ciències",
- "description": "Física i química explicades i calculades junts, per a tothom: la llei d'Ohm amb el circuit a la pissarra, quant pesaries en altres astres, la taula periòdica i l'àtom, surar o enfonsar-se, l'escala de pH i experiments a casa amb coses de la cuina – cada explicació en tres nivells. Els textos encara no els ha revisat un professor de física i estan traduïts automàticament.",
+ "description": "Física i química explicades i calculades junts, per a tothom: la llei d'Ohm amb el circuit a la pissarra, quant pesaries en altres astres, la taula periòdica i l'àtom, surar o enfonsar-se, l'escala de pH, la temperatura, l'energia i els quilowatts hora, la pressió, els imants i experiments a casa amb coses de la cuina – cada explicació en tres nivells. Els textos encara no els ha revisat un professor de física i estan traduïts automàticament.",
  "examples": [
-  "Ensenya'm física.",
-  "Em pots ensenyar la llei d'Ohm?",
-  "Fem uns exercicis del pes en altres astres?",
-  "Explica'm la taula periòdica una altra vegada.",
-  "Repassem surar o enfonsar-se.",
-  "És hora d'anar a l'escola!",
-  "Què aprendrem avui?",
   "Com es calcula el corrent si U és 9 volts i R és 3 ohms?",
   "Quant pesaria a la Lluna si peso 30 quilos?",
   "Què és la llei d'Ohm?",
   "Explica-ho més fàcil.",
   "Més tècnic.",
+  "Fem un experiment.",
   "Quina és la diferència entre massa i pes?"
  ],
  "tags": [
