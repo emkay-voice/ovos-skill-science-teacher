@@ -11,7 +11,8 @@ from ovos_teacher_core import curriculum
 from ovos_teacher_core.lesson import Teacher
 from ovos_teacher_core.progress import Progress
 from ovos_teacher_core.speech import AnswerReader, Renderer
-from ovos_teacher_core.testing import check_curriculum, check_dialogs, check_engine, check_locale
+from ovos_teacher_core.testing import (check_choices, check_concepts, check_curriculum, check_dialogs, check_engine,
+                                      check_locale)
 
 from ovos_skill_science_teacher import explain, homework, speech
 from ovos_skill_science_teacher.drawing import draw
@@ -58,6 +59,15 @@ def test_locale():
     assert check_locale(LOCALE, LANGS) == []
 
 
+def test_concepts_and_choices():
+    """teacher-core's own checks: every concept at three levels, every named choice heard."""
+    assert check_concepts(LOCALE, LANGS) == []
+    from ovos_skill_science_teacher.tables import elements
+    missing = check_choices(ENGINES, LOCALE, LANGS)
+    # the elements are heard by their names in every language (tables.heard_as), not by an opt_ voc
+    assert [m for m in missing if m.split("opt_", 1)[1].split(".voc")[0] not in elements()] == []
+
+
 def test_curriculum():
     assert check_curriculum(CURRICULUM, ENGINES) == []
 
@@ -102,7 +112,7 @@ def test_concepts_are_found():
 # ---- the tables: a source and a date on every line ------------------------------------------
 
 def test_every_line_has_a_source_and_a_date():
-    for name in ("gravity", "constants"):
+    for name in ("gravity", "constants", "elements", "isotopes", "materials", "ph"):
         for key, line in load(name).items():
             assert line.get("source") and str(line.get("checked", "")).startswith("20"), (name, key)
 
@@ -280,3 +290,63 @@ def test_machine_translations_are_marked():
         assert review[lang]["_machine_translated"] == (lang not in ("da-DK", "en-US")), lang
         panel = json.load(open(join(LOCALE, lang, "controlpanel.json"), encoding="utf-8"))
         assert panel.get("science.not_reviewed"), lang
+
+
+
+# ---- milestone 2: the periodic table, floating and sinking, the pH scale ------------------
+
+def test_the_elements_are_pubchems():
+    from ovos_skill_science_teacher.tables import by_z, elements, place
+    e = elements()
+    assert len(e) == 118 and sorted(by_z()) == list(range(1, 119))
+    assert e["oxygen"]["z"] == 8 and e["iron"]["symbol"] == "Fe" and e["mercury"]["state"] == "liquid"
+    assert e["sodium"]["kind"] == "metal" and e["silicon"]["kind"] == "metalloid" and e["neon"]["kind"] == "nonmetal"
+    assert e["carbon"]["names"]["da-DK"] and e["oxygen"]["names"]["de-DE"] == "Sauerstoff"
+    for eid, v in e.items():
+        assert all(lang in v["names"] for lang in LANGS), eid
+    assert place(1) == (1, 1, None) and place(2) == (1, 18, None) and place(26) == (4, 8, None)
+    assert place(72) == (6, 4, None) and place(86) == (6, 18, None) and place(57) == (6, None, 0)
+
+
+def test_isotopes_fit_the_elements():
+    from ovos_skill_science_teacher.tables import elements, isotopes
+    for eid, v in isotopes().items():
+        assert v["a"] > elements()[eid]["z"] or eid == "hydrogen", eid
+
+
+@pytest.mark.parametrize("lang", ["da-DK", "en-US"])
+def test_element_names_are_heard(lang):
+    from ovos_teacher_core.engine import CHOICE, Problem
+    p = Problem(question="x", data={}, answer="oxygen", kind=CHOICE, choices=["oxygen", "carbon", "iron"])
+    said = {"da-DK": "det er ilt", "en-US": "it's oxygen"}[lang]
+    assert speech.parse_answer(said, p, lang, voc(lang)) == "oxygen"
+    assert speech.parse_answer("oxygen", p, lang, voc(lang)) == "oxygen"
+
+
+def test_density_units():
+    a = speech.parse_answer("2,5 gram pr. kubikcentimeter", None, "da-DK", voc("da-DK"))
+    assert float(a) == 2.5 and a.unit == "g/cm³"
+    a = speech.parse_answer("2500 kilo pr. kubikmeter", None, "da-DK", voc("da-DK"))
+    assert a.unit == "kg/m³"
+    d = [e for e in ENGINES if e.id == "density"][0]
+    p = d.block("compute", 100, 40, units=True)
+    assert d.check(p, a).right
+    assert not d.check(p, Measured(2.5, None)).right          # nearly: the unit
+
+
+@pytest.mark.parametrize("lang,said,engine,data", [
+    ("da-DK", "hvilket grundstof har nummer 8", "periodic", {"form": "name", "z": 8}),
+    ("da-DK", "hvor mange neutroner har jern", "periodic", {"form": "neutrons", "element": "iron"}),
+    ("en-US", "how many electrons does oxygen have", "periodic", {"form": "electrons", "element": "oxygen"}),
+    ("da-DK", "flyder is i vand", "density", {"material": "ice"}),
+    ("en-US", "what is the density of a block of 30 grams and 40 cubic centimetres", "density",
+     {"m": 30, "v": 40, "float": False}),
+    ("da-DK", "er eddike surt", "ph", {"thing_ph": "vinegar"}),
+    ("en-US", "is ph 9 acidic", "ph", {"ph": 9}),
+])
+def test_matter_homework(lang, said, engine, data):
+    from ovos_skill_science_teacher.tables import materials, ph
+    found = {"periodic": lambda: homework.periodic(said, lang, voc(lang)),
+             "density": lambda: homework.density(said, lang, voc(lang), list(materials())),
+             "ph": lambda: homework.ph_question(said, lang, voc(lang), list(ph()))}[engine]()
+    assert found == data

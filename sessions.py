@@ -7,12 +7,12 @@
   kitchen. Nothing is right or wrong in a guess; what happened is explained
   either way, and nothing is kept.
 
-"Explain it simpler" and "more technical" are heard by the skill (converse)
-in both, and in teacher-core's lessons too.
+"Explain it simpler" and "more technical" are teacher-core's: they work in
+both, and in teacher-core's lessons too (its session_command).
 """
-import re
-
+from ovos_teacher_core import explain as core
 from ovos_teacher_core.engine import CHOICE, TEXT, Problem
+from ovos_teacher_core.explain import sentences
 from ovos_teacher_core.lesson import Session
 
 from . import explain
@@ -20,11 +20,6 @@ from .tables import load
 
 
 STAGES = ["guess", "do", "see", "explain"]
-
-
-def sentences(text: str):
-    """A paragraph as its sentences, so the board writes them one by one."""
-    return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÆØÅÄÖÜÉ\"“»])", text) if s.strip()]
 
 
 def experiments() -> dict:
@@ -57,25 +52,18 @@ class _Said(Session):
         return value if kind == "answer" and value in choices else None
 
 
-class Explain(_Said):
-    """What a concept is – said and written, with its picture – then an offer."""
+class Explain(_Said, core.Explain):
+    """What a concept is – teacher-core's explanation, with its picture – then
+    an experiment or an example worked through, if they want one."""
 
     def __init__(self, teacher, concept: str, level: str, seed=None, on_explained=None, offers=True):
-        super().__init__(teacher, seed)
-        self.concept, self.level, self.offers = concept, level, offers
-        self.on_explained = on_explained          # tells the skill what was explained, at which level
-        self.engine = teacher.engines.get(explain.CONCEPTS.get(concept) or "")
-        title = self.r.pair("concept_title_" + concept)[1] if self.r.has("concept_title_" + concept) else ""
         picture = explain.PICTURES.get(concept)
-        self.board.clear(title, {"kind": "picture", "name": picture} if picture else None)
+        core.Explain.__init__(self, teacher, concept, level, seed=seed, on_explained=on_explained,
+                              drawing={"kind": "picture", "name": picture} if picture else None)
+        self.offers = offers
+        self.engine = teacher.engines.get(explain.CONCEPTS.get(concept) or "")
 
-    def _run(self):
-        self.paragraph(f"concept_{self.concept}_{self.level}")
-        if self.on_explained:
-            self.on_explained(self.concept, self.level)
-        if not self.t.told.get("explain_tip"):
-            self.t.told["explain_tip"] = True
-            self.say("explain_tip")
+    def after(self):
         if not self.offers:
             return
         eid = experiment_for(self.concept)
@@ -97,12 +85,12 @@ class Explain(_Said):
 
 
 class Again(_Said):
-    """An explanation said again at another level – "explain it simpler" on its own."""
+    """An experiment's "why" said again at another level – "explain it simpler" on its own."""
 
-    def __init__(self, teacher, key: str, title: str, picture=None, seed=None):
+    def __init__(self, teacher, key: str, title: str, seed=None):
         super().__init__(teacher, seed)
         self.key = key
-        self.board.clear(title, {"kind": "picture", "name": picture} if picture else None)
+        self.board.clear(title)
 
     def _run(self):
         self.paragraph(self.key)

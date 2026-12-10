@@ -6,13 +6,13 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professor de ciències",
- "description": "Física i química explicades i calculades plegats, per a tothom: la llei d'Ohm amb el circuit a la pissarra, quant pesaries en altres astres, i experiments a casa amb coses de la cuina, cada explicació amb tres nivells. Els textos encara no els ha revisat un professor de física i estan traduïts automàticament.",
+ "description": "Física i química explicades i calculades junts, per a tothom: la llei d'Ohm amb el circuit a la pissarra, quant pesaries en altres astres, la taula periòdica i l'àtom, surar o enfonsar-se, l'escala de pH i experiments a casa amb coses de la cuina – cada explicació en tres nivells. Els textos encara no els ha revisat un professor de física i estan traduïts automàticament.",
  "examples": [
   "Ensenya'm física.",
   "Em pots ensenyar la llei d'Ohm?",
   "Fem uns exercicis del pes en altres astres?",
-  "Explica'm la llei d'Ohm una altra vegada.",
-  "Repassem el pes en altres astres.",
+  "Explica'm la taula periòdica una altra vegada.",
+  "Repassem surar o enfonsar-se.",
   "És hora d'anar a l'escola!",
   "Què aprendrem avui?",
   "Com es calcula el corrent si U és 9 volts i R és 3 ohms?",
@@ -23,12 +23,13 @@
   "Quina és la diferència entre massa i pes?"
  ],
  "tags": [
-  "emkay",
+  "chemistry",
   "education",
-  "teacher",
-  "science",
+  "emkay",
+  "family",
   "physics",
-  "family"
+  "science",
+  "teacher"
  ],
  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
 }

@@ -9,7 +9,8 @@
 # exp_<id>_intro, exp_<id>_do_<n>, q_exp_<id>_guess / _see with opt_<choice>.voc,
 # exp_<id>_result and exp_<id>_why_<simple|normal|technical>.
 
-kitchen: [plastic_spoon, salt, pepper, plate, plastic_lid, kitchen_paper, kitchen_scale, apple]
+kitchen: [plastic_spoon, salt, pepper, plate, plastic_lid, kitchen_paper, kitchen_scale, apple, red_cabbage, glasses,
+          vinegar, baking_soda, water]
 
 experiments:
   pepper_spoon:
@@ -39,3 +40,12 @@ experiments:
     guess: [more, less, same]
     see: [more, less, same]
     expected: more
+  red_cabbage:
+    concept: ph
+    grade: g5
+    things: [red_cabbage, glasses, water, vinegar, baking_soda]
+    adult: sharp
+    do: 3
+    guess: [pink, green, purple]
+    see: [pink, green, purple]
+    expected: pink

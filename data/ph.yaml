@@ -1,0 +1,12 @@
+# Everyday things and their pH, about – as NOAA's Pacific Marine Environmental
+# Laboratory shows them ("The pH scale with some common examples", a work of
+# the US government), www.pmel.noaa.gov/co2/file/The+pH+scale+with+some+common+examples
+# Pure water is neutral (pH 7) by definition. Only things from the kitchen.
+lemon_juice:  {ph: 2,   source: "NOAA PMEL, The pH scale with some common examples", checked: 2026-12-10}
+vinegar:      {ph: 3,   source: "NOAA PMEL, The pH scale with some common examples", checked: 2026-12-10}
+soda:         {ph: 3,   source: "NOAA PMEL, The pH scale with some common examples", checked: 2026-12-10}
+black_coffee: {ph: 5,   source: "NOAA PMEL, The pH scale with some common examples", checked: 2026-12-10}
+milk:         {ph: 6.5, source: "NOAA PMEL, The pH scale with some common examples", checked: 2026-12-10}
+pure_water:   {ph: 7,   source: "own: neutral by definition", checked: 2026-12-10}
+seawater:     {ph: 8.1, source: "NOAA PMEL, The pH scale with some common examples (average surface ocean)", checked: 2026-12-10}
+baking_soda:  {ph: 9,   source: "NOAA PMEL, The pH scale with some common examples", checked: 2026-12-10}

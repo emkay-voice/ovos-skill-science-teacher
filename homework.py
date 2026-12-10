@@ -118,3 +118,82 @@ def planet_weight(utterance: str, lang: str, phrases, bodies):
         m = re.search(rf"({NUMBER})", utterance)
         mass = float(m.group(1).replace(",", ".")) if m else None
     return {"body": body, "m": mass, "ask": "newton" if said(utterance, phrases, "ask_newton") else "kg"}
+
+
+def _longest(utterance: str, candidates: dict):
+    """The id whose phrase is said, the longest phrase winning: {id: [phrases]} -> id or None."""
+    low = f" {(utterance or '').lower()} "
+    best, best_len = None, 0
+    for key, phrases in candidates.items():
+        for p in phrases:
+            p = p.lower().strip()
+            if p and len(p) > best_len and re.search(rf"(?<![\w]){re.escape(p)}(?![\w])", low):
+                best, best_len = key, len(p)
+    return best
+
+
+def _numbers(utterance: str):
+    return [float(n.replace(",", ".")) for n in re.findall(NUMBER, utterance or "")]
+
+
+def periodic(utterance: str, lang: str, phrases):
+    """{"form", "element" or "z"} for "which element has number 8?", "how many
+    protons does carbon have?", "is sodium a metal?" – or None."""
+    from .tables import by_z, elements, heard_as
+    eid = _longest(utterance, {e: heard_as(e, lang) for e in elements()})
+    z = None
+    for n in _numbers(utterance):
+        if n.is_integer() and int(n) in by_z():
+            z = int(n)
+            break
+    if z is None and said(utterance, phrases, "number_word"):
+        after = re.split("|".join(re.escape(p) for p in _phrases(phrases, "number_word")), utterance.lower())[-1]
+        n = _number(after.strip().split(" ")[0] if after.strip() else "", lang)
+        if n and float(n).is_integer() and int(n) in by_z():
+            z = int(n)
+    for form in ("neutrons", "electrons", "protons"):
+        if said(utterance, phrases, f"find_{form}") and eid:
+            return {"form": form, "element": eid}
+    if said(utterance, phrases, "find_element") and z:
+        return {"form": "name", "z": z}
+    if eid and said(utterance, phrases, "find_number"):
+        return {"form": "number", "element": eid}
+    if eid and said(utterance, phrases, "find_kind"):
+        return {"form": "kind", "element": eid}
+    return None
+
+
+def density(utterance: str, lang: str, phrases, materials):
+    """{"material"} for "does ice float?", {"m", "v", "float"} for "what is the
+    density of a block of 200 g and 250 cm³?" – or None."""
+    floating = said(utterance, phrases, "find_float")
+    if floating:
+        mid = _longest(utterance, {m: phrases(f"material_{m}") or [] for m in materials})
+        if mid:
+            return {"material": mid}
+    if not (floating or said(utterance, phrases, "find_density")):
+        return None
+    m = v = None
+    for value, symbol in measures(utterance, lang, phrases):
+        base_value, base = to_base(value, symbol)
+        if base == "kg" and m is None:
+            m = base_value * 1000
+        elif base == "cm³" and v is None:
+            v = base_value
+    if m and v:
+        return {"m": round(m, 6), "v": round(v, 6), "float": floating and not said(utterance, phrases, "find_density")}
+    return None
+
+
+def ph_question(utterance: str, lang: str, phrases, things):
+    """{"thing_ph"} for "is vinegar an acid?", {"ph"} for "is pH 9 acidic?" – or None."""
+    if not said(utterance, phrases, "find_ph"):
+        return None
+    tid = _longest(utterance, {t: phrases(f"opt_{t}") or [] for t in things})
+    if tid:
+        return {"thing_ph": tid}
+    if re.search(r"\bph\b", (utterance or "").lower()):
+        numbers = _numbers(utterance)
+        if numbers and 0 <= numbers[0] <= 14:
+            return {"ph": int(numbers[0]) if numbers[0].is_integer() else numbers[0]}
+    return None

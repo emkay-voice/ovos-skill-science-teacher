@@ -1,0 +1,23 @@
+# The periodic table, easy to hard. Elements and atoms begin in grade 6–7
+# (nature/technology, then physics/chemistry); neutrons and isotopes in grade 8–9.
+- id: first_names
+  grade: g6
+  params: {forms: [name, number], elements: first_20, choices: true}
+- id: metals_and_gases
+  grade: g6
+  params: {forms: [kind, state], elements: common}
+- id: protons
+  grade: g7
+  params: {forms: [protons, electrons, number], elements: first_20}
+- id: symbols
+  grade: g7
+  params: {forms: [symbol, name], elements: common, choices: true}
+- id: neutrons
+  grade: g8
+  params: {forms: [neutrons, protons], elements: common}
+- id: every_question
+  grade: g9
+  params: {forms: [name, number, protons, electrons, neutrons, kind, state, symbol], elements: common, choices: false}
+- id: whole_table
+  grade: a
+  params: {forms: [number, protons, kind, state, symbol], elements: all, choices: true}

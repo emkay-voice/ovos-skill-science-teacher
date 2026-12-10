@@ -6,7 +6,8 @@
   ("thing": "lamp" -> "en lampe"), the unit ("unit": "A" -> "ampere"), the
   planet ("body": "moon" -> "Månen").
 * An answer is the number said, with the unit said with it – "3 ampere",
-  "250 milliampere", "tre" – as a :class:`units.Measured`. The units are heard
+  "250 milliampere", "tre" – as a :class:`units.Measured`, or an element
+  named (by its name in the language, another name for it, or its English one). The units are heard
   by ``unit_<name>.voc``; the longest phrase wins, so "milliampere" isn't
   taken for "ampere".
 """
@@ -17,11 +18,38 @@ from ovos_teacher_core.speech import found as speech_found
 from .units import VOC, Measured, written
 
 #: data fields that hold an id, and the dialog that says it
-WORDS = {"thing": "thing_", "body": "body_", "unit": "unitword_"}
+WORDS = {"thing": "thing_", "body": "body_", "unit": "unitword_", "kind": "word_", "state": "word_",
+         "material": "material_", "thing_ph": "phthing_", "thing_ph_2": "phthing_", "lower": "phthing_",
+         "shape": "shape_"}
+#: fields whose value may be any choice: an element, a thing on the pH scale or a word
+CHOICE_FIELDS = ("answer", "choices")
+
+
+def word(value, lang, line):
+    """A choice said: an element's name, a thing on the pH scale, or ``word_<id>``."""
+    from .tables import elements, name, ph
+    if value in elements():
+        return name(value, lang)
+    try:
+        return line(("phthing_" if value in ph() else "word_") + value)
+    except KeyError:
+        return None
 
 
 def say_value(value, field, lang, line):
     """How a value is said; ``line(key)`` gives a line from the teacher's dialogs."""
+    if field == "element" and isinstance(value, str):
+        from .tables import name
+        return name(value, lang)
+    if field == "symbol" and isinstance(value, str):
+        return " ".join(value.upper())       # spelt: "F E"
+    if field in CHOICE_FIELDS and isinstance(value, list):
+        names = [word(v, lang, line) or str(v) for v in value]
+        if len(names) < 2:
+            return names[0] if names else ""
+        return f'{", ".join(names[:-1])} {line("word_or")} {names[-1]}'
+    if field in CHOICE_FIELDS and isinstance(value, str):
+        return word(value, lang, line)
     if field in WORDS and isinstance(value, str):
         key = VOC.get(value, value) if field == "unit" else value
         try:
@@ -34,26 +62,24 @@ def say_value(value, field, lang, line):
 
 
 def write_value(value, field, lang, line):
-    if field == "unit" and isinstance(value, str):
-        return value                       # the symbol: A, V, Ω
-    if field in WORDS and isinstance(value, str):
+    if field in ("unit", "symbol") and isinstance(value, str):
+        return value                       # the symbol: A, V, Ω, Fe
+    if (field in WORDS or field in CHOICE_FIELDS or field == "element") and isinstance(value, (str, list)):
         return say_value(value, field, lang, line)
     if isinstance(value, (int, float)) and not isinstance(value, bool):
         return written(value, lang)
     return None
 
 
-def parse_answer(utterance, problem, lang, phrases, found_core=lambda utterance, name: False):
-    """The number said, and the unit with it – or the choice said.
-    ``found_core(utterance, name)``: is a phrase of teacher-core's own voc said."""
+def parse_answer(utterance, problem, lang, phrases):
+    """The number said, and the unit with it – or the element named. Other
+    named choices are heard by teacher-core from opt_<choice>.voc."""
     if problem is not None and problem.kind == CHOICE:
-        # a guess in an experiment: opt_<choice>.voc, or "the first one" (teacher-core's words)
-        found = speech_found(utterance, {c: phrases(f"opt_{c}") or [] for c in problem.choices})
-        if found:
-            return max(found, key=lambda hit: len(hit[2]))[0]
-        for n, word in enumerate(("choice_first", "choice_second", "choice_third")):
-            if n < len(problem.choices) and found_core(utterance, word):
-                return problem.choices[n]
+        from .tables import elements, heard_as
+        if any(c in elements() for c in problem.choices):
+            found = speech_found(utterance, {c: heard_as(c, lang) for c in problem.choices if c in elements()})
+            if found:
+                return max(found, key=lambda hit: len(hit[2]))[0]
         return default_parse(utterance, problem, lang)
     if problem is not None and problem.kind != NUMBER:
         return default_parse(utterance, problem, lang)

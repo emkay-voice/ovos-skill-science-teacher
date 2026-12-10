@@ -1,0 +1,31 @@
+# The most common isotope's mass number (protons + neutrons) of the elements
+# the teacher asks about neutrons for. From NIST's Atomic Weights and Isotopic
+# Compositions (a work of the US government), physics.nist.gov/cgi-bin/Compositions/stand_alone.pl
+hydrogen:  {a: 1,   source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+helium:    {a: 4,   source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+lithium:   {a: 7,   source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+beryllium: {a: 9,   source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+boron:     {a: 11,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+carbon:    {a: 12,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+nitrogen:  {a: 14,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+oxygen:    {a: 16,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+fluorine:  {a: 19,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+neon:      {a: 20,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+sodium:    {a: 23,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+magnesium: {a: 24,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+aluminium: {a: 27,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+silicon:   {a: 28,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+phosphorus: {a: 31, source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+sulfur:    {a: 32,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+chlorine:  {a: 35,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+argon:     {a: 40,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+potassium: {a: 39,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+calcium:   {a: 40,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+iron:      {a: 56,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+copper:    {a: 63,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+zinc:      {a: 64,  source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+silver:    {a: 107, source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+iodine:    {a: 127, source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+gold:      {a: 197, source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+lead:      {a: 208, source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}
+uranium:   {a: 238, source: "NIST Atomic Weights and Isotopic Compositions", checked: 2026-12-10}

@@ -21,7 +21,8 @@ and an arrow for how hard it pulls.
 
 ## Three levels, and you choose
 
-Every explanation exists as *simple*, *normal* and *technical*. The teacher
+Every explanation exists as *simple*, *normal* and *technical* (teacher-core's
+levels, shared with the other teachers). The teacher
 starts where the learner's grade fits, and "explain it simpler" or "more
 technical" moves one level – on its own, after an answer, in the middle of a
 lesson (the lesson waits) and during an experiment. At either end it says so
@@ -41,7 +42,8 @@ bottom of the screen:
 The rules, held by the tests where a test can hold them: only harmless things
 from an ordinary kitchen; never fire, sockets or chemicals that aren't in an
 ordinary kitchen; always ask a grown-up before taking the things; and a
-grown-up has to be there when something is hot or sharp.
+grown-up has to be there when something is hot or sharp – in the red cabbage
+experiment a grown-up cuts the cabbage.
 
 ## Homework help
 

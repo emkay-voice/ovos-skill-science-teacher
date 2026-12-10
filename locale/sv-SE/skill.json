@@ -6,13 +6,13 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "NO-lärare",
- "description": "Fysik och kemi förklarat och uträknat tillsammans för alla: Ohms lag med kretsen på tavlan, vad du skulle väga på andra himlakroppar, och experiment hemma med saker från köket – varje förklaring i tre nivåer. Texterna är inte granskade av en fysiklärare än och är maskinöversatta.",
+ "description": "Fysik och kemi förklarat och uträknat tillsammans för alla: Ohms lag med kretsen på tavlan, vad du skulle väga på andra himlakroppar, periodiska systemet och atomen, flyta eller sjunka, pH-skalan, och experiment hemma med saker från köket – varje förklaring i tre nivåer. Texterna är inte granskade av en fysiklärare än och är maskinöversatta.",
  "examples": [
   "Lär mig fysik.",
   "Kan du lära mig ohms lag?",
   "Ska vi göra några uppgifter i vikt på andra himlakroppar?",
-  "Förklara ohms lag en gång till.",
-  "Vi repeterar vikt på andra himlakroppar!",
+  "Förklara periodiska systemet en gång till.",
+  "Vi repeterar flyta eller sjunka!",
   "Skoldags!",
   "Vad ska vi lära oss idag?",
   "Hur räknar man ut strömmen när U är 9 volt och R är 3 ohm?",
@@ -23,12 +23,13 @@
   "Vad är skillnaden mellan massa och vikt?"
  ],
  "tags": [
-  "emkay",
+  "chemistry",
   "education",
-  "teacher",
-  "science",
+  "emkay",
+  "family",
   "physics",
-  "family"
+  "science",
+  "teacher"
  ],
  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
 }

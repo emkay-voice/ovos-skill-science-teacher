@@ -6,13 +6,13 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Zientzia irakaslea",
- "description": "Fisika eta kimika elkarrekin azaldu eta kalkulatuta, denontzat: Ohm-en legea zirkuituarekin arbelean, zenbat pisatuko zenukeen beste munduetan, eta esperimentuak etxean sukaldeko gauzekin, azalpen bakoitza hiru mailatan. Testuak ez ditu oraindik fisika irakasle batek berrikusi eta automatikoki itzulita daude.",
+ "description": "Fisika eta kimika elkarrekin azaldu eta kalkulatuta, denontzat: Ohm-en legea zirkuituarekin arbelean, zenbat pisatuko zenukeen beste munduetan, taula periodikoa eta atomoa, flotatu ala hondoratu, pH eskala eta esperimentuak etxean sukaldeko gauzekin – azalpen bakoitza hiru mailatan. Testuak ez ditu oraindik fisika irakasle batek berrikusi eta automatikoki itzulita daude.",
  "examples": [
   "Irakatsi iezadazu fisika.",
   "Ohm-en legea irakatsiko al didazu?",
   "Pisua beste munduetan ariketa batzuk egingo ditugu?",
-  "Azaldu iezadazu ohm-en legea berriro.",
-  "Pisua beste munduetan errepasatu dezagun.",
+  "Azaldu iezadazu taula periodikoa berriro.",
+  "Flotatu ala hondoratu errepasatu dezagun.",
   "Eskola ordua da!",
   "Zer ikasiko dugu gaur?",
   "Nola kalkulatzen da korrontea U 9 volt eta R 3 ohm badira?",
@@ -24,12 +24,13 @@
   "Zein da masaren eta pisuaren arteko aldea?"
  ],
  "tags": [
-  "emkay",
+  "chemistry",
   "education",
-  "teacher",
-  "science",
+  "emkay",
+  "family",
   "physics",
-  "family"
+  "science",
+  "teacher"
  ],
  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
 }

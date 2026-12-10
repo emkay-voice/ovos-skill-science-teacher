@@ -1,0 +1,11 @@
+# Materials for "does it float or sink?" – density in g/cm³ (water: 1).
+# Wikidata (CC0), property P2054 (density), with the item on each line.
+water:         {density: 1.0,    floats: null,  source: "Wikidata Q283 (0.99997 at 4 °C)", checked: 2026-12-10}
+ice:           {density: 0.917,  floats: true,  source: "Wikidata Q23392", checked: 2026-12-10}
+polypropylene: {density: 0.90,   floats: true,  source: "Wikidata Q146174", checked: 2026-12-10}
+aluminium:     {density: 2.7,    floats: false, source: "Wikidata Q663", checked: 2026-12-10}
+iron:          {density: 7.874,  floats: false, source: "Wikidata Q677", checked: 2026-12-10}
+copper:        {density: 8.94,   floats: false, source: "Wikidata Q753", checked: 2026-12-10}
+silver:        {density: 10.49,  floats: false, source: "Wikidata Q1090", checked: 2026-12-10}
+lead:          {density: 11.34,  floats: false, source: "Wikidata Q708", checked: 2026-12-10}
+gold:          {density: 19.32,  floats: false, source: "Wikidata Q897", checked: 2026-12-10}

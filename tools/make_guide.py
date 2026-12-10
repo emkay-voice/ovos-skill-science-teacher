@@ -33,7 +33,10 @@ ROOT = dirname(dirname(os.path.abspath(__file__)))
 GUIDE = join(ROOT, "docs", "guide")
 PICS = join(GUIDE, "boards")
 LANG = "en-US"
-PREFIX = {"ohms_law": "oh_", "planet_weight": "pw_"}
+PREFIX = {"ohms_law": "oh_", "planet_weight": "pw_", "periodic_table": "pt_", "density": "dn_", "ph_scale": "ph_"}
+#: the topics in the guide, and the level whose lesson is shown
+SHOWN = [("ohms_law", "with_units"), ("planet_weight", "moon_and_mars"), ("periodic_table", "protons"),
+         ("density", "float_or_sink"), ("ph_scale", "more_acidic")]
 GENERATED = ["10-topics.md", "11-curriculum-map.md", "12-explanations.md", "13-experiments.md",
              "14-data-and-sources.md", "15-questions.md"]
 
@@ -174,7 +177,7 @@ def topics_page():
            "practise. The problems are made by the engine, never written one by one, so there are always new "
            "ones; every step is said and drawn on the board, and a typical mistake gets its own answer. "
            "The examples are in English; the Danish texts say the same.", ""]
-    for n, (eid, level) in enumerate((("ohms_law", "with_units"), ("planet_weight", "moon_and_mars")), 1):
+    for n, (eid, level) in enumerate(SHOWN, 1):
         out += [topic_page(BY_ID[eid], n, level), ""]
     out += ["## Typical mistakes", "", "When an answer is wrong in a way we know, the teacher says what probably "
             "happened instead of just \"no\":", ""]
@@ -185,7 +188,7 @@ def topics_page():
         out += ["", f"**{cap(line('topic_' + e.id))}:**", ""]
         for k in names:
             m = k[len("mistake_name_"):]
-            if m.startswith(PREFIX[e.id]) or m in ("forgot_unit", "wrong_unit"):
+            if m.startswith(PREFIX[e.id]) or (m in ("forgot_unit", "wrong_unit") and e.id in ("ohms_law", "planet_weight", "density")):
                 out.append(f"- **{line(k)}**")
     return "\n".join(out)
 
@@ -227,10 +230,10 @@ def explanations_page():
 
 
 def experiments_page():
-    out = ["# The experiments", "", "Three experiments at home, each as **guess → do → see → explain**. Only "
+    out = ["# The experiments", "", f"{len(experiments())} experiments at home, each as **guess → do → see → explain**. Only "
            "harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an "
            "ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a "
-           "grown-up has to be there when something is hot or sharp (none of these three are). The tests check "
+           "grown-up has to be there when something is hot or sharp. The tests check "
            "every text for words that don't belong.", "",
            "The guess is never wrong: whatever the child guessed, the teacher says what happened and why, and "
            "\"you thought something else – that's what experiments are for\".", ""]
@@ -265,12 +268,30 @@ def data_page():
     out += ["", "## Constants", "", "| | Value | Source | Checked |", "|---|---|---|---|"]
     for name, v in load("constants").items():
         out.append(f"| {cap(v['name'])} | {v['value']} {v['unit']} | {v['source']} | {v['checked']} |")
+    from ovos_skill_science_teacher.tables import FIRST_20, EVERYDAY, elements, isotopes, materials, ph
+    out += ["", "## The elements", "", f"All {len(elements())} elements are in [data/elements.yaml](../../data/elements.yaml), "
+            "written by [tools/fetch_elements.py](../../tools/fetch_elements.py) from the PubChem Periodic Table "
+            "(NIH/NLM, a work of the US government) with their names in every language from Wikidata (CC0). The "
+            "lower levels use the first twenty and the ones from everyday life:", "",
+            "| Z | Symbol | Name | Metal or not | At 20 °C | Most common mass number (NIST) |", "|---|---|---|---|---|---|"]
+    for eid in FIRST_20 + EVERYDAY:
+        e = elements()[eid]
+        a = isotopes().get(eid, {}).get("a", "–")
+        out.append(f"| {e['z']} | {e['symbol']} | {e['names']['en-US']} | {line('board_' + e['kind'])} | "
+                   f"{line('board_' + e['state']) if e['state'] else '–'} | {a} |")
+    out += ["", "## Float or sink", "", "| Material | Density (g/cm³) | Source | Checked |", "|---|---|---|---|"]
+    for mid, v in materials().items():
+        name = line("board_material_" + mid) or mid
+        out.append(f"| {name} | {v['density']} | {v['source']} | {v['checked']} |")
+    out += ["", "## The pH scale", "", "| Thing | pH, about | Source | Checked |", "|---|---|---|---|"]
+    for tid, v in ph().items():
+        out.append(f"| {line('phthing_' + tid)} | {v['ph']} | {v['source']} | {v['checked']} |")
     out += ["", "## Other sources", "",
             "- **OpenStax** (CC BY 4.0) may be read as a source; every text here is our own.",
             "- **PhET** simulations will only ever be a link, with credit, once their licence has been checked – "
             "nothing from PhET is in the teacher.",
-            "- The elements (PubChem Periodic Table) and their names (Wikidata) come in the next milestone, "
-            "in a separate data package."]
+            "- PubChem's and NOAA's numbers are works of the US government, Wikidata is CC0 – so they can be in the "
+            "teacher itself, each with its source. Nothing under another licence is."]
     return "\n".join(out)
 
 
@@ -279,7 +300,11 @@ def questions_page():
              "What is the voltage if R is 4 ohms and I is 2 amperes?",
              "How much would I weigh on the Moon if I weigh 30 kilos?",
              "How much do you weigh on Mars?", "What is Ohm's law?", "What is a watt?",
-             "What is the difference between mass and weight?", "What is static electricity?"]
+             "What is the difference between mass and weight?", "What is static electricity?",
+             "Which element has the atomic number 8?", "How many protons does carbon have?",
+             "How many neutrons does iron have?", "Is sodium a metal?", "Does ice float?",
+             "What is the density of a block of 30 grams and 40 cubic centimetres?", "Is vinegar acidic?",
+             "What is pH?"]
     out = ["# Questions it answers", "", "Asked of the assistant at any time – not only in a lesson – the science "
            "teacher answers these through OpenVoiceOS' common query, before Wikipedia and the like, with the same "
            "lines the lessons say, and then offers more: to show how it's worked out, an experiment, or a lesson. "

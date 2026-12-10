@@ -104,6 +104,147 @@ Every topic is taught the same way – I show you, we do one together, you pract
 ![](boards/planet_weight-moon_and_mars-0.svg) ![](boards/planet_weight-moon_and_mars-1.svg)
 
 
+## 3. The periodic table
+
+*Everything around you is built from elements – oxygen, carbon, iron and about a hundred others. In the periodic table they stand in order of their atomic number, which is the number of protons in the atom's nucleus. The metals are on the left and in the middle, the nonmetals up on the right.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| first names | grade 6 | forms: name, number; elements: first_20; choices |
+| metals and gases | grade 6 | forms: kind, state; elements: common |
+| protons | grade 7 | forms: protons, electrons, number; elements: first_20 |
+| symbols | grade 7 | forms: symbol, name; elements: common; choices |
+| neutrons | grade 8 | forms: neutrons, protons; elements: common |
+| every question | grade 9 | forms: name, number, protons, electrons, neutrons, kind, state, symbol; elements: common |
+| whole table | adult | forms: number, protons, kind, state, symbol; elements: all; choices |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** The periodic table, here we go, Ida!  
+> **Emkay:** Everything around you is built from elements – oxygen, carbon, iron and about a hundred others. In the periodic table they stand in order of their atomic number, which is the number of protons in the atom's nucleus. The metals are on the left and in the middle, the nonmetals up on the right.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** How many protons are there in the nucleus of a phosphorus atom?  
+> **Emkay:** The atomic number is the number of protons in the nucleus. Phosphorus has the atomic number 15, so there are 15 protons.  
+> **Emkay:** Phosphorus has 15 protons.  
+> **Emkay:** The next one we'll do together.  
+> **Emkay:** What is the atomic number of boron?  
+> *Learner:* 5  
+> **Emkay:** Well done, 5 is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** How many electrons does a hydrogen atom have when it is neutral?  
+> *Learner:* 2  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** That's too many – did you add? A neutral atom has as many electrons as protons.  
+> **Emkay:** What do you think now?  
+> *Learner:* 1  
+> **Emkay:** That's it – 1. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** How many protons does argon have?  
+> *Learner:* 18  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/periodic_table-protons-0.svg) ![](boards/periodic_table-protons-1.svg)
+
+
+## 4. Float or sink
+
+*Why does an ice cube float when a coin sinks? It's about density: how much something weighs compared with how much room it takes up. If it is lighter than the same amount of water, it floats. If it is heavier, it sinks. You work density out as the mass divided by the volume.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| what floats | grade 5 | forms: material |
+| float or sink | grade 7 | forms: float, material; values: whole |
+| work it out | grade 8 | forms: compute; values: whole |
+| with units | grade 8 | forms: compute, float; values: whole; units |
+| decimals | grade 9 | forms: compute, float; values: decimal; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Float or sink, here we go, Ida!  
+> **Emkay:** Why does an ice cube float when a coin sinks? It's about density: how much something weighs compared with how much room it takes up. If it is lighter than the same amount of water, it floats. If it is heavier, it sinks. You work density out as the mass divided by the volume.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** A small toy weighs 40 grams and takes up 10 cubic centimetres. Does it float in water, or does it sink?  
+> **Emkay:** We know the mass, 40 grams, and the volume, 10 cubic centimetres.  
+> **Emkay:** Density is the mass divided by the volume. Cover ρ in the triangle, and m is left over V.  
+> **Emkay:** 40 divided by 10 is 4 grams per cubic centimetre.  
+> **Emkay:** 4 is more than 1, which is water's density – so it sinks.  
+> **Emkay:** It sinks – its density is 4 grams per cubic centimetre.  
+> **Emkay:** Now you help me with this one.  
+> **Emkay:** A block weighs 150 grams and takes up 50 cubic centimetres. Does it float in water, or does it sink?  
+> **Emkay:** We know the mass, 150 grams, and the volume, 50 cubic centimetres.  
+> **Emkay:** Density is the mass divided by the volume. Cover ρ in the triangle, and m is left over V.  
+> **Emkay:** What is 150 divided by 50?  
+> *Learner:* 3  
+> **Emkay:** Right.  
+> **Emkay:** 150 divided by 50 is 3 grams per cubic centimetre.  
+> **Emkay:** And the answer is?  
+> *Learner:* 1  
+> **Emkay:** 3 is more than 1, which is water's density – so it sinks.  
+> **Emkay:** It sinks – its density is 3 grams per cubic centimetre.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** Does aluminium float in water, or does it sink?  
+> *Learner:* sinks  
+> **Emkay:** Well done, sinks is right.  
+> **Emkay:** Here's the next.  
+> **Emkay:** A block weighs 50 grams and takes up 100 cubic centimetres. Does it float in water, or does it sink?  
+> *Learner:* floats  
+> **Emkay:** Exactly!  
+> **Emkay:** 2 of 2 right today, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/density-float_or_sink-0.svg) ![](boards/density-float_or_sink-1.svg)
+
+
+## 5. The pH scale
+
+*The pH scale goes from 0 to 14 and tells you how acidic or basic something is. Under 7 is acidic, like lemon juice and vinegar. Over 7 is basic, like baking soda dissolved in water. And exactly 7 is neutral – like pure water.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| acid or base | grade 5 | forms: number |
+| in the kitchen | grade 6 | forms: thing, number |
+| more acidic | grade 7 | forms: more_acidic, thing |
+| ten times | grade 9 | forms: times, more_acidic |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** The pH scale, here we go, Ida!  
+> **Emkay:** The pH scale goes from 0 to 14 and tells you how acidic or basic something is. Under 7 is acidic, like lemon juice and vinegar. Over 7 is basic, like baking soda dissolved in water. And exactly 7 is neutral – like pure water.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** Which is more acidic: baking soda dissolved in water or pure water?  
+> **Emkay:** Baking soda dissolved in water has a pH of about 9, and pure water about 7.  
+> **Emkay:** The lower the pH, the more acidic. So pure water is more acidic, with a pH of 7.  
+> **Emkay:** Pure water is more acidic, with a pH of about 7.  
+> **Emkay:** Now you help me with this one.  
+> **Emkay:** Which is more acidic: pure water or baking soda dissolved in water?  
+> *Learner:* pure water  
+> **Emkay:** Well done, pure water is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** Is lemon juice acidic, neutral or basic?  
+> *Learner:* 1  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** Think of whether it is sour like a lemon – or like baking soda, which is basic.  
+> **Emkay:** What do you think now?  
+> *Learner:* acidic  
+> **Emkay:** That's it – acidic. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** Which is more acidic: milk or lemon juice?  
+> *Learner:* lemon juice  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/ph_scale-more_acidic-0.svg) ![](boards/ph_scale-more_acidic-1.svg)
+
+
 ## Typical mistakes
 
 When an answer is wrong in a way we know, the teacher says what probably happened instead of just "no":
@@ -131,3 +272,26 @@ When an answer is wrong in a way we know, the teacher says what probably happene
 - **Stops at the current**
 - **Divides the wrong way round**
 - **Wrong unit**
+
+**The periodic table:**
+
+- **Adds instead of taking away**
+- **Says the mass instead of the atomic number**
+- **Takes the neighbour in the periodic table**
+- **Mixes up neutrons and protons**
+- **Says the mass number instead of the neutrons**
+
+**Float or sink:**
+
+- **Swaps floating and sinking**
+- **Multiplies instead of dividing**
+- **Divides the wrong way round**
+- **Forgets the unit**
+- **Wrong unit**
+
+**The pH scale:**
+
+- **Says the steps instead of the times**
+- **Thinks a higher pH is more acidic**
+- **Swaps acidic and basic**
+- **Multiplies the steps by ten**

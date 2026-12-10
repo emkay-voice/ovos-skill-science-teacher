@@ -14,8 +14,13 @@ LOCALE = join(dirname(dirname(__file__)), "locale")
 
 
 def texts(lang):
+    """The teacher's lines, with teacher-core's own under them ("explain_back")."""
+    import ovos_teacher_core
+    with open(join(dirname(ovos_teacher_core.__file__), "locale", lang, "teacher.json"), encoding="utf-8") as f:
+        out = json.load(f)
     with open(join(LOCALE, lang, "teacher.json"), encoding="utf-8") as f:
-        return json.load(f)
+        out.update(json.load(f))
+    return out
 
 
 @pytest.fixture
@@ -74,15 +79,15 @@ def test_yes_shows_how(skill, monkeypatch):
 def test_simpler_and_more_technical_on_their_own(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
     t = texts("da-DK")
-    skill._remember("ohms_law", "normal")
-    skill.handle_simpler(Message("x", {"utterance": "forklar det lettere"}))
+    skill.remember_explained("ohms_law", "normal")
+    skill.handle_explain_simpler(Message("x", {"utterance": "forklar det lettere"}))
     said = " ".join(x for x in skill.said if x)
     assert t["concept_ohms_law_simple"][0].split(".")[0] in said
     skill.said.clear()
-    skill.handle_simpler(Message("x", {"utterance": "forklar det lettere"}))
+    skill.handle_explain_simpler(Message("x", {"utterance": "forklar det lettere"}))
     assert t["explain_no_simpler"][0] in skill.said
     skill.said.clear()
-    skill.handle_technical(Message("x", {"utterance": "mere teknisk"}))
+    skill.handle_explain_technical(Message("x", {"utterance": "mere teknisk"}))
     assert t["concept_ohms_law_normal"][0].split(".")[0] in " ".join(skill.said)
 
 
@@ -111,3 +116,16 @@ def test_a_lesson_runs(skill, monkeypatch):
     skill.handle_lesson(Message("x", {"utterance": "teach me ohm's law", "topic": "ohm's law"}))
     said = " ".join(x for x in skill.said if x)
     assert "Ohm's law" in said and "We know" in said
+
+
+def test_matter_answered_in_the_pipeline(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    assert skill.answer_question("hvor mange protoner har kulstof")["answer"] == "Carbon har 6 protoner."
+    assert skill.answer_question("hvilket grundstof har nummer 8")["answer"] == "Grundstof nummer 8 er ilt."
+    assert skill.answer_question("flyder is i vand")["answer"] == "Is flyder i vand."
+    assert skill.answer_question("er eddike surt")["answer"].startswith("Eddike er surt")
+    a = skill.answer_question("hvad er ph")
+    assert a["experiment"] == "red_cabbage"
+    lang(monkeypatch, "en-US")
+    assert skill.answer_question("does gold float")["answer"] == "Gold sinks in water."
+    assert "26 protons" in skill.answer_question("how many protons does iron have")["answer"]

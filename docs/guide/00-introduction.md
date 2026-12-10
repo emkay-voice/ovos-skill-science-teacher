@@ -10,7 +10,7 @@ sums out together with the learner, and does experiments at home with things
 from the kitchen. It is built for [Emkay](https://github.com/emkay-voice/emkay)
 and works on any [OpenVoiceOS](https://openvoiceos.org) assistant.
 
-The first milestone has three parts:
+So far it has:
 
 - **Ohm's law** – current, voltage, resistance and power, from about 7th grade
   to grown-ups. Every problem is made by the teacher, never written one by
@@ -20,8 +20,17 @@ The first milestone has three parts:
 - **Weight on other worlds** – what a bathroom scale would show on the Moon,
   Mars or Jupiter, and from 7th grade the force of gravity in newtons. The
   numbers are NASA's.
-- **Three experiments at home** – the jumping pepper, the lid and the paper,
-  and the kitchen scale – each as *guess → do → see → explain*.
+- **The periodic table** – which element has number 8, how many protons,
+  neutrons and electrons, metal or not, solid, liquid or a gas – with the
+  element's square lit up in the whole table, or the atom drawn with its
+  shells. All 118 elements are PubChem's, with their names in every language
+  from Wikidata.
+- **Float or sink** – density, worked out with the m-ρ-V triangle and a glass
+  of water on the board.
+- **The pH scale** – acidic, neutral or basic, which is more acidic, and ten
+  times for every step – drawn in the red cabbage's colours.
+- **Four experiments at home** – the jumping pepper, the lid and the paper,
+  the kitchen scale and the red cabbage – each as *guess → do → see → explain*.
 
 Every idea is explained at three levels, with a picture in your head (current
 as water in a pipe), and **"explain it simpler"** and **"more technical"**

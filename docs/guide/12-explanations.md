@@ -74,6 +74,54 @@ Every idea is explained at three levels, with a picture in your head. The teache
 
 **Technical.** In a vacuum every body gets the acceleration of gravity, g, because the pull m times g and the inertia m cancel out. In air, air resistance acts upwards, and it grows with the speed and with the area facing the air. The fall gets faster and faster until the air resistance is as big as the pull of gravity – then the thing falls at a constant speed, its terminal velocity. A sheet of paper reaches its terminal velocity in less than a second, a plastic lid much later. Galileo argued that everything would fall equally fast without air – long before anyone could try it.
 
+## The atom
+
+**Simple.** Everything is built from tiny, tiny building blocks called atoms. They are so small that there are billions of them in a grain of sand. In the middle of every atom is a small nucleus, and around it even smaller particles called electrons whizz round.
+
+**Normal.** An atom has a nucleus in the middle with protons, which are positively charged, and neutrons, which have no charge. Around the nucleus are electrons, which are negatively charged. A neutral atom has as many electrons as protons. The atom is almost completely empty: if the nucleus were a pea in the middle of a football stadium, the electrons would be out by the stands.
+
+**Technical.** The nucleus holds almost all of the atom's mass: a proton and a neutron each weigh almost 2000 times as much as an electron. The number of protons, the atomic number, decides which element the atom is. Atoms of the same element can have different numbers of neutrons – these are called isotopes, like carbon-12 and carbon-14. The electrons are in shells or orbitals around the nucleus, and it is the outermost electrons that decide how the atom reacts chemically.
+
+## Elements
+
+**Simple.** An element is a substance built of just one kind of atom. Gold is only gold atoms, oxygen is only oxygen atoms. Everything else in the world – water, sugar, you – is elements put together in lots of different ways.
+
+**Normal.** There are 118 known elements, and each has its own number of protons in the nucleus. Carbon has 6, oxygen 8, iron 26. When atoms of different elements join, you get compounds: two hydrogen atoms and one oxygen atom make a water molecule, H2O. About 90 of the elements are found in nature; the rest have only been made in laboratories.
+
+**Technical.** An element is defined by its atomic number, the number of protons in the nucleus. Every element has a chemical symbol of one or two letters, often from its Latin name: Fe for iron, from ferrum, and Au for gold, from aurum. The lightest elements, hydrogen and helium, were formed shortly after the Big Bang; the heavier ones were made in stars and when stars explode. The heaviest elements are so unstable that they exist only for fractions of a second.
+
+## The periodic table
+
+**Simple.** The periodic table is a big table of all the elements. They stand in order of how many protons they have – hydrogen first, with 1. Elements that are alike stand in the same column, like a family.
+
+**Normal.** In the periodic table the elements stand in order of atomic number. The rows are called periods, and the columns groups. Elements in the same group behave alike chemically: group 1 has the soft metals that react violently with water, and group 18 the noble gases, which hardly ever react. The metals are on the left and in the middle, the nonmetals up on the right, and the metalloids on the staircase between them.
+
+**Technical.** The shape of the periodic table comes from how the electrons fill up the shells. The period tells you how many shells the atom has, and for the main groups the group tells you how many electrons there are in the outermost shell. Dmitri Mendeleev made the table in 1869 and left gaps for elements not yet discovered – and predicted their properties before they were found. The lanthanides and actinides stand on their own under the table because they are filling an inner shell.
+
+## Density
+
+**Simple.** Density tells you how heavy something is compared with how big it is. A stone and a sponge can be the same size, but the stone is much heavier – it has a greater density. What is lighter than water floats. What is heavier sinks.
+
+**Normal.** Density, written ρ, is the mass divided by the volume: ρ equals m divided by V. It is often measured in grams per cubic centimetre. Water has a density of 1. Ice has about 0.92 and so floats, while iron has about 7.9 and sinks. A big steel ship can still float because it is full of air – the whole ship has a lower density than water.
+
+**Technical.** Density is mass per volume, in SI units kilograms per cubic metre: water has about 1000. Whether something floats is decided by Archimedes' principle: the upthrust equals the weight of the liquid the thing pushes aside. If the thing's density is less than the liquid's, it floats, with as much of it under the surface as the ratio of the two densities – which is why about nine tenths of an iceberg is under water. Ice is unusual: most substances are denser as solids than as liquids, but water expands when it freezes.
+
+## Acids and bases
+
+**Simple.** Acids taste sour, like lemon and vinegar. Bases are the opposite – soap and baking soda are basic. If you mix an acid and a base, they can cancel each other out. You should never taste something to find out whether it's an acid – you can see it with red cabbage water instead!
+
+**Normal.** An acid is a substance that gives off hydrogen ions when it dissolves in water. A base takes up hydrogen ions. Lemon juice, vinegar and fizzy drinks are weak acids; baking soda and soap are weak bases. When an acid and a base meet, they neutralise each other, and water and a salt are formed. That's why baking soda fizzes when you add vinegar. Strong acids and bases, like drain cleaner, burn the skin and are dangerous.
+
+**Technical.** According to Brønsted and Lowry, an acid is a proton donor and a base a proton acceptor. In water an acid gives off hydrogen ions, which form hydronium ions, and a base forms hydroxide ions. Strong acids like hydrochloric acid split up completely; weak acids like acetic acid only partly, and their strength is given by the acid dissociation constant. Baking soda, sodium hydrogen carbonate, reacts with acetic acid to form carbon dioxide, water and sodium acetate – which is why it fizzes.
+
+## pH
+
+**Simple.** pH is a number from 0 to 14 that shows how acidic or basic something is. 7 is in the middle – that's neutral, like pure water. Low numbers are acidic, high numbers are basic.
+
+**Normal.** The pH scale goes from 0 to 14. Under 7 is acidic: lemon juice is about 2, vinegar and fizzy drinks about 3, black coffee about 5. Over 7 is basic: seawater is about 8, baking soda in water about 9. Every step on the scale is ten times: pH 3 is ten times as acidic as pH 4 and a hundred times as acidic as pH 5. You can measure pH with an indicator, for example red cabbage water, which changes colour.
+
+**Technical.** pH is minus the base-ten logarithm of the concentration of hydrogen ions, in moles per litre. Pure water at 25 degrees has a concentration of 10 to the minus 7, so pH 7. Because the scale is logarithmic, one step is a factor of ten. The ocean's pH has fallen from about 8.2 to 8.1 since industrialisation, because the ocean takes up carbon dioxide – it sounds little, but it is about 25 percent more hydrogen ions. The body keeps the blood very precisely between 7.35 and 7.45 with its buffers.
+
 ## The picture in your head
 
 Ohm's law is drawn as water in a pipe while it is said:

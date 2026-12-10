@@ -3,17 +3,20 @@
 Built on ovos-teacher-core, which does the teaching – the lesson (I show you,
 we do one together, you practise), quick practice, homework help, the quiz,
 levels, reviews and learners. This skill brings the science: the engines
-(Ohm's law, weight on other worlds), explanations with a picture in your
-head at three levels, experiments at home, and the circuit on the board.
+(Ohm's law, weight on other worlds, the periodic table, floating and
+sinking, the pH scale), explanations with a picture in your head at three
+levels, experiments at home, and the circuit, the atom, the glass of water
+and the pH scale on the board.
 
 "Explain it simpler" and "more technical" always work: on their own, after
-an answer, in a lesson and in an experiment – heard here (converse) before
-the lesson gets the sentence.
+an answer, in a lesson and in an experiment. The levels and the commands are
+teacher-core's (``explain_levels``); this skill adds its experiments to them.
 """
 import random
 from os.path import dirname, join
 
 from ovos_teacher_core.engine import Problem
+from ovos_teacher_core.explain import sentences
 from ovos_teacher_core.grades import GRADE_IDS
 from ovos_teacher_core.lesson import Homework
 from ovos_teacher_core.skill import TeacherSkill
@@ -25,17 +28,15 @@ from ovos_workshop.decorators import intent_handler
 from . import explain, homework, speech
 from .drawing import draw
 from .engines import all_engines
-from .sessions import Again, Experiment, Explain, experiment_for, experiments, sentences
-from .tables import gravity
+from .sessions import Again, Experiment, Explain, experiment_for, experiments
+from .tables import gravity, materials, ph
 
 
 class ScienceTeacherSkill(TeacherSkill):
     teacher_id = "science"
-
-    def __init__(self, *args, **kwargs):
-        self._explained = None        # (concept, level) – what "explain it simpler" is about
-        self._level_pref = None       # the level asked for last ("simpler" / "more technical"), while the skill runs
-        super().__init__(*args, **kwargs)
+    explain_levels = True                     # teacher-core's "explain it simpler" / "more technical"
+    concept_for_engine = explain.FOR_ENGINE
+    concept_drawings = {c: {"kind": "picture", "name": p} for c, p in explain.PICTURES.items()}
 
     @classproperty
     def runtime_requirements(self):
@@ -60,9 +61,7 @@ class ScienceTeacherSkill(TeacherSkill):
         return speech.write_value(value, field, lang, self._line(lang))
 
     def parse_answer(self, utterance, problem, lang):
-        reader = self._teacher(lang).reader
-        return speech.parse_answer(utterance, problem, lang, self._phrases(lang),
-                                   lambda u, name: reader.said(u, name, core=True) > 0)
+        return speech.parse_answer(utterance, problem, lang, self._phrases(lang))
 
     def draw_board(self, board):
         return draw(board, self.lang, self._line(self.lang))
@@ -80,16 +79,6 @@ class ScienceTeacherSkill(TeacherSkill):
         lang = lang or self.lang
         return lambda name: self.voc_list(name, lang=lang)
 
-    # ---- the level of an explanation ---------------------------------------------
-    def _level(self) -> str:
-        if self._level_pref:
-            return self._level_pref
-        learner = self.progress.learner() if getattr(self, "progress", None) else None
-        return explain.start_level((learner or {}).get("grade"))
-
-    def _remember(self, concept, level):
-        self._explained = (concept, level)
-
     # ---- homework, words and questions -------------------------------------------
     def _problem_in(self, utterance):
         """(engine_id, Problem) for a problem in what was said, or None."""
@@ -103,6 +92,13 @@ class ScienceTeacherSkill(TeacherSkill):
             p = self.engines["planet_weight"].problem_for(found)
             if p:
                 return "planet_weight", p
+        for eid, find in (("periodic_table", lambda u: homework.periodic(u, self.lang, self._phrases())),
+                          ("density", lambda u: homework.density(u, self.lang, self._phrases(), list(materials()))),
+                          ("ph_scale", lambda u: homework.ph_question(u, self.lang, self._phrases(), list(ph())))):
+            found = find(utterance)
+            p = self.engines[eid].problem_for(found) if found else None
+            if p:
+                return eid, p
         return None
 
     def homework_problem(self, utterance):
@@ -112,7 +108,7 @@ class ScienceTeacherSkill(TeacherSkill):
     def concept(self, utterance):
         # "hvad er spænding?": the word explained at the learner's level
         name = explain.find(utterance, self._phrases())
-        return (f"{name}_{self._level()}", explain.CONCEPTS[name]) if name else None
+        return (f"{name}_{self.explain_level()}", explain.CONCEPTS[name]) if name else None
 
     def answer_question(self, utterance):
         """Questions asked of the whole assistant: worked out when there are
@@ -134,7 +130,7 @@ class ScienceTeacherSkill(TeacherSkill):
                     "conf": 0.85, "engine": "planet_weight"}
         name = explain.find(utterance, self._phrases())
         if name:
-            level = self._level()
+            level = self.explain_level()
             out = {"answer": r.line(f"concept_{name}_{level}"), "conf": 0.85, "concept": name, "level": level}
             eid = experiment_for(name)
             if eid:
@@ -147,7 +143,7 @@ class ScienceTeacherSkill(TeacherSkill):
     def handle_question_action(self, message):
         data = (message.data or {}).get("callback_data") or {}
         if message.data.get("skill_id") == self.skill_id and data.get("concept"):
-            self._remember(data["concept"], data.get("level") or "normal")
+            self.remember_explained(data["concept"], data.get("level") or "normal")
         super().handle_question_action(message)
 
     def after_answer(self, data):
@@ -166,79 +162,45 @@ class ScienceTeacherSkill(TeacherSkill):
         name = explain.find(said, self._phrases())
         if not name:
             return super().handle_concept(message)
-        self.run(Explain(self._teacher(), name, self._level(), on_explained=self._remember))
+        self.explain_concept(name)
 
-    # ---- "explain it simpler" / "more technical" -----------------------------------
-    @intent_handler("explain_simpler.intent")
-    def handle_simpler(self, message):
-        self._explain_again(-1, message.data.get("utterance", ""))
+    def explain_concept(self, concept, level=None):
+        # teacher-core's explanation, then an experiment or an example
+        self.run(Explain(self._teacher(), concept, level or self.explain_level(),
+                         on_explained=self.remember_explained))
 
-    @intent_handler("explain_technical.intent")
-    def handle_technical(self, message):
-        self._explain_again(+1, message.data.get("utterance", ""))
-
-    def _way(self, utterance):
-        """-1 for "explain it simpler", +1 for "more technical", else None."""
-        reader = self._teacher().reader
-        simpler, technical = reader.said(utterance, "explain_simpler"), reader.said(utterance, "explain_technical")
-        if not simpler and not technical:
-            return None
-        return -1 if simpler >= technical else +1
-
-    def converse(self, message=None):
-        if self._session is not None and message is not None:
-            utterance = (message.data.get("utterances") or [""])[0]
-            way = self._way(utterance)
-            if way:
-                self._explain_again(way, utterance, in_session=True)
-                return True
-        return super().converse(message)
-
-    def _now_explained(self):
-        """What "simpler" is about now: the experiment, the explanation or the
-        lesson's topic running – or the last thing explained."""
+    # ---- "explain it simpler" / "more technical" – also about an experiment ----------
+    def now_explained(self):
         s, last = self._session, self._explained
         if isinstance(s, Experiment):
             return "exp:" + s.eid, last[1] if last and last[0] == "exp:" + s.eid else s.level
-        if isinstance(s, Explain):
-            return s.concept, last[1] if last and last[0] == s.concept else s.level
-        engine = getattr(s, "engine", None)
-        if engine is not None and engine.id in explain.FOR_ENGINE:
-            concept = explain.FOR_ENGINE[engine.id]
-            return concept, last[1] if last and last[0] == concept else "normal"
-        return last or (None, None)
+        return super().now_explained()
 
-    def _explain_again(self, way, utterance="", in_session=False):
+    def explain_again(self, way, utterance="", in_session=False):
+        concept, level = (None, None) if explain.find(utterance, self._phrases()) else self.now_explained()
+        if not (concept or "").startswith("exp:"):
+            return super().explain_again(way, utterance, in_session)
+        # an experiment's "why", one level simpler or more technical
         r = self._teacher().renderer
-        named = explain.find(utterance, self._phrases())
-        concept, level = (named, self._level()) if named else self._now_explained()
-        if not concept:
-            self.say(r.line("explain_which"))
-            return
         new = explain.move(level or "normal", way)
         if new is None:
-            self.say(r.line("explain_no_simpler" if way < 0 else "explain_no_more_technical"),
-                     expect_response=in_session)
+            self.say(r.line("explain_no_simpler" if way < 0 else "explain_no_more_technical"))
+            if in_session:
+                self.resume(back=None)
             return
         self._level_pref = new
-        self._remember(concept, new)
-        if concept.startswith("exp:"):
-            key, title = f"exp_{concept[4:]}_why_{new}", r.pair(f"exp_{concept[4:]}_title")[1]
-        else:
-            key, title = f"concept_{concept}_{new}", r.pair("concept_title_" + concept)[1]
+        self.remember_explained(concept, new)
+        key, title = f"exp_{concept[4:]}_why_{new}", r.pair(f"exp_{concept[4:]}_title")[1]
         if not in_session:
-            self.run(Again(self._teacher(), key, title, explain.PICTURES.get(concept)))
+            self.run(Again(self._teacher(), key, title))
             return
-        # in a lesson or an experiment: said and written now, then back to it
-        picture = explain.PICTURES.get(concept)
         lines = []
         for s in sentences(r.line(key)):
             lines.append(s)
             self.show_board({"title": title, "lines": lines[-6:], "asking": False, "current": s,
-                             "drawing": {"kind": "picture", "name": picture} if picture else None,
-                             "step": -1, "ask_step": None, "solving": False})
+                             "drawing": None, "step": -1, "ask_step": None, "solving": False})
             self.say(s)
-        self.say(r.line("explain_back"), expect_response=True)
+        self.resume()
 
     # ---- experiments -----------------------------------------------------------------
     @intent_handler("experiment.intent")
@@ -257,4 +219,4 @@ class ScienceTeacherSkill(TeacherSkill):
         self._experiment(eid)
 
     def _experiment(self, eid):
-        self.run(Experiment(self._teacher(), eid, self._level(), on_explained=self._remember))
+        self.run(Experiment(self._teacher(), eid, self.explain_level(), on_explained=self.remember_explained))

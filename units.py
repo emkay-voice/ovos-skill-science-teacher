@@ -18,12 +18,16 @@ UNITS = {
     "W": ("W", 1), "kW": ("W", 1000),
     "kg": ("kg", 1), "g": ("kg", 0.001),
     "N": ("N", 1),
+    "g/cm³": ("g/cm³", 1), "kg/m³": ("g/cm³", 0.001),
+    "cm³": ("cm³", 1), "ml": ("cm³", 1), "l": ("cm³", 1000),
 }
 
 #: the voc file that hears each unit (locale/<lang>/unit_<name>.voc)
 VOC = {"A": "ampere", "mA": "milliampere", "V": "volt", "mV": "millivolt", "kV": "kilovolt",
        "Ω": "ohm", "kΩ": "kiloohm", "W": "watt", "kW": "kilowatt",
-       "kg": "kilogram", "g": "gram", "N": "newton"}
+       "kg": "kilogram", "g": "gram", "N": "newton",
+       "g/cm³": "gram_per_cm3", "kg/m³": "kilogram_per_m3", "cm³": "cubic_centimetre", "ml": "millilitre",
+       "l": "litre"}
 
 
 class Measured(float):

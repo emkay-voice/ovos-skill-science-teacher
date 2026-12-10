@@ -16,27 +16,56 @@ g4:
     kind: practical
     activity: activity_scale_press
 g5:
+  - goal: what_floats
+    practise: [density/what_floats]
+  - goal: acid_or_base
+    practise: [ph_scale/acid_or_base]
+  - goal: red_cabbage
+    kind: practical
+    activity: activity_red_cabbage
   - goal: gravity_on_other_worlds
     practise: [planet_weight/moon_and_mars]
 g6:
+  - goal: elements
+    practise: [periodic_table/first_names, periodic_table/metals_and_gases]
+  - goal: acids_in_the_kitchen
+    practise: [ph_scale/in_the_kitchen]
   - goal: mass_and_weight
     practise: [planet_weight/giants, planet_weight/every_world]
 g7:
+  - goal: atoms
+    practise: [periodic_table/protons, periodic_table/symbols]
+  - goal: float_or_sink
+    practise: [density/float_or_sink]
+  - goal: more_acidic
+    practise: [ph_scale/more_acidic]
   - goal: gravity_in_newtons
     practise: [planet_weight/newton_earth]
   - goal: ohms_law
     practise: [ohms_law/current, ohms_law/voltage]
 g8:
+  - goal: neutrons
+    practise: [periodic_table/neutrons]
+  - goal: density
+    practise: [density/work_it_out, density/with_units]
   - goal: ohms_law_all_three
     practise: [ohms_law/resistance, ohms_law/all_three, ohms_law/with_units]
   - goal: gravity_on_other_worlds_in_newtons
     practise: [planet_weight/newton_worlds]
 g9:
+  - goal: the_whole_atom
+    practise: [periodic_table/every_question]
+  - goal: density_decimals
+    practise: [density/decimals]
+  - goal: ph_ten_times
+    practise: [ph_scale/ten_times]
   - goal: electric_power
     practise: [ohms_law/decimals, ohms_law/power, ohms_law/current_then_power]
 g10:
   - goal: small_currents
     practise: [ohms_law/milliamperes]
 a:
+  - goal: the_whole_table
+    practise: [periodic_table/whole_table]
   - goal: all_of_it
     practise: [ohms_law/everything]

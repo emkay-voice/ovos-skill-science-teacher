@@ -1,6 +1,6 @@
 # The experiments
 
-Three experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp (none of these three are). The tests check every text for words that don't belong.
+4 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
 
 The guess is never wrong: whatever the child guessed, the teacher says what happened and why, and "you thought something else – that's what experiments are for".
 
@@ -69,3 +69,25 @@ The guess is never wrong: whatever the child guessed, the teacher says what happ
 - *Simple:* The apple didn't get bigger when you pressed – but the scale showed more. That's because the scale measures how hard something presses down on it. On the Moon the apple presses much less, so the scale would show less there.
 - *Normal:* The apple's mass didn't change – it's the same apple. But the scale showed more, because a scale measures the force pressing down on it and turns it into grams. Normally the force is just gravity pulling on the apple. When you pressed too, the force got bigger. On the Moon gravity is about a sixth, so the apple would only show about a sixth.
 - *Technical:* A kitchen scale measures the force from what lies on it – with a small metal beam that bends a little and a sensor that measures the bending. The electronics divide the force by g, as if the scale were on Earth, and show the result in grams. The apple's mass stays the same all the time, but the force became gravity plus the force of your finger. The same scale on the Moon would show about a sixth, because gravity there is 1.6 instead of 9.8 metres per second squared.
+
+## The red cabbage's colours
+
+*Now we're going to make a colour water from red cabbage that can show whether something is acidic or basic!*
+
+**Grade:** grade 5 · **About:** pH · **Grown-up:** needed
+
+**You need:** a few leaves of red cabbage, three glasses, water from the tap, a little vinegar, a teaspoon of baking soda.
+
+**Guess.** The red cabbage water is purple. What do you think happens to the colour when you add a little vinegar? Does it turn pink, does it turn green, or does it stay purple?
+
+1. Ask a grown-up to cut a few leaves of red cabbage into small pieces with a knife. Put the pieces in a glass and pour water from the tap over them, so they are covered. Leave it for ten minutes and stir now and then. Tell me when the water has turned purple.
+2. Pour the purple water from the cabbage into the three glasses, a little in each. The cabbage pieces can stay behind. Tell me when you're ready.
+3. Add a little vinegar to the first glass and a teaspoon of baking soda to the second. Leave the third glass as it is – it's for comparing. Watch closely! Tell me when you've seen what happens.
+
+**See.** What happened to the colour in the glass with vinegar? Did it turn pink, green, or did it stay purple? – What usually happens is that the glass with vinegar turns pink or red, and the glass with baking soda turns blue or green. The third glass is still purple. Was the colour faint? Then try a little more vinegar or baking soda.
+
+**Explain** (at the learner's level):
+
+- *Simple:* Red cabbage has a colour in it that changes. In something acidic, like vinegar, it turns pink. In something basic, like baking soda, it turns green or blue. So the red cabbage water can tell you whether something is acidic or basic!
+- *Normal:* Red cabbage contains a colouring called anthocyanin. It changes colour depending on how acidic or basic things are around it – that's called an indicator. Vinegar is acidic, with a pH of about 3, and turns the colour pink. Baking soda in water is basic, with a pH of about 9, and turns it blue or green. Tap water is nearly neutral, so the third glass stayed purple. You can try lemon juice or a fizzy drink and see where on the scale they are.
+- *Technical:* The colourings in red cabbage are anthocyanins. Their molecules take up or give off hydrogen ions depending on how many hydrogen ions there are in the solution, and each form absorbs light of a different wavelength. In an acidic solution a red form dominates, around neutral a purple one, and in a basic solution blue and green forms – in a very basic one even yellow. pH is minus the base-ten logarithm of the concentration of hydrogen ions, so every step on the scale is a factor of ten. Vinegar at pH 3 therefore has about a million times more hydrogen ions than the baking soda solution at pH 9.

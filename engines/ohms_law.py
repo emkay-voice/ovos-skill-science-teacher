@@ -130,7 +130,7 @@ class OhmsLaw(UnitCheck, Engine):
         return ",  ".join(given[k] for k in d["known"]) + f"  →  {find} = ?"
 
     def _mistakes(self, p, form, d):
-        u, r, i, pw = d["u"], d["r"], d["i"], d["p"]
+        u, r, i = d["u"], d["r"], d["i"]
         if form == "current":
             p.add_mistake(tidy(u * r), "oh_multiplied")
             p.add_mistake(tidy(r / u), "oh_upside_down")

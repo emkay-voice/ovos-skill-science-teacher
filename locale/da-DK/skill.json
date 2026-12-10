@@ -6,13 +6,13 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Naturfagslærer",
- "description": "Fysik og kemi forklaret og regnet sammen for alle: Ohms lov med kredsløbet på tavlen, hvad du ville veje på andre kloder, og forsøg derhjemme med ting fra køkkenet – hver forklaring i tre niveauer. Teksterne er ikke gennemset af en fysiklærer endnu.",
+ "description": "Fysik og kemi forklaret og regnet sammen for alle: Ohms lov med kredsløbet på tavlen, hvad du ville veje på andre kloder, det periodiske system og atomet, flyder eller synker, pH-skalaen, og forsøg derhjemme med ting fra køkkenet – hver forklaring i tre niveauer. Teksterne er ikke gennemset af en fysiklærer endnu.",
  "examples": [
   "Lær mig naturfag.",
   "Kan du lære mig ohms lov?",
   "Skal vi lave nogle opgaver i vægt på andre kloder?",
-  "Forklar mig ohms lov.",
-  "Lad os repetere vægt på andre kloder.",
+  "Forklar mig det periodiske system.",
+  "Lad os repetere flyder eller synker.",
   "Skoletid!",
   "Hvad skal vi lære i dag?",
   "Hvordan regner man strømmen, når U er 9 volt og R er 3 ohm?",
@@ -22,12 +22,13 @@
   "Hvad er forskellen på masse og vægt?"
  ],
  "tags": [
-  "emkay",
+  "chemistry",
   "education",
-  "teacher",
-  "science",
+  "emkay",
+  "family",
   "physics",
-  "family"
+  "science",
+  "teacher"
  ],
  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
 }

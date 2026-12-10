@@ -21,12 +21,22 @@ into the other twelve (see [Languages](#languages)):
 - **Weight on other worlds** – what a bathroom scale would show on the Moon,
   Mars or Jupiter, and from 7th grade the force of gravity in newtons, with
   NASA's numbers.
-- **Three experiments at home** – the jumping pepper, the lid and the paper,
-  and the kitchen scale – each as *guess → do → see → explain*.
+- **The periodic table** – which element has number 8, how many protons,
+  neutrons and electrons, a metal or not, solid, liquid or a gas, and the
+  chemical symbols. The element's square lights up in the whole table, or the
+  atom is drawn with its nucleus and shells. All 118 elements from PubChem,
+  with their names in every language from Wikidata.
+- **Float or sink** – density, ρ = m : V, with the m-ρ-V triangle and a glass
+  of water on the board: does ice float? does a block of 30 g and 40 cm³?
+- **The pH scale** – acidic, neutral or basic, which is more acidic, and ten
+  times for every step – drawn in the red cabbage's colours.
+- **Four experiments at home** – the jumping pepper, the lid and the paper,
+  the kitchen scale and the red cabbage – each as *guess → do → see → explain*.
 - **Explanations at three levels** – simple, normal and technical – for Ohm's
   law, voltage, current, resistance, power, mass and weight, gravity, static
-  electricity and falling. **"Explain it simpler"** and **"more technical"**
-  always work.
+  electricity, falling, the atom, elements, the periodic table, density, acids
+  and bases, and pH. **"Explain it simpler"** and **"more technical"** always
+  work – teacher-core's levels and commands, shared with the other teachers.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
 the shared library behind Emkay's teachers: I show you, we do one together,
@@ -45,7 +55,10 @@ you practise.
 - "What would I weigh on the Moon if I weigh 30 kilos?", "how much do you weigh on Mars?"
 - "What is Ohm's law?", "what is a watt?", "what is the difference between mass and weight?"
 - "Explain it simpler", "more technical" – on their own, after an answer, in a lesson or in an experiment
-- "Let's do an experiment", "let's do the experiment with the pepper"
+- "Which element has number 8?", "how many neutrons does iron have?", "is sodium a metal?", "hvor mange protoner har kulstof?"
+- "Does ice float?", "what is the density of a block of 30 grams and 40 cubic centimetres?", "flyder is i vand?"
+- "Is vinegar acidic?", "is pH 9 acidic or basic?", "er eddike surt?"
+- "Let's do an experiment", "let's do the experiment with the pepper", "lad os lave forsøget med rødkål"
 - "Show me all the physics examples"
 - "How am I doing in physics?", "it's Sofie's turn"
 - During a lesson: "hint", "say it again", "I don't know", "stop"
@@ -77,10 +90,12 @@ resistance, stopping at the current.
 ## Experiments at home
 
 Only harmless things from an ordinary kitchen: a plastic spoon, salt and
-pepper, a plate, the lid of a plastic box, kitchen roll, a kitchen scale and an
-apple. Never fire, sockets or chemicals that aren't in an ordinary kitchen.
-The teacher always asks the child to ask a grown-up before taking the things,
-and a grown-up has to be there when something is hot or sharp. The tests check
+pepper, a plate, the lid of a plastic box, kitchen roll, a kitchen scale, an
+apple, red cabbage, glasses, vinegar, baking soda and tap water. Never fire,
+sockets or chemicals that aren't in an ordinary kitchen. The teacher always
+asks the child to ask a grown-up before taking the things, and a grown-up has
+to be there when something is hot or sharp – in the red cabbage experiment a
+grown-up cuts the cabbage. The tests check
 every experiment text for words that don't belong.
 
 ## Data and credits
@@ -91,15 +106,20 @@ Every number has a source and the date it was checked, on its own line in
 - **Gravity** on every world: the [NASA Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
   (US government work).
 - **Constants**: [NIST CODATA](https://physics.nist.gov/cuu/Constants/) (US government work).
+- **The elements**: the [PubChem Periodic Table](https://pubchem.ncbi.nlm.nih.gov/periodic-table/)
+  (NIH/NLM, US government work), with their names in every language from
+  [Wikidata](https://www.wikidata.org) (CC0) – written by `tools/fetch_elements.py`.
+- **Mass numbers** of the most common isotopes: [NIST Atomic Weights and Isotopic Compositions](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl).
+- **Densities** of the materials: Wikidata (CC0).
+- **pH** of everyday things: NOAA PMEL's [pH scale with some common examples](https://www.pmel.noaa.gov/co2/file/The+pH+scale+with+some+common+examples) (US government work).
 - Our own small tables – the rules of thumb, the kitchen list – say so.
 - [OpenStax](https://openstax.org) (CC BY 4.0) may be read as a source; every
   text here is our own.
 - [PhET](https://phet.colorado.edu) simulations will only be linked, with
   credit, once their licence has been checked – nothing from PhET is here.
-- The elements ([PubChem Periodic Table](https://pubchem.ncbi.nlm.nih.gov/periodic-table/))
-  and their names ([Wikidata](https://www.wikidata.org)) come in the next
-  milestone. Data under another licence than Apache-2.0 goes in a separate
-  data package with its credit, never in this code.
+- Everything here is public domain or CC0. Data under another licence than
+  Apache-2.0 would go in a separate data package with its credit, never in
+  this code.
 
 ## Safe and calm
 
@@ -136,7 +156,7 @@ also through OVOS Localize like every other skill.
 **Education**
 
 ## Tags
-#education #teacher #family #physics #chemistry #science #experiments
+#education #teacher #family #physics #chemistry #science #experiments #periodic-table
 
 ## License
 
