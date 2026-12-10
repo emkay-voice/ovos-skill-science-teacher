@@ -1,0 +1,33 @@
+{
+ "skill_id": "ovos-skill-science-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-science-teacher",
+ "package_name": "ovos-skill-science-teacher",
+ "pip_spec": "ovos-skill-science-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Naturfagslærer",
+ "description": "Fysik og kemi forklaret og regnet sammen for alle: Ohms lov med kredsløbet på tavlen, hvad du ville veje på andre kloder, og forsøg derhjemme med ting fra køkkenet – hver forklaring i tre niveauer. Teksterne er ikke gennemset af en fysiklærer endnu.",
+ "examples": [
+  "Lær mig naturfag.",
+  "Kan du lære mig ohms lov?",
+  "Skal vi lave nogle opgaver i vægt på andre kloder?",
+  "Forklar mig ohms lov.",
+  "Lad os repetere vægt på andre kloder.",
+  "Skoletid!",
+  "Hvad skal vi lære i dag?",
+  "Hvordan regner man strømmen, når U er 9 volt og R er 3 ohm?",
+  "Hvad vejer jeg på Månen, hvis jeg vejer 30 kilo?",
+  "Hvad er Ohms lov?",
+  "Mere teknisk.",
+  "Hvad er forskellen på masse og vægt?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "science",
+  "physics",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
+}

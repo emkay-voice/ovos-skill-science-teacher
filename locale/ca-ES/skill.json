@@ -1,0 +1,34 @@
+{
+ "skill_id": "ovos-skill-science-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-science-teacher",
+ "package_name": "ovos-skill-science-teacher",
+ "pip_spec": "ovos-skill-science-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de ciències",
+ "description": "Física i química explicades i calculades plegats, per a tothom: la llei d'Ohm amb el circuit a la pissarra, quant pesaries en altres astres, i experiments a casa amb coses de la cuina, cada explicació amb tres nivells. Els textos encara no els ha revisat un professor de física i estan traduïts automàticament.",
+ "examples": [
+  "Ensenya'm física.",
+  "Em pots ensenyar la llei d'Ohm?",
+  "Fem uns exercicis del pes en altres astres?",
+  "Explica'm la llei d'Ohm una altra vegada.",
+  "Repassem el pes en altres astres.",
+  "És hora d'anar a l'escola!",
+  "Què aprendrem avui?",
+  "Com es calcula el corrent si U és 9 volts i R és 3 ohms?",
+  "Quant pesaria a la Lluna si peso 30 quilos?",
+  "Què és la llei d'Ohm?",
+  "Explica-ho més fàcil.",
+  "Més tècnic.",
+  "Quina és la diferència entre massa i pes?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "science",
+  "physics",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
+}

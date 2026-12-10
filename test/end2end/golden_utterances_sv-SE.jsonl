@@ -1,0 +1,26 @@
+{"utterance": "visa mig alla fysikexempel", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "visa mig alla exempel från fysikläraren", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "fysikdemo", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "vi gör ett experiment", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "jag vill göra ett experiment", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "kan vi göra ett experiment", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "förklara enklare", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "förklara det enklare", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "kan du förklara det enklare", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "mer tekniskt", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "förklara det mer tekniskt", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "kan du förklara det mer tekniskt", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "Hur räknar man ut strömmen när U är 9 volt och R är 3 ohm", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework.intent", "machine_generated": true}
+{"utterance": "hjälp mig med min fysikläxa", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "kan du hjälpa mig med min fysikläxa", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "jag behöver hjälp med fysik", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "lär mig fysik", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lär mig naturvetenskap", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "fysiklektion", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "hur går det för mig i fysik", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "hur långt har jag kommit i fysik", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "mina framsteg i fysik", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "snabba fysikuppgifter", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "fysikquiz", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "naturvetenskapsquiz", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "vi har ett fysikquiz", "lang": "sv-SE", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}

@@ -1,0 +1,36 @@
+{
+ "controlpanel": 1,
+ "id": "science-teacher",
+ "title": "science.title",
+ "group": "learning",
+ "groups": [
+  {
+   "id": "learning",
+   "title": {
+    "key": "nav.group.learning",
+    "label": "Learning"
+   },
+   "order": 8,
+   "level": "everyday"
+  }
+ ],
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.science.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "science.intro"
+  },
+  {
+   "type": "text",
+   "text": "science.not_reviewed"
+  },
+  {
+   "type": "text",
+   "text": "science.experiments"
+  },
+  {
+   "type": "teacher-core"
+  }
+ ]
+}

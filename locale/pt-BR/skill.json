@@ -1,0 +1,33 @@
+{
+ "skill_id": "ovos-skill-science-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-science-teacher",
+ "package_name": "ovos-skill-science-teacher",
+ "pip_spec": "ovos-skill-science-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de ciências",
+ "description": "Física e química explicadas e calculadas em conjunto, para todos: a lei de Ohm com o circuito no quadro, quanto pesarias em outros astros, e experiências em casa com coisas da cozinha, cada explicação com três níveis. Os textos ainda não foram revistos por um professor de física e estão traduzidos automaticamente.",
+ "examples": [
+  "Me ensina física.",
+  "Você pode me ensinar a lei de Ohm?",
+  "Bora fazer uns exercícios do peso em outros astros?",
+  "Me explica a lei de Ohm de novo.",
+  "Vamos revisar o peso em outros astros.",
+  "Hora da escola!",
+  "O que a gente vai aprender hoje?",
+  "Como se calcula a corrente se U for 9 volts e R for 3 ohms?",
+  "Quanto pesaria na Lua se pesar 30 quilos?",
+  "O que é a lei de Ohm?",
+  "Mais técnico.",
+  "Qual é a diferença entre massa e peso?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "science",
+  "physics",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
+}

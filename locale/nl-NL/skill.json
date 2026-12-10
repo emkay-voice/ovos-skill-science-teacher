@@ -1,0 +1,33 @@
+{
+ "skill_id": "ovos-skill-science-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-science-teacher",
+ "package_name": "ovos-skill-science-teacher",
+ "pip_spec": "ovos-skill-science-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Natuurkundeleraar",
+ "description": "Natuurkunde en scheikunde uitgelegd en samen uitgerekend, voor iedereen: de wet van Ohm met de schakeling op het bord, wat je op andere hemellichamen zou wegen, en proefjes thuis met spullen uit de keuken – elke uitleg op drie niveaus. De teksten zijn nog niet nagekeken door een natuurkundeleraar en zijn machinaal vertaald.",
+ "examples": [
+  "Leer me natuurkunde.",
+  "Kun je me de wet van Ohm leren?",
+  "Zullen we wat opgaven over gewicht op andere hemellichamen doen?",
+  "Leg de wet van Ohm nog een keer uit.",
+  "Laten we gewicht op andere hemellichamen herhalen.",
+  "Het is schooltijd!",
+  "Wat gaan we vandaag leren?",
+  "Hoe reken je de stroom uit als U 9 volt is en R 3 ohm?",
+  "Wat weeg ik op de maan als ik 30 kilo weeg?",
+  "Wat is de wet van Ohm?",
+  "Technischer.",
+  "Wat is het verschil tussen massa en gewicht?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "science",
+  "physics",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
+}

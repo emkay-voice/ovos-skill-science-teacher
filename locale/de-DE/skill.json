@@ -1,0 +1,33 @@
+{
+ "skill_id": "ovos-skill-science-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-science-teacher",
+ "package_name": "ovos-skill-science-teacher",
+ "pip_spec": "ovos-skill-science-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Naturwissenschaftslehrer",
+ "description": "Physik und Chemie erklärt und gemeinsam gerechnet, für alle: das ohmsche Gesetz mit dem Stromkreis an der Tafel, was du auf anderen Himmelskörpern wiegen würdest, und Experimente zu Hause mit Dingen aus der Küche – jede Erklärung in drei Stufen. Die Texte sind noch nicht von einer Physiklehrkraft durchgesehen und maschinell übersetzt.",
+ "examples": [
+  "Bring mir Physik bei.",
+  "Kannst du mir das ohmsche Gesetz beibringen?",
+  "Wollen wir ein paar Aufgaben zu Gewicht auf anderen Himmelskörpern machen?",
+  "Erklär mir das ohmsche Gesetz noch mal.",
+  "Lass uns Gewicht auf anderen Himmelskörpern wiederholen.",
+  "Es ist Schulzeit!",
+  "Was lernen wir heute?",
+  "Wie rechnet man den Strom aus, wenn U 9 Volt und R 3 Ohm ist?",
+  "Was wiege ich auf dem Mond, wenn ich 30 Kilogramm wiege?",
+  "Was ist das ohmsche Gesetz?",
+  "Technischer.",
+  "Was ist der Unterschied zwischen Masse und Gewicht?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "science",
+  "physics",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
+}

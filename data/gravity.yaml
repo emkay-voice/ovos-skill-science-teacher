@@ -1,0 +1,22 @@
+# Gravity at the surface of the planets, the Moon and Pluto, in m/s².
+#
+# Every line says where the number comes from and when it was read there.
+# NASA's fact sheets are works of the US government: public domain in the
+# US, credited here and in the README. Space Teacher uses the same source.
+#
+# rule: the rule of thumb the teacher teaches – "divide by 6", "times 0.4" –
+# so a weight can be worked out in your head. It is our own rounding of g,
+# not NASA's; the answer is the exact one, and the rule's answer counts too.
+# g_earth is the Earth's line, used to compare: what a scale shows elsewhere
+# is your weight on Earth times g there divided by g here.
+
+mercury: {g: 3.7,  rule: [times, 0.4], source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+venus:   {g: 8.9,  rule: [times, 0.9], source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+earth:   {g: 9.8,  rule: [times, 1],   source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+moon:    {g: 1.6,  rule: [divide, 6],  source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+mars:    {g: 3.7,  rule: [times, 0.4], source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+jupiter: {g: 23.1, rule: [times, 2.4], source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+saturn:  {g: 9.0,  rule: [times, 0.9], source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+uranus:  {g: 8.7,  rule: [times, 0.9], source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+neptune: {g: 11.0, rule: [times, 1.1], source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}
+pluto:   {g: 0.6,  rule: [divide, 16], source: "NASA Planetary Fact Sheet, nssdc.gsfc.nasa.gov/planetary/factsheet", checked: 2026-12-10}

@@ -1,0 +1,26 @@
+{"utterance": "montre-moi tous les exemples de physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "montre-moi tous les exemples du professeur de sciences", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "démo de physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "faisons une expérience", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "je veux faire une expérience", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "on peut faire une expérience", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "explique plus simplement", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "explique-le plus simplement", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "tu peux l'expliquer plus simplement", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "plus technique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "explique-le de façon plus technique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "tu peux l'expliquer de façon plus technique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "Comment on calcule le courant quand U vaut 9 volts et R 3 ohms ", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework.intent", "machine_generated": true}
+{"utterance": "aide-moi pour mes devoirs de physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "tu peux m'aider pour mes devoirs de physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "j'ai besoin d'aide en physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "apprends-moi la physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "apprends-moi les sciences", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "cours de physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "où j'en suis en physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "comment je m'en sors en physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "mes progrès en physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "exercices rapides de physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "quiz de physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "quiz de sciences", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "faisons un quiz de physique", "lang": "fr-FR", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}

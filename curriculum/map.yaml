@@ -1,0 +1,42 @@
+# Our own reading of what is learned in nature/technology (levels 1–2) and
+# physics/chemistry (level 3) on the shared grade ladder – not an official
+# curriculum. Each goal names the levels that practise it; practical goals
+# give an experiment at home instead.
+g2:
+  - goal: things_fall
+    kind: practical
+    activity: activity_falling_paper
+  - goal: static_electricity
+    kind: practical
+    activity: activity_pepper_spoon
+g4:
+  - goal: weight_on_the_moon
+    practise: [planet_weight/moon]
+  - goal: what_a_scale_measures
+    kind: practical
+    activity: activity_scale_press
+g5:
+  - goal: gravity_on_other_worlds
+    practise: [planet_weight/moon_and_mars]
+g6:
+  - goal: mass_and_weight
+    practise: [planet_weight/giants, planet_weight/every_world]
+g7:
+  - goal: gravity_in_newtons
+    practise: [planet_weight/newton_earth]
+  - goal: ohms_law
+    practise: [ohms_law/current, ohms_law/voltage]
+g8:
+  - goal: ohms_law_all_three
+    practise: [ohms_law/resistance, ohms_law/all_three, ohms_law/with_units]
+  - goal: gravity_on_other_worlds_in_newtons
+    practise: [planet_weight/newton_worlds]
+g9:
+  - goal: electric_power
+    practise: [ohms_law/decimals, ohms_law/power, ohms_law/current_then_power]
+g10:
+  - goal: small_currents
+    practise: [ohms_law/milliamperes]
+a:
+  - goal: all_of_it
+    practise: [ohms_law/everything]

@@ -1,0 +1,26 @@
+{"utterance": "amósame todos os exemplos de física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "amósame todos os exemplos do profesor de ciencias", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "demo de física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "fagamos un experimento", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "quero facer un experimento", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "podemos facer un experimento", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "experiment.intent", "machine_generated": true}
+{"utterance": "explícao máis doado", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "explícao máis sinxelo", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "podes explicalo máis doado", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_simpler.intent", "machine_generated": true}
+{"utterance": "máis técnico", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "explícao de forma máis técnica", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "podes explicalo de forma máis técnica", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "explain_technical.intent", "machine_generated": true}
+{"utterance": "Como se calcula a corrente se U é 9 voltios e R é 3 ohms", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework.intent", "machine_generated": true}
+{"utterance": "axúdame cos deberes de física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "axúdasme cos deberes de física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "necesito axuda con física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "homework_help.intent", "machine_generated": true}
+{"utterance": "apréndeme física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "apréndeme ciencias", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "clase de física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "como vou en física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "por onde vou en física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "o meu progreso en física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "exercicios rápidos de física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "concurso de física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "concurso de ciencias", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "fagamos un concurso de física", "lang": "gl-ES", "skill_id": "ovos-skill-science-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}

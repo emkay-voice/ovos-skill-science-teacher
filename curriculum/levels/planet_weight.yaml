@@ -1,0 +1,20 @@
+# Weight on other worlds, easy to hard. What a scale shows from grade 4
+# (gravity and weight in nature/technology), the pull in newtons from grade 7.
+- id: moon
+  grade: g4
+  params: {bodies: [moon], masses: sixes}
+- id: moon_and_mars
+  grade: g5
+  params: {bodies: [moon, mars], masses: fives}
+- id: giants
+  grade: g6
+  params: {bodies: [moon, mars, jupiter, venus], masses: fives}
+- id: every_world
+  grade: g6
+  params: {bodies: [mercury, venus, moon, mars, jupiter, saturn, uranus, neptune, pluto], masses: tens}
+- id: newton_earth
+  grade: g7
+  params: {bodies: [earth], ask: newton, masses: tens}
+- id: newton_worlds
+  grade: g8
+  params: {bodies: [moon, mars, jupiter, earth], ask: newton, masses: tens, g_earth: 9.8, units: true}

@@ -1,0 +1,87 @@
+"""Units, and answers that carry one.
+
+An answer is heard as a number *and* the unit said with it ("3 ampere",
+"250 milliampere", "tre"). :class:`Measured` is a float that remembers the
+unit, so everything in teacher-core that compares numbers still works, and
+an engine's ``check`` can say "right number – but which unit?".
+
+``unit`` is the unit's symbol ("A", "mA", "V", "kg") when one was said,
+``None`` when none was, and the attribute is missing on a plain number
+(a test, or a step asked as a small question) – then only the number counts.
+"""
+
+#: symbol -> (base unit, factor to the base unit)
+UNITS = {
+    "A": ("A", 1), "mA": ("A", 0.001),
+    "V": ("V", 1), "mV": ("V", 0.001), "kV": ("V", 1000),
+    "Ω": ("Ω", 1), "kΩ": ("Ω", 1000),
+    "W": ("W", 1), "kW": ("W", 1000),
+    "kg": ("kg", 1), "g": ("kg", 0.001),
+    "N": ("N", 1),
+}
+
+#: the voc file that hears each unit (locale/<lang>/unit_<name>.voc)
+VOC = {"A": "ampere", "mA": "milliampere", "V": "volt", "mV": "millivolt", "kV": "kilovolt",
+       "Ω": "ohm", "kΩ": "kiloohm", "W": "watt", "kW": "kilowatt",
+       "kg": "kilogram", "g": "gram", "N": "newton"}
+
+
+class Measured(float):
+    """A number heard with the unit said after it (or None: no unit said)."""
+
+    def __new__(cls, value, unit=None):
+        obj = super().__new__(cls, value)
+        obj.unit = unit
+        return obj
+
+    def __repr__(self):
+        return f"Measured({float(self)!r}, {self.unit!r})"
+
+
+class UnitCheck:
+    """``check`` for an engine whose answers have a unit (``problem.data["unit"]``).
+
+    A right number in another unit of the same kind (250 mA for 0.25 A) is
+    right. A right number with a unit of another kind ("3 volt" for a current)
+    is nearly – ``wrong_unit``. With ``problem.data["units"]`` the unit must be
+    said: a right number without one is nearly – ``forgot_unit``."""
+
+    def check(self, problem, answer):
+        from ovos_teacher_core.engine import Check, Engine, Verdict
+        if answer is None:
+            return Check(Verdict.WRONG)
+        unit = getattr(answer, "unit", "?")
+        want = problem.data.get("unit")
+        value = float(answer)
+        if unit not in ("?", None) and unit in UNITS:
+            value, base = to_base(value, unit)
+            if base != want:
+                plain = Engine.check(self, problem, tidy(value))
+                if plain.right:
+                    return Check(Verdict.NEARLY, "wrong_unit")
+                return Check(Verdict.WRONG, plain.mistake or "wrong_unit")
+        verdict = Engine.check(self, problem, tidy(value))
+        if verdict.right and unit is None and problem.data.get("units"):
+            return Check(Verdict.NEARLY, "forgot_unit")
+        return verdict
+
+
+def to_base(value: float, unit: str):
+    """(value in the base unit, base unit): 250 mA -> (0.25, "A")."""
+    base, factor = UNITS[unit]
+    return round(value * factor, 9), base
+
+
+def tidy(x: float):
+    """A whole number as an int, else rounded to three decimals."""
+    x = round(float(x), 6)
+    return int(x) if x.is_integer() else round(x, 3)
+
+
+def written(x, lang: str) -> str:
+    """A number as it is written in the language: 1,5 in Danish, 1.5 in English."""
+    x = tidy(x)
+    text = str(x)
+    if isinstance(x, float) and lang.split("-")[0] not in ("en",):
+        text = text.replace(".", ",")
+    return text

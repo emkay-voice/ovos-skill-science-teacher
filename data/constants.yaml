@@ -1,0 +1,7 @@
+# Physical constants the teacher uses, with where each comes from and when
+# it was checked. NIST's values are works of the US government (public domain
+# in the US), credited here and in the README.
+
+g_n:   {value: 9.80665, unit: "m/s²", name: "standard acceleration of gravity (exact, by definition)", source: "NIST CODATA, physics.nist.gov/cuu/Constants", checked: 2026-12-10}
+g_school: {value: 10, unit: "m/s²", name: "g rounded for working out in your head – our own rounding, not a constant", source: "own", checked: 2026-12-10}
+e:     {value: 1.602176634e-19, unit: "C", name: "elementary charge (exact, by definition)", source: "NIST CODATA, physics.nist.gov/cuu/Constants", checked: 2026-12-10}

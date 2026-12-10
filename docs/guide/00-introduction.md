@@ -1,0 +1,38 @@
+# Introduction
+
+> **Alpha, not reviewed yet.** None of the texts have been read through by a
+> physics or chemistry teacher yet, and twelve of the fourteen languages are
+> machine-translated. It is out as an alpha so it can be tried – please try it
+> together with the child, and tell me what's wrong.
+
+Emkay's science teacher explains physics and chemistry by voice, works the
+sums out together with the learner, and does experiments at home with things
+from the kitchen. It is built for [Emkay](https://github.com/emkay-voice/emkay)
+and works on any [OpenVoiceOS](https://openvoiceos.org) assistant.
+
+The first milestone has three parts:
+
+- **Ohm's law** – current, voltage, resistance and power, from about 7th grade
+  to grown-ups. Every problem is made by the teacher, never written one by
+  one, and the circuit is drawn on the board with the URI triangle next to it.
+  Units matter: "3" is nearly right, "3 amperes" is right, and milliamperes
+  are turned into amperes as a step of their own.
+- **Weight on other worlds** – what a bathroom scale would show on the Moon,
+  Mars or Jupiter, and from 7th grade the force of gravity in newtons. The
+  numbers are NASA's.
+- **Three experiments at home** – the jumping pepper, the lid and the paper,
+  and the kitchen scale – each as *guess → do → see → explain*.
+
+Every idea is explained at three levels, with a picture in your head (current
+as water in a pipe), and **"explain it simpler"** and **"more technical"**
+always work.
+
+You can also just ask: *"how do you work out the current when U is 9 volts and
+R is 3 ohms?"* – the teacher answers, and offers to show how it's done.
+
+## Who it is for
+
+From about 2nd grade (the experiments) to grown-ups (Ohm's law with power and
+milliamperes, and the technical explanations). The teacher picks its level
+from the learner's grade, which a parent sets in the control panel or by
+voice ("Sofie goes to 5th grade").

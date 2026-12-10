@@ -1,0 +1,32 @@
+# Ohm's law and power, easy to hard. Grades on the shared ladder: Ohm's law
+# comes in physics around grade 7–8, power and milliamperes a little later.
+- id: current
+  grade: g7
+  params: {forms: [current]}
+- id: voltage
+  grade: g7
+  params: {forms: [voltage]}
+- id: resistance
+  grade: g8
+  params: {forms: [resistance]}
+- id: all_three
+  grade: g8
+  params: {forms: [current, voltage, resistance]}
+- id: with_units
+  grade: g8
+  params: {forms: [current, voltage, resistance], units: true}
+- id: decimals
+  grade: g9
+  params: {forms: [current, voltage, resistance], values: decimal, units: true}
+- id: power
+  grade: g9
+  params: {forms: [power], units: true}
+- id: current_then_power
+  grade: g9
+  params: {forms: [power_from_ur], units: true}
+- id: milliamperes
+  grade: g10
+  params: {forms: [current, voltage, resistance], values: milli, units: true}
+- id: everything
+  grade: a
+  params: {forms: [current, voltage, resistance, power, power_from_ur], values: decimal, units: true}

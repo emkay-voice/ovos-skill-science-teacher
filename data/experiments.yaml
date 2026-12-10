@@ -1,0 +1,41 @@
+# Experiments at home: guess → do → see → explain.
+#
+# The rules (the tests check them, in every language):
+# - only harmless things from an ordinary kitchen – every thing is in `kitchen`
+# - a grown-up is there when something is hot or sharp (`adult: hot | sharp`)
+# - nothing with fire, sockets or chemicals that aren't in an ordinary kitchen
+#
+# Each experiment shows a concept (explain.py). Its texts are
+# exp_<id>_intro, exp_<id>_do_<n>, q_exp_<id>_guess / _see with opt_<choice>.voc,
+# exp_<id>_result and exp_<id>_why_<simple|normal|technical>.
+
+kitchen: [plastic_spoon, salt, pepper, plate, plastic_lid, kitchen_paper, kitchen_scale, apple]
+
+experiments:
+  pepper_spoon:
+    concept: static_electricity
+    grade: g2
+    things: [plastic_spoon, salt, pepper, plate]
+    adult: none
+    do: 3
+    guess: [jumps_pepper, jumps_both, nothing]
+    see: [jumps_pepper, jumps_both, nothing]
+    expected: jumps_pepper
+  falling_paper:
+    concept: falling
+    grade: g2
+    things: [plastic_lid, kitchen_paper]
+    adult: none
+    do: 3
+    guess: [lid_first, paper_first, together]
+    see: [lid_first, paper_first, together]
+    expected: together
+  scale_press:
+    concept: mass_weight
+    grade: g4
+    things: [kitchen_scale, apple]
+    adult: none
+    do: 3
+    guess: [more, less, same]
+    see: [more, less, same]
+    expected: more

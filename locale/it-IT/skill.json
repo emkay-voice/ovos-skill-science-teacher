@@ -1,0 +1,34 @@
+{
+ "skill_id": "ovos-skill-science-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-science-teacher",
+ "package_name": "ovos-skill-science-teacher",
+ "pip_spec": "ovos-skill-science-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Insegnante di scienze",
+ "description": "Fisica e chimica spiegate e calcolate insieme, per tutti: la legge di Ohm con il circuito alla lavagna, quanto peseresti su altri corpi celesti, ed esperimenti a casa con cose della cucina, ogni spiegazione in tre livelli. I testi non sono ancora stati rivisti da un insegnante di fisica e sono tradotti automaticamente.",
+ "examples": [
+  "Insegnami fisica.",
+  "Mi insegni la legge di Ohm?",
+  "Facciamo qualche esercizio del peso su altri corpi celesti?",
+  "Spiegami la legge di Ohm un'altra volta.",
+  "Ripassiamo il peso su altri corpi celesti.",
+  "È ora di scuola!",
+  "Cosa impariamo oggi?",
+  "Come si calcola la corrente se U è 9 volt e R è 3 ohm?",
+  "Quanto peserei sulla Luna se peso 30 chili?",
+  "Che cos'è la legge di Ohm?",
+  "Spiegalo più semplice.",
+  "Più tecnico.",
+  "Qual è la differenza tra massa e peso?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "science",
+  "physics",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-teacher/main/icon.png"
+}
