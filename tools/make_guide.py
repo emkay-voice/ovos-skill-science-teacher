@@ -37,14 +37,14 @@ PREFIX = {"ohms_law": "oh_", "planet_weight": "pw_", "periodic_table": "pt_", "d
           "temperature": "tc_", "energy": "en_", "pressure": "pr_", "magnetism": "mg_",
           "waves": "wv_", "motion": "mo_", "lever": "lv_", "newton": "nw_", "half_life": "hl_",
           "hot_cold": "hc_", "states": "st_", "light": "li_", "sound": "so_",
-          "circuits": "cc_", "electromagnet": "em_"}
+          "circuits": "cc_", "electromagnet": "em_", "reactions": "rc_"}
 #: the topics in the guide, and the level whose lesson is shown
 SHOWN = [("ohms_law", "with_units"), ("planet_weight", "moon_and_mars"), ("periodic_table", "protons"),
          ("density", "float_or_sink"), ("ph_scale", "more_acidic"), ("temperature", "fahrenheit"),
          ("energy", "minutes"), ("pressure", "with_the_air"), ("magnetism", "what_sticks"),
          ("waves", "thunder"), ("motion", "all_three"), ("lever", "where_to_sit"), ("newton", "falling"),
          ("half_life", "years"), ("hot_cold", "warmer"), ("states", "melting_and_freezing"), ("light", "shadows"),
-         ("sound", "deep"), ("circuits", "parallel"), ("electromagnet", "on_and_off")]
+         ("sound", "deep"), ("circuits", "parallel"), ("electromagnet", "on_and_off"), ("reactions", "new_substance")]
 GENERATED = ["10-topics.md", "11-curriculum-map.md", "12-explanations.md", "13-experiments.md",
              "14-data-and-sources.md", "15-questions.md"]
 
@@ -328,7 +328,7 @@ def questions_page():
              "How much is left of 800 grams after 3 half-lives?", "What is colder, the fridge or the freezer?",
              "Is steam a gas?", "Does light go through baking paper?", "Which sounds deeper, a big drum or a small drum?",
              "Why is the sky blue?", "What is the total resistance of 6 ohms and 3 ohms in parallel?",
-             "What is the current when 12 volts go through 4 ohms and 2 ohms in series?", "What is an electromagnet?"]
+             "What is the current when 12 volts go through 4 ohms and 2 ohms in series?", "What is an electromagnet?", "Is a nail rusting a chemical reaction?", "What is rust?"]
     out = ["# Questions it answers", "", "Asked of the assistant at any time – not only in a lesson – the science "
            "teacher answers these through OpenVoiceOS' common query, before Wikipedia and the like, with the same "
            "lines the lessons say, and then offers more: to show how it's worked out, an experiment, or a lesson. "

@@ -12,7 +12,8 @@
 kitchen: [plastic_spoon, salt, pepper, plate, plastic_lid, kitchen_paper, kitchen_scale, apple, red_cabbage, glasses,
           vinegar, baking_soda, water, fridge_magnet, metal_spoon, aluminium_foil, plastic_cup, cardboard,
           bowl, ice_cubes, plates, white_paper, sunny_window, ruler, pencil, coins, book, towel,
-          torch, toy, string, plastic_cups]
+          torch, toy, string, plastic_cups,
+          egg, balloon, sewing_needle]
 
 experiments:
   pepper_spoon:
@@ -132,3 +133,39 @@ experiments:
     guess: [tight, slack, same]
     see: [tight, slack, same]
     expected: tight
+  egg_salt_water:
+    concept: density
+    grade: g3
+    things: [egg, glasses, water, salt, metal_spoon]
+    adult: none
+    do: 3
+    guess: [floats, sinks]
+    see: [floats, sinks]
+    expected: floats
+  balloon_paper:
+    concept: static_electricity
+    grade: g2
+    things: [balloon, kitchen_paper]
+    adult: none
+    do: 3
+    guess: [paper_jumps, nothing]
+    see: [paper_jumps, nothing]
+    expected: paper_jumps
+  needle_compass:
+    concept: magnetism
+    grade: g5
+    things: [sewing_needle, fridge_magnet, bowl, water, plastic_lid]
+    adult: sharp
+    do: 3
+    guess: [north_south, any_way]
+    see: [north_south, any_way]
+    expected: north_south
+  fizzing_glass:
+    concept: chemical_reaction
+    grade: g6
+    things: [glasses, baking_soda, vinegar, plate]
+    adult: none
+    do: 3
+    guess: [fizzes, nothing, gets_hard]
+    see: [fizzes, nothing, gets_hard]
+    expected: fizzes

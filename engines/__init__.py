@@ -19,6 +19,7 @@ from .periodic_table import PeriodicTable
 from .ph_scale import PhScale
 from .planet_weight import PlanetWeight
 from .pressure import Pressure
+from .reactions import Reactions
 from .sound import Sound
 from .states import States
 from .temperature import Temperature
@@ -28,4 +29,4 @@ from .waves import Waves
 def all_engines():
     return [PlanetWeight(), OhmsLaw(), PeriodicTable(), Density(), PhScale(), Temperature(), Energy(), Pressure(),
             Magnetism(), Waves(), Motion(), Lever(), Newton(), HalfLife(),
-            HotCold(), States(), Light(), Sound(), Circuits(), Electromagnet()]
+            HotCold(), States(), Light(), Sound(), Circuits(), Electromagnet(), Reactions()]

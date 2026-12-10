@@ -266,6 +266,22 @@ Every idea is explained at three levels, with a picture in your head. The teache
 
 **Technical.** The magnetic field inside a long coil is B = μ · n · I, where n is the number of turns per metre, I the current and μ the permeability of the core – for iron hundreds to thousands of times that of air. Oersted found in 1820 that a current moves a compass needle. An electric motor uses the force between electromagnets and permanent magnets, with the current switched round each half turn; a generator does the opposite and turns motion into current.
 
+## Chemical reactions
+
+**Simple.** A chemical reaction is when something new is made. When baking soda and vinegar meet, it fizzes, and the bubbles are a new gas. You can tell by a new colour, bubbles, a smell, warmth – or that it can't be turned back.
+
+**Normal.** In a chemical reaction the atoms swap partners and form new substances – the atoms themselves are not lost, only put together in a new way. Signs of a reaction are bubbles of gas, a new colour, light or warmth, and that it can't just be undone. Melting, boiling and dissolving are not reactions: the substance is the same, only its state or place has changed.
+
+**Technical.** A reaction is written as an equation, where every atom on the left is found on the right: NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂ for baking soda and vinegar. Mass is conserved, as Lavoisier showed in the 1780s. Some reactions give off energy (exothermic, like burning), others take it in (endothermic, like baking soda in vinegar, which gets a little colder). Catalysts and enzymes speed reactions up without being used up.
+
+## Rust
+
+**Simple.** Rust is what happens to iron when it is left out in wet weather: it turns brown and crumbly. The iron joins up with the air and the water and becomes something new – rust.
+
+**Normal.** Rust is iron oxide, formed when iron reacts with oxygen and water. It's a slow chemical reaction, faster with salt – that's why cars rust in winter when the roads are salted. Rust crumbles and lets more air in, so it goes on eating the iron. Paint, oil or zinc on the iron (galvanising) keep the air and water out.
+
+**Technical.** Rusting is an electrochemical reaction: iron gives up electrons (Fe → Fe²⁺ + 2e⁻), and oxygen and water take them (O₂ + 2H₂O + 4e⁻ → 4OH⁻); the products form hydrated iron(III) oxide, Fe₂O₃ · nH₂O. Salt water conducts and speeds it up. Zinc protects iron even where the coat is scratched, because zinc gives up its electrons first – the iron is cathodically protected.
+
 ## The picture in your head
 
 Ohm's law is drawn as water in a pipe while it is said:

@@ -146,3 +146,35 @@ def sound_svg(board, lang="en-US", words=None):
 
 
 DRAW = {"warmth": warmth_svg, "states": states_svg, "light": light_svg, "shadow": shadow_svg, "sound": sound_svg}
+
+
+def _molecules(out, x, y, pairs, colours):
+    for k, (a, b) in enumerate(pairs):
+        px, py = x + (k % 3) * 70, y + (k // 3) * 70
+        out.append(f'<circle cx="{px}" cy="{py}" r="18" fill="{colours[a]}"/>')
+        out.append(f'<circle cx="{px + 26}" cy="{py}" r="14" fill="{colours[b]}"/>')
+
+
+def reaction_svg(board, lang="en-US", words=None):
+    """Before and after: the same molecules moved about, or new ones made."""
+    d = board["drawing"]
+    out = _frame()
+    title = _title(out, board)
+    done = _done(board, d)
+    out.append(_text(480, 120, _item(words, d["item"]), 30, plain.TEXT, bold=True))
+    colours = {"a": BLUE, "b": RED, "c": YELLOW, "d": plain.DIM}
+    before = [("a", "a"), ("b", "b"), ("a", "a"), ("b", "b"), ("a", "a"), ("b", "b")]
+    for x in (120, 600):
+        out.append(f'<rect x="{x}" y="160" width="240" height="190" rx="18" fill="{plain.CARD}" '
+                   f'stroke="{plain.LINE}" stroke-width="3"/>')
+    _molecules(out, 160, 210, before, colours)
+    out.append(_text(480, 270, "→", 60, plain.DIM))
+    if done:
+        after = [("a", "b"), ("c", "d"), ("a", "b"), ("c", "d"), ("a", "b"), ("c", "d")] if d["reaction"] else before
+        _molecules(out, 640, 210, after, colours)
+    else:
+        out.append(_text(720, 280, "?", 60, plain.AMBER, bold=True))
+    return _finish(out, board, title, 520)
+
+
+DRAW["reaction"] = reaction_svg

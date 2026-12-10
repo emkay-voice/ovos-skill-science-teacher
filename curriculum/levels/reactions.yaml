@@ -1,0 +1,4 @@
+# Is it a chemical reaction – is something new made? From grade 6.
+- id: new_substance
+  grade: g6
+  params: {forms: [reaction]}

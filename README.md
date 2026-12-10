@@ -60,17 +60,21 @@ into the other twelve (see [Languages](#languages)):
   (product over sum), and the current through two resistors in series.
 - **Electromagnets** – from 5th grade: what makes one stronger, and what
   happens when the current is switched off.
-- **Thirteen experiments at home** – the jumping pepper, the lid and the paper,
+- **Chemical reactions** – from 6th grade: is something new made (rust,
+  baking soda in vinegar, bread rising, an egg cooking), or is it the same
+  stuff that melted, boiled or dissolved?
+- **Seventeen experiments at home** – the jumping pepper, the lid and the paper,
   the kitchen scale, the red cabbage, the fridge magnet, the cup upside down,
   ice cubes with salt, the rainbow in a glass, the ruler seesaw, the book
-  on a towel, the growing shadow, the ice cube race and the cup phone – each
+  on a towel, the growing shadow, the ice cube race, the cup phone, the floating egg, the magic balloon, the
+  needle compass and the fizzing glass – each
   as *guess → do → see → explain*.
 - **Explanations at three levels** – simple, normal and technical – for Ohm's
   law, voltage, current, resistance, power, mass and weight, gravity, static
   electricity, falling, the atom, elements, the periodic table, density, acids
   and bases, pH, magnetism, temperature, energy, pressure, the vacuum, light, sound, waves, speed,
   friction, the lever, Newton's laws, radioactivity, solid-liquid-gas, shadows,
-  why the sky is blue, series and parallel circuits and the electromagnet. **"Explain it simpler"** and **"more technical"** always
+  why the sky is blue, series and parallel circuits, the electromagnet, chemical reactions and rust. **"Explain it simpler"** and **"more technical"** always
   work – teacher-core's levels and commands, shared with the other teachers.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
@@ -97,7 +101,7 @@ you practise.
 - "How far away is the lightning if the thunder comes after 9 seconds?", "what is the speed if I drive 120 kilometres in 2 hours?", "hvor hurtigt falder en sten efter 3 sekunder?"
 - "Teach me levers", "what is friction?", "hvad er radioaktivitet?"
 - "What is colder, the fridge or the freezer?", "er damp en gas?", "does light go through baking paper?", "hvorfor er himlen blå?"
-- "What is the current when 12 volts go through 4 ohms and 2 ohms in series?", "hvad er en elektromagnet?"
+- "What is the current when 12 volts go through 4 ohms and 2 ohms in series?", "hvad er en elektromagnet?", "is a nail rusting a chemical reaction?", "hvad er rust?"
 - "How much is left of 800 grams after 3 half-lives?", "what is the wavelength of a 170 hertz note?"
 - "Let's do an experiment", "let's do the experiment with the pepper", "lad os lave forsøget med rødkål"
 - "Show me all the physics examples"
@@ -135,12 +139,12 @@ pepper, a plate, the lid of a plastic box, kitchen roll, a kitchen scale, an
 apple, red cabbage, glasses, vinegar, baking soda, tap water, a fridge magnet,
 a metal spoon, kitchen foil, a plastic cup, a piece of a cereal box, a bowl,
 ice cubes, two plates, white paper, a sunny window or a torch, a ruler, a
-pencil, three coins, a book, a towel, a torch, a small toy, a long string
-and two plastic or paper cups. Never fire,
+pencil, three coins, a book, a towel, a torch, a small toy, a long string,
+two plastic or paper cups, a raw egg, a balloon and a sewing needle. Never fire,
 sockets or chemicals that aren't in an ordinary kitchen. The teacher always
 asks the child to ask a grown-up before taking the things, and a grown-up has
 to be there when something is hot or sharp – in the red cabbage experiment a
-grown-up cuts the cabbage. The tests check
+grown-up cuts the cabbage, and handles the needle for the needle compass. The tests check
 every experiment text for words that don't belong.
 
 ## Data and credits
@@ -160,9 +164,9 @@ Every number has a source and the date it was checked, on its own line in
 - **pH** of everyday things: NOAA PMEL's [pH scale with some common examples](https://www.pmel.noaa.gov/co2/file/The+pH+scale+with+some+common+examples) (US government work).
 - **What a magnet pulls on**: our own small table, each line saying why
   (iron, nickel and cobalt are ferromagnetic – Wikidata).
-- **How warm everyday things are, what is solid, liquid or a gas, and what light
-  goes through**: our own small tables for the youngest, each line saying why
-  (`data/warmth.yaml`, `data/states.yaml`, `data/light.yaml`).
+- **How warm everyday things are, what is solid, liquid or a gas, what light
+  goes through, and what is a chemical reaction**: our own small tables for the youngest, each line saying why
+  (`data/warmth.yaml`, `data/states.yaml`, `data/light.yaml`, `data/reactions.yaml`).
 - Our own small tables – the rules of thumb, the kitchen list – say so.
 - [OpenStax](https://openstax.org) (CC BY 4.0) may be read as a source; every
   text here is our own.

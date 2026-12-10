@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professor de ciències",
- "description": "Física i química explicades i calculades junts, per a tothom: la llei d'Ohm amb el circuit a la pissarra, quant pesaries en altres astres, la taula periòdica i l'àtom, surar o enfonsar-se, l'escala de pH, la temperatura, l'energia i els quilowatts hora, la pressió, els imants, les ones, la velocitat, les palanques, la llei de Newton, la radioactivitat, per als petits la calor i el fred, sòlid-líquid-gas, la llum i l'ombra i els sons i experiments a casa amb coses de la cuina – cada explicació en tres nivells. Els textos encara no els ha revisat un professor de física i estan traduïts automàticament.",
+ "description": "Física i química explicades i calculades junts, per a tothom: la llei d'Ohm amb el circuit a la pissarra, quant pesaries en altres astres, la taula periòdica i l'àtom, surar o enfonsar-se, l'escala de pH, la temperatura, l'energia i els quilowatts hora, la pressió, els imants, les ones, la velocitat, les palanques, la llei de Newton, la radioactivitat, per als petits la calor i el fred, sòlid-líquid-gas, la llum i l'ombra i els sons, circuits en sèrie i en paral·lel, electroimants, reaccions químiques i experiments a casa amb coses de la cuina – cada explicació en tres nivells. Els textos encara no els ha revisat un professor de física i estan traduïts automàticament.",
  "examples": [
   "Com es calcula el corrent si U és 9 volts i R és 3 ohms?",
   "Quant pesaria a la Lluna si peso 30 quilos?",

@@ -1,6 +1,6 @@
 # The experiments
 
-13 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
+17 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
 
 The guess is never wrong: whatever the child guessed, the teacher says what happened and why, and "you thought something else – that's what experiments are for".
 
@@ -289,3 +289,91 @@ The guess is never wrong: whatever the child guessed, the teacher says what happ
 - *Simple:* Your voice makes the bottom of the cup shake. The shaking runs along the string to the other cup, and that cup shakes the air by the ear. A loose string doesn't pass on the shaking – it has to be tight!
 - *Normal:* Sound is vibrations. When you talk into the cup, the bottom vibrates and pulls on the string, and the vibrations travel along the tight string to the other cup, whose bottom vibrates the air into the ear. Sound travels better through a tight string than through the air, so a whisper can be heard far away. A loose string flops about and loses the vibrations.
 - *Technical:* The cup bottoms work as membranes: one turns the pressure waves of your voice into vibrations along the string, and the other turns them back into pressure waves. The wave speed in a string grows with the tension (v = √(T : μ), with μ the mass per metre), and a slack string can't carry a wave at all. The vibrations are spread over the string instead of out into the air in every direction, so less of the sound is lost.
+
+## The floating egg
+
+*Now we're going to make an egg float!*
+
+**Grade:** grade 3 · **About:** Density · **Grown-up:** ask first
+
+**You need:** a raw egg, three glasses, water from the tap, a little salt, a metal spoon.
+
+**Guess.** An egg sinks in a glass of water. What do you think happens if you stir lots of salt into the water? Does the egg float, or does it still sink?
+
+1. Fill a glass two thirds with tap water and lower the egg gently into it with a spoon. Watch it sink. Tell me when you've seen it.
+2. Take the egg out again. Stir six big spoonfuls of salt into the water until most of it has gone. Tell me when you've done it.
+3. Lower the egg gently into the salt water again. Watch closely. Tell me when you've seen it.
+
+**See.** What happened to the egg in the salt water? Did it float, or did it sink? – What usually happens is that the egg floats in the salt water.
+
+**Explain** (at the learner's level):
+
+- *Simple:* Salt water is heavier than plain water – the same glassful weighs more. Heavy water pushes harder up from underneath, and when there's enough salt, it pushes the egg up. That's why it's so easy to float in the sea!
+- *Normal:* Whether something floats depends on its density compared with the water's. An egg is a little denser than tap water, so it sinks. When salt dissolves in the water, the water's density goes up – and when it's higher than the egg's, the egg floats. The Dead Sea is so salty that people float in it like corks.
+- *Technical:* An egg's density is about 1.03 g/cm³, tap water's about 1.00. Six tablespoons of salt in a glass of water raise the density to about 1.1 g/cm³. Then the buoyancy – the weight of the water the egg pushes aside, Archimedes' principle – is bigger than the egg's weight, and it rises until it floats with part of it above the surface.
+
+## The magic balloon
+
+*Now we're going to make paper jump without touching it!*
+
+**Grade:** grade 2 · **About:** Static electricity · **Grown-up:** ask first
+
+**You need:** a balloon, a piece of kitchen roll.
+
+**Guess.** You rub a balloon on your hair and hold it just above some little bits of paper. What do you think happens? Do the bits of paper jump up to the balloon, or does nothing happen?
+
+1. Ask a grown-up to blow up a balloon and tie it. Tear a piece of kitchen paper into lots of tiny bits on the table. Tell me when you're ready.
+2. Rub the balloon quickly back and forth on your hair, or on a wool jumper, for about ten seconds. Tell me when you've done it.
+3. Hold the balloon slowly down towards the bits of paper, without touching them. Watch closely. Tell me when you've seen it.
+
+**See.** What happened? Did the bits of paper jump up to the balloon, or did nothing happen? – What usually happens is that the bits of paper jump up and stick to the balloon. Your hair might stand up too!
+
+**Explain** (at the learner's level):
+
+- *Simple:* When you rub the balloon, it takes tiny bits of electricity from your hair. Then the balloon pulls on light things like paper – that's called static electricity. It's the same thing that makes it crackle when you pull off a jumper.
+- *Normal:* Rubbing moves electrons from your hair to the balloon, so the balloon gets a negative charge. When it comes near the paper, the paper's electrons are pushed away a little, and the side nearest the balloon becomes positive. Opposite charges attract, and paper is so light that the pull lifts it.
+- *Technical:* The triboelectric series ranks materials by how easily they give up electrons: hair gives them up, rubber takes them, so the balloon is charged negatively, typically to thousands of volts but with a tiny charge. The paper is an insulator, but its molecules are polarised by the field, and since the field is stronger nearer the balloon, the attraction on the near side wins. The charge leaks away in humid air, which is why it works best on a dry winter day.
+
+## The needle compass
+
+*Now we're going to make our own compass!*
+
+**Grade:** grade 5 · **About:** Magnetism · **Grown-up:** needed
+
+**You need:** a sewing needle, a fridge magnet, a big bowl or the kitchen sink, water from the tap, the lid of a plastic box.
+
+**Guess.** You make a sewing needle magnetic and let it float on water. What do you think it does? Does it turn to point north and south, or does it point any way at all?
+
+1. Ask a grown-up to help with the needle, because it's sharp. Stroke the needle about twenty times with the fridge magnet – always the same way, from the eye to the point. Tell me when you've done it.
+2. Fill a bowl with tap water and float the lid of a plastic box on it. Ask the grown-up to lay the needle carefully on the lid. Tell me when it's floating.
+3. Wait until the lid stops turning. Then give it a little push and watch it settle again. Tell me when you've seen it.
+
+**See.** Where did the needle point when it stopped? North and south, or any way at all? – What usually happens is that the needle turns until it points north and south – the same way every time.
+
+**Explain** (at the learner's level):
+
+- *Simple:* The magnet turned the needle into a little magnet. The whole Earth is a giant magnet, and it pulls the little magnet round until it points north and south. That's exactly how a compass works!
+- *Normal:* Steel is made of tiny magnetic areas that normally point every which way. Stroking with a magnet lines them up, so the needle becomes a magnet with a north and a south pole. The Earth's magnetic field turns the floating needle until its north pole points north. The water lets it turn freely, with almost no friction.
+- *Technical:* The domains in the steel are aligned by the stroking, giving the needle a magnetic moment. In the Earth's field – about 50 microtesla in Denmark – it feels a torque until it lies along the field lines. A compass points to the magnetic north pole, which moves and lies some hundreds of kilometres from the geographic one; the difference, the declination, is a few degrees in Denmark. Heat or a knock jumbles the domains again.
+
+## The fizzing glass
+
+*Now we're going to make something new in a glass!*
+
+**Grade:** grade 6 · **About:** Chemical reactions · **Grown-up:** ask first
+
+**You need:** three glasses, a teaspoon of baking soda, a little vinegar, a plate.
+
+**Guess.** You pour vinegar onto baking soda in a glass. What do you think happens? Does it fizz, does nothing happen, or does it go hard?
+
+1. Put the glass on a plate, in case it spills over. Put a teaspoon of baking soda in the glass. Tell me when you're ready.
+2. Pour a little vinegar into the glass – a few spoonfuls. Watch closely. Tell me when you've seen it.
+3. Hold your hand just above the glass for a moment, and then feel the outside of the glass. Tell me when you've done it.
+
+**See.** What happened in the glass? Did it fizz, did nothing happen, or did it go hard? – What usually happens is that it fizzes and foams up, and the glass gets a tiny bit colder.
+
+**Explain** (at the learner's level):
+
+- *Simple:* Baking soda and vinegar make something new when they meet: a gas, and that's all the bubbles. It's the same gas that's in fizzy drinks. When something new is made like that, it's called a reaction.
+- *Normal:* Vinegar is an acid and baking soda is a base. When they meet, a chemical reaction happens, and the atoms form new substances: water, a salt and the gas carbon dioxide, which makes the foam. The reaction takes a little warmth from its surroundings, so the glass gets colder. Baking powder in a cake works the same way: the bubbles make the cake rise.
+- *Technical:* The reaction is NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂: sodium bicarbonate and acetic acid give sodium acetate, water and carbon dioxide. It is endothermic – it takes in heat, so the temperature drops a few degrees. A teaspoon of baking soda, about 5 grams, gives about 1.3 litres of carbon dioxide if all of it reacts.

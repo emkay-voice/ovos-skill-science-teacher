@@ -113,7 +113,7 @@ def test_concepts_are_found():
 
 def test_every_line_has_a_source_and_a_date():
     for name in ("gravity", "constants", "elements", "isotopes", "materials", "ph", "magnetic", "warmth", "states",
-                 "light"):
+                 "light", "reactions"):
         for key, line in load(name).items():
             assert line.get("source") and str(line.get("checked", "")).startswith("20"), (name, key)
 
@@ -479,3 +479,13 @@ def test_circuit_homework(lang, said, data, answer):
     found = homework.circuit(said, lang, voc(lang))
     assert found == data
     assert next(e for e in ENGINES if e.id == "circuits").problem_for(found).answer == answer
+
+
+def test_reactions_homework():
+    da, en = voc("da-DK"), voc("en-US")
+    reactions = list(load("reactions"))
+    assert homework.item_question("er rust en kemisk reaktion", da, reactions, "reaction") == {"item": "iron_rusting"}
+    assert homework.item_question("is ice melting a chemical reaction", en, reactions, "reaction") == {"item": "ice_melting"}
+    by = {e.id: e for e in ENGINES}
+    assert by["reactions"].problem_for({"item": "iron_rusting"}).answer == "reaction"
+    assert by["reactions"].problem_for({"item": "sugar_dissolving"}).answer == "no_reaction"

@@ -120,7 +120,9 @@ class ScienceTeacherSkill(TeacherSkill):
                           ("states", lambda u: homework.item_question(u, self._phrases(), list(load("states")),
                                                                       "state")),
                           ("light", lambda u: homework.item_question(u, self._phrases(), list(load("light")),
-                                                                     "light"))):
+                                                                     "light")),
+                          ("reactions", lambda u: homework.item_question(u, self._phrases(), list(load("reactions")),
+                                                                         "reaction"))):
             found = find(utterance)
             p = self.engines[eid].problem_for(found) if found else None
             if p:

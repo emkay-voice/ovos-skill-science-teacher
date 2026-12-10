@@ -181,3 +181,10 @@ def test_circuits_answered_in_the_pipeline(skill, monkeypatch):
     a = skill.answer_question("hvad er strømmen, når 12 volt går gennem 4 ohm og 2 ohm i serie")
     assert a["engine"] == "circuits" and a["answer"] == "Strømmen er 2 ampere."
     assert skill.answer_question("hvad er en elektromagnet")["concept"] == "electromagnet"
+
+
+def test_reactions_answered_in_the_pipeline(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    a = skill.answer_question("er det en kemisk reaktion når is smelter")
+    assert a["answer"] == "Is, der smelter: stoffet er det samme." and a.get("experiment") == "fizzing_glass"
+    assert skill.answer_question("hvad er en kemisk reaktion")["experiment"] == "fizzing_glass"

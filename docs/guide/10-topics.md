@@ -946,6 +946,46 @@ Every topic is taught the same way – I show you, we do one together, you pract
 ![](boards/electromagnet-on_and_off-0.svg) ![](boards/electromagnet-on_and_off-1.svg)
 
 
+## 21. Chemical reactions
+
+*In a chemical reaction something new is made: the atoms swap partners and form new substances. Iron becomes rust, baking soda and vinegar make bubbles of a gas, and a cooked egg can never be raw again. When ice melts or sugar dissolves, nothing new is made – the stuff is the same, it has only changed its state or spread out.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| new substance | grade 6 | forms: reaction |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Chemical reactions, here we go, Ida!  
+> **Emkay:** In a chemical reaction something new is made: the atoms swap partners and form new substances. Iron becomes rust, baking soda and vinegar make bubbles of a gas, and a cooked egg can never be raw again. When ice melts or sugar dissolves, nothing new is made – the stuff is the same, it has only changed its state or spread out.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** Bread dough rising with yeast: is that a chemical reaction, where something new is made – or does the stuff stay the same?  
+> **Emkay:** The yeast eats sugar in the dough and makes a new gas, carbon dioxide, which blows the dough up. So it's a chemical reaction.  
+> **Emkay:** Bread dough rising with yeast: it's a chemical reaction – something new is made.  
+> **Emkay:** The next one we'll do together.  
+> **Emkay:** Wood burning: is that a chemical reaction, where something new is made – or does the stuff stay the same?  
+> *Learner:* it's a chemical reaction – something new is made  
+> **Emkay:** Well done, it's a chemical reaction – something new is made is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** An iron nail rusting: is that a chemical reaction, where something new is made – or does the stuff stay the same?  
+> *Learner:* 1  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** Is something new made – a new colour, a gas, something that can't be turned back?  
+> **Emkay:** What do you think now?  
+> *Learner:* it's a chemical reaction – something new is made  
+> **Emkay:** That's it – it's a chemical reaction – something new is made. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** An egg being cooked: is that a chemical reaction, where something new is made – or does the stuff stay the same?  
+> *Learner:* it's a chemical reaction – something new is made  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/reactions-new_substance-0.svg) ![](boards/reactions-new_substance-1.svg)
+
+
 ## Typical mistakes
 
 When an answer is wrong in a way we know, the teacher says what probably happened instead of just "no":
@@ -1112,3 +1152,8 @@ When an answer is wrong in a way we know, the teacher says what probably happene
 
 - **Thinks it stays a magnet when switched off**
 - **Mixes up stronger and weaker**
+
+**Chemical reactions:**
+
+- **Doesn't see that something new is made**
+- **Takes melting or dissolving for a reaction**

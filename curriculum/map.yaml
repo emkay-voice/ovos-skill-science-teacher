@@ -18,6 +18,9 @@ g1:
     kind: practical
     activity: activity_ice_race
 g2:
+  - goal: balloon_and_paper
+    kind: practical
+    activity: activity_balloon_paper
   - goal: hot_and_cold
     practise: [hot_cold/warmer_or_colder]
   - goal: melting_and_freezing
@@ -42,6 +45,10 @@ g2:
   - goal: static_electricity
     kind: practical
     activity: activity_pepper_spoon
+g3:
+  - goal: egg_in_salt_water
+    kind: practical
+    activity: activity_egg_salt_water
 g4:
   - goal: lamps_in_a_row
     practise: [circuits/lamps]
@@ -64,6 +71,9 @@ g4:
     kind: practical
     activity: activity_scale_press
 g5:
+  - goal: needle_compass
+    kind: practical
+    activity: activity_needle_compass
   - goal: electromagnets
     practise: [electromagnet/stronger]
   - goal: thunder_and_lightning
@@ -88,6 +98,11 @@ g5:
   - goal: gravity_on_other_worlds
     practise: [planet_weight/moon_and_mars]
 g6:
+  - goal: chemical_reactions
+    practise: [reactions/new_substance]
+  - goal: fizzing_glass
+    kind: practical
+    activity: activity_fizzing_glass
   - goal: switching_magnets_on_and_off
     practise: [electromagnet/on_and_off]
   - goal: time_and_distance

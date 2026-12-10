@@ -13,6 +13,7 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 2
 
+- *Do the experiment with the balloon: say "let's do the experiment with the balloon".*
 - hot and cold (warmer or colder)
 - solid, liquid and gas (melting and freezing)
 - light and shadow (shadows)
@@ -23,6 +24,10 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 - *Do the experiment with the fridge magnet: say "let's do the experiment with the magnet".*
 - *Do the experiment with the lid and the paper: say "let's do the experiment with the paper".*
 - *Do the experiment with the jumping pepper: say "let's do the experiment with the pepper".*
+
+## Grade 3
+
+- *Do the experiment with the egg in salt water: say "let's do the experiment with the egg".*
 
 ## Grade 4
 
@@ -37,6 +42,7 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 5
 
+- *Make a compass from a needle: say "let's do the experiment with the needle".*
 - electromagnets (stronger)
 - waves and sound (thunder)
 - speed and motion (speed)
@@ -50,6 +56,8 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 6
 
+- chemical reactions (new substance)
+- *Do the experiment with the fizzing glass: say "let's do the experiment with the fizzing glass".*
 - electromagnets (on and off)
 - speed and motion (time and distance)
 - the periodic table (first names), the periodic table (metals and gases)

@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professor de ciências",
- "description": "Física e química explicadas e calculadas em conjunto, para todos: a lei de Ohm com o circuito na lousa, quanto você pesaria em outros astros, a tabela periódica e o átomo, flutuar ou afundar, a escala de pH, a temperatura, a energia e os quilowatts-hora, a pressão, os ímãs, as ondas, a velocidade, as alavancas, a lei de Newton, a radioatividade, para os pequenos o quente e o frio, sólido-líquido-gás, a luz e a sombra e os sons e experimentos em casa com coisas da cozinha – cada explicação em três níveis. Os textos ainda não foram revisados por um professor de física e estão traduzidos automaticamente.",
+ "description": "Física e química explicadas e calculadas em conjunto, para todos: a lei de Ohm com o circuito na lousa, quanto você pesaria em outros astros, a tabela periódica e o átomo, flutuar ou afundar, a escala de pH, a temperatura, a energia e os quilowatts-hora, a pressão, os ímãs, as ondas, a velocidade, as alavancas, a lei de Newton, a radioatividade, para os pequenos o quente e o frio, sólido-líquido-gás, a luz e a sombra e os sons, circuitos em série e em paralelo, eletroímãs, reações químicas e experimentos em casa com coisas da cozinha – cada explicação em três níveis. Os textos ainda não foram revisados por um professor de física e estão traduzidos automaticamente.",
  "examples": [
   "Como se calcula a corrente se U for 9 volts e R for 3 ohms?",
   "Quanto pesaria na Lua se pesar 30 quilos?",

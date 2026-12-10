@@ -1,0 +1,13 @@
+# Is it a chemical reaction – is something new made – or does the stuff stay
+# the same (it only melts, boils or dissolves)? Our own small table of
+# everyday changes; each line says why.
+iron_rusting:        {reaction: true,  source: "own: iron, oxygen and water form iron oxide – rust – a new substance", checked: 2026-12-10}
+baking_soda_vinegar: {reaction: true,  source: "own: sodium bicarbonate and acetic acid form carbon dioxide, water and sodium acetate", checked: 2026-12-10}
+bread_rising:        {reaction: true,  source: "own: yeast turns sugar into carbon dioxide and alcohol (fermentation)", checked: 2026-12-10}
+egg_cooking:         {reaction: true,  source: "own: heat changes the egg's proteins for good (denaturation); it can't be undone", checked: 2026-12-10}
+apple_browning:      {reaction: true,  source: "own: an enzyme and oxygen turn substances in the apple into brown ones (oxidation)", checked: 2026-12-10}
+wood_burning:        {reaction: true,  source: "own: wood and oxygen form carbon dioxide, water and ash (combustion)", checked: 2026-12-10}
+ice_melting:         {reaction: false, source: "own: ice and water are the same substance, H₂O – only the state changes", checked: 2026-12-10}
+water_boiling:       {reaction: false, source: "own: steam is still H₂O – only the state changes", checked: 2026-12-10}
+sugar_dissolving:    {reaction: false, source: "own: the sugar is still sugar, spread out in the water; it comes back when the water dries up", checked: 2026-12-10}
+salt_dissolving:     {reaction: false, source: "own: the salt is still there in the water; it comes back when the water dries up", checked: 2026-12-10}

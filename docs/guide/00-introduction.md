@@ -48,10 +48,13 @@ So far it has:
   gas, light and shadow, and deep and high sounds.
 - **Series and parallel** – which lamp goes out, and the total resistance.
 - **Electromagnets** – what makes one stronger, and switching it off.
-- **Thirteen experiments at home** – the jumping pepper, the lid and the paper,
+- **Chemical reactions** – from 6th grade: is something new made, or is it
+  the same stuff?
+- **Seventeen experiments at home** – the jumping pepper, the lid and the paper,
   the kitchen scale, the red cabbage, the fridge magnet, the cup upside down,
   ice cubes with salt, the rainbow in a glass, the ruler seesaw, the book
-  on a towel, the growing shadow, the ice cube race and the cup phone – each
+  on a towel, the growing shadow, the ice cube race, the cup phone, the floating egg, the magic balloon, the
+  needle compass and the fizzing glass – each
   as *guess → do → see → explain*.
 
 Every idea is explained at three levels, with a picture in your head (current

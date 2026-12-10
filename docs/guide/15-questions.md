@@ -14,7 +14,7 @@ Asked of the assistant at any time – not only in a lesson – the science teac
 - "How many protons does carbon have?" → "Carbon has 6 protons." – then: *Shall I show you how to work it out?*
 - "How many neutrons does iron have?" → "It has 30 neutrons." – then: *Shall I show you how to work it out?*
 - "Is sodium a metal?" → "Sodium is a metal."
-- "Does ice float?" → "Ice floats in water."
+- "Does ice float?" → "Ice floats in water." – then: *Shall we try an experiment at home that shows it?*
 - "What is the density of a block of 30 grams and 40 cubic centimetres?" → "The density is 0.75 grams per cubic centimetre." – then: *Shall I show you how to work it out?*
 - "Is vinegar acidic?" → "Vinegar is acidic, with a pH of about 3." – then: *Shall we try an experiment at home that shows it?*
 - "What is pH?" → "The pH scale goes from 0 to 14. Under 7 is acidic: lemon juice is about 2, vinegar and fizzy drinks about 3, black coffee about 5. Over 7 is basic: seawater is about 8, baking soda in water about 9. Every step on the scale is ten times: pH 3 is ten times as acidic as pH 4 and a hundred times as acidic as pH 5. You can measure pH with an indicator, for example red cabbage water, which changes colour." – then: *Shall we try an experiment at home that shows it?*
@@ -41,3 +41,5 @@ Asked of the assistant at any time – not only in a lesson – the science teac
 - "What is the total resistance of 6 ohms and 3 ohms in parallel?" → "The total resistance is 2 ohm." – then: *Shall I show you how to work it out?*
 - "What is the current when 12 volts go through 4 ohms and 2 ohms in series?" → "The current is 2 amperes." – then: *Shall I show you how to work it out?*
 - "What is an electromagnet?" → "A current in a wire makes a magnetic field round it. Wind the wire into a coil and the fields add up; put iron inside and the iron becomes a magnet too. More turns, more current and an iron core make it stronger, and turning the current the other way swaps north and south. Electromagnets are in cranes, doorbells, loudspeakers and every electric motor."
+- "Is a nail rusting a chemical reaction?" → "An iron nail rusting: it's a chemical reaction – something new is made." – then: *Shall we try an experiment at home that shows it?*
+- "What is rust?" → "Rust is iron oxide, formed when iron reacts with oxygen and water. It's a slow chemical reaction, faster with salt – that's why cars rust in winter when the roads are salted. Rust crumbles and lets more air in, so it goes on eating the iron. Paint, oil or zinc on the iron (galvanising) keep the air and water out."
