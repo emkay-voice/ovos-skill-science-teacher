@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-science-teacher"
-version = "0.1.0a3"
+version = "0.1.0a4"
 description = "Physics and chemistry explained and worked out together, by voice: Ohm's law with the circuit on the board, what you'd weigh on other worlds, and experiments at home with things from the kitchen. Alpha – the texts are not reviewed yet. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
