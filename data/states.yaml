@@ -1,0 +1,12 @@
+# Solid, liquid or gas – everyday things at room temperature. Our own small
+# table; each line says why.
+ice_cube:     {state: solid,  source: "own: ice is frozen water and keeps its shape below 0 °C", checked: 2026-12-10}
+stone:        {state: solid,  source: "own: a stone keeps its shape", checked: 2026-12-10}
+butter:       {state: solid,  source: "own: butter from the fridge keeps its shape; it melts at about 32–35 °C", checked: 2026-12-10}
+chocolate:    {state: solid,  source: "own: chocolate keeps its shape; it melts at about 30–34 °C", checked: 2026-12-10}
+water:        {state: liquid, source: "own: water is liquid between 0 °C and 100 °C", checked: 2026-12-10}
+milk:         {state: liquid, source: "own: milk is mostly water", checked: 2026-12-10}
+juice:        {state: liquid, source: "own: juice is mostly water", checked: 2026-12-10}
+air:          {state: gas,    source: "own: air is a mix of gases, mostly nitrogen and oxygen", checked: 2026-12-10}
+steam:        {state: gas,    source: "own: steam is water as a gas (the white cloud you see is tiny drops)", checked: 2026-12-10}
+soda_bubbles: {state: gas,    source: "own: the bubbles in soda are carbon dioxide gas", checked: 2026-12-10}

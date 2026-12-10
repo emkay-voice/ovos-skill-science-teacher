@@ -2,8 +2,23 @@
 
 Our own reading of what a science lesson can cover, grade by grade, on teacher-core's one ladder for all countries – not a country's curriculum. The practical goals are experiments at home.
 
+## Grade 1
+
+- hot and cold (warmer)
+- solid, liquid and gas (solid liquid gas)
+- light and shadow (see through)
+- deep and high sounds (deep)
+- *Do the experiment with the shadow: say "let's do the experiment with the shadow".*
+- *Do the ice cube race: say "let's do the experiment with the ice cubes".*
+
 ## Grade 2
 
+- hot and cold (warmer or colder)
+- solid, liquid and gas (melting and freezing)
+- light and shadow (shadows)
+- deep and high sounds (deep or high)
+- *Do the experiment with the cup phone: say "let's do the experiment with the cup phone".*
+- float or sink (does it float)
 - magnets (what sticks)
 - *Do the experiment with the fridge magnet: say "let's do the experiment with the magnet".*
 - *Do the experiment with the lid and the paper: say "let's do the experiment with the paper".*

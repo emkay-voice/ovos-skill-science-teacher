@@ -112,7 +112,8 @@ def test_concepts_are_found():
 # ---- the tables: a source and a date on every line ------------------------------------------
 
 def test_every_line_has_a_source_and_a_date():
-    for name in ("gravity", "constants", "elements", "isotopes", "materials", "ph"):
+    for name in ("gravity", "constants", "elements", "isotopes", "materials", "ph", "magnetic", "warmth", "states",
+                 "light"):
         for key, line in load(name).items():
             assert line.get("source") and str(line.get("checked", "")).startswith("20"), (name, key)
 
@@ -402,3 +403,53 @@ def test_motion_homework(lang, said, engine, data):
     assert found == data
     eid = {"thunder": "waves"}.get(engine, engine)
     assert next(e for e in ENGINES if e.id == eid).problem_for(found) is not None
+
+
+@pytest.mark.parametrize("lang,said,data", [
+    ("da-DK", "hvad er bølgelængden af en tone på 170 hertz", {"f": 170}),
+    ("en-US", "what is the frequency of a sound wave 2 metres long", {"l": 2}),
+])
+def test_wave_homework(lang, said, data):
+    found = homework.wave(said, lang, voc(lang))
+    assert found == data
+    assert next(e for e in ENGINES if e.id == "waves").problem_for(found) is not None
+
+
+@pytest.mark.parametrize("lang,said,data", [
+    ("da-DK", "hvor langt ude skal en på 40 kilo sidde på vippen, hvis en på 30 kilo sidder 2 meter ude",
+     {"m1": 30, "a1": 2, "m2": 40}),
+    ("en-US", "on a seesaw 30 kilograms sit 2 metres out, where must 40 kilograms sit", {"m1": 30, "a1": 2, "m2": 40}),
+])
+def test_seesaw_homework(lang, said, data):
+    found = homework.seesaw(said, lang, voc(lang))
+    assert found == data
+    assert next(e for e in ENGINES if e.id == "lever").problem_for(found).answer == 1.5
+
+
+@pytest.mark.parametrize("lang,said", [
+    ("da-DK", "hvor meget er der tilbage af 800 gram efter 3 halveringstider"),
+    ("en-US", "how much is left of 800 grams after 3 half-lives"),
+])
+def test_half_life_homework(lang, said):
+    found = homework.half_life(said, lang, voc(lang))
+    assert found == {"start": 800, "n": 3}
+    assert next(e for e in ENGINES if e.id == "half_life").problem_for(found).answer == 100
+
+
+def test_little_ones_homework():
+    da, en = voc("da-DK"), voc("en-US")
+    warmth, states, light = list(load("warmth")), list(load("states")), list(load("light"))
+    assert homework.compare("hvad er varmest, en kop kakao eller badevand", da, warmth, "warmer", "colder") == \
+        {"item": "hot_cocoa", "item_2": "bath_water", "form": "warmer"}
+    assert homework.compare("what is colder, the fridge or the freezer", en, warmth, "warmer", "colder") == \
+        {"item": "fridge", "item_2": "freezer", "form": "colder"}
+    assert homework.item_question("er damp en gas", da, states, "state") == {"item": "steam"}
+    assert homework.item_question("does light go through baking paper", en, light, "light") == {"item": "baking_paper"}
+    by = {e.id: e for e in ENGINES}
+    assert by["hot_cold"].problem_for({"item": "fridge", "item_2": "freezer", "form": "colder"}).answer == "freezer"
+    assert by["states"].problem_for({"item": "steam"}).answer == "gas"
+    assert by["light"].problem_for({"item": "baking_paper"}).answer == "a_little"
+    assert by["sound"].problem_for({"item": "small_drum", "item_2": "big_drum"}).answer == "big_drum"
+    # never two things the youngest can't tell apart without a thermometer
+    from ovos_skill_science_teacher.engines.hot_cold import pairs
+    assert ("bath_water", "your_body") not in pairs()

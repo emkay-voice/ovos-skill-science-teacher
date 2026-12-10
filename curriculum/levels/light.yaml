@@ -1,0 +1,10 @@
+# Light and shadow: what light goes through (grade 1), where the shadow is (grade 2).
+- id: see_through
+  grade: g1
+  params: {forms: [through]}
+- id: shadows
+  grade: g2
+  params: {forms: [shadow]}
+- id: everything
+  grade: g3
+  params: {forms: [through, shadow]}

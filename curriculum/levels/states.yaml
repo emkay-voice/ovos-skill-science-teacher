@@ -1,0 +1,10 @@
+# Solid, liquid or gas (grade 1), and melting, freezing and boiling (grade 2).
+- id: solid_liquid_gas
+  grade: g1
+  params: {forms: [state]}
+- id: melting_and_freezing
+  grade: g2
+  params: {forms: [change]}
+- id: everything
+  grade: g3
+  params: {forms: [state, change]}

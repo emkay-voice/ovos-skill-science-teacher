@@ -317,3 +317,84 @@ def newton(utterance: str, lang: str, phrases):
         far = said(utterance, phrases, "find_fall_distance")
         return {"t": tidy(got["t"] * 3600), "fall": "distance" if far else "speed"}
     return None
+
+
+def wave(utterance: str, lang: str, phrases):
+    """{"f"} for "what is the wavelength of a 170 hertz note?", {"l"} for "what is the
+    frequency of a sound wave 2 metres long?" – or None."""
+    got = {}
+    for value, symbol in measures(utterance, lang, phrases):
+        got.setdefault(symbol, value)
+    if got.get("Hz") and said(utterance, phrases, "find_wavelength"):
+        return {"f": got["Hz"]}
+    if got.get("m") and said(utterance, phrases, "find_frequency"):
+        return {"l": got["m"]}
+    return None
+
+
+def seesaw(utterance: str, lang: str, phrases):
+    """{"m1", "a1", "m2"} for "where must 40 kilos sit on the seesaw, if 30 kilos sit 2 metres
+    out?" – the weight said just before the distance is the one sitting there. Or None."""
+    if not said(utterance, phrases, "find_lever"):
+        return None
+    said_in_order = [to_base(v, s) for v, s in measures(utterance, lang, phrases)]
+    said_in_order = [(base, value) for value, base in said_in_order if base in ("kg", "m")]
+    if sorted(b for b, _ in said_in_order) != ["kg", "kg", "m"]:
+        return None
+    k = [b for b, _ in said_in_order].index("m")
+    if k == 0:
+        return None
+    m1 = said_in_order[k - 1][1]
+    m2 = next(v for i, (b, v) in enumerate(said_in_order) if b == "kg" and i != k - 1)
+    return {"m1": m1, "a1": said_in_order[k][1], "m2": m2}
+
+
+def half_life(utterance: str, lang: str, phrases):
+    """{"start", "n"} for "how much is left of 800 grams after 3 half-lives?" – or None."""
+    if not said(utterance, phrases, "find_half_life"):
+        return None
+    grams = [to_base(v, s)[0] * 1000 for v, s in measures(utterance, lang, phrases) if to_base(v, s)[1] == "kg"]
+    if not grams:
+        return None
+    start = tidy(grams[0])
+    others = [n for n in _numbers(utterance) if n != start]
+    if not others:
+        low = (utterance or "").lower()
+        p = next((p for p in _phrases(phrases, "find_half_life") if p in low), None)
+        n = _number(low.split(p)[0], lang) if p else None
+        others = [n] if n else []
+    return {"start": start, "n": others[0]} if others else None
+
+
+def _items_said(utterance: str, phrases, ids):
+    """The everyday things named (heard by opt_<id>.voc), in the order said, the longest phrase first."""
+    low = f" {(utterance or '').lower()} "
+    found = []
+    for i in ids:
+        for p in _phrases(phrases, f"opt_{i}"):
+            for m in re.finditer(rf"(?<![\w]){re.escape(p)}(?![\w])", low):
+                found.append((m.end() - m.start(), m.start(), m.end(), i))
+    named, taken = [], []
+    for _, start, end, i in sorted(found, key=lambda f: (-f[0], f[1])):
+        if not any(start < b and a < end for a, b in taken) and i not in [n for _, n in named]:
+            named.append((start, i))
+            taken.append((start, end))
+    return [i for _, i in sorted(named)]
+
+
+def compare(utterance: str, phrases, ids, more: str, less: str):
+    """{"item", "item_2", "form"} for "what is warmer, tea or bath water?" (``more`` and
+    ``less`` name the forms, heard by find_<form>.voc) – or None."""
+    form = more if said(utterance, phrases, f"find_{more}") else less if said(utterance, phrases, f"find_{less}") \
+        else None
+    items = _items_said(utterance, phrases, ids) if form else []
+    return {"item": items[0], "item_2": items[1], "form": form} if len(items) >= 2 else None
+
+
+def item_question(utterance: str, phrases, ids, find: str):
+    """{"item"} for "is steam a gas?" (find_state) or "does light go through baking paper?"
+    (find_light) – or None."""
+    if not said(utterance, phrases, f"find_{find}"):
+        return None
+    items = _items_said(utterance, phrases, ids)
+    return {"item": items[0]} if items else None

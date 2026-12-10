@@ -87,3 +87,10 @@ class Lever(UnitCheck, Engine):
                              "calc": {"value": 2}})
         p.add_mistake(tidy(f1 * short / long), "lv_lengths_swapped")
         return p
+
+    # ---- homework help ---------------------------------------------------------
+    def problem_for(self, data):
+        """"Where must 40 kilos sit on the seesaw, if 30 kilos sit 2 metres out?" – {"m1", "a1", "m2"}."""
+        if data.get("m1") and data.get("a1") and data.get("m2"):
+            return self.seesaw_distance(tidy(data["m1"]), tidy(data["a1"]), tidy(data["m2"]), units=True)
+        return None

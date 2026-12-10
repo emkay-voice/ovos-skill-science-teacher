@@ -155,3 +155,18 @@ def test_motion_answered_in_the_pipeline(skill, monkeypatch):
     assert skill.answer_question("what is light")["experiment"] == "rainbow_glass"
     assert skill.answer_question("what is the force when 2 kilograms speeds up by 3 metres per second squared")[
         "answer"] == "The force is 6 newtons."
+
+
+def test_little_ones_answered_in_the_pipeline(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    assert skill.answer_question("hvad er varmest, en kop kakao eller badevand")["answer"] == "En kop kakao er varmest."
+    assert skill.answer_question("er damp en gas")["answer"] == "Damp er en gas."
+    assert skill.answer_question("hvorfor er himlen blå")["concept"] == "sky_blue"
+    assert skill.answer_question("hvad er en skygge")["experiment"] == "shadow_torch"
+    assert skill.answer_question("hvor meget er der tilbage af 800 gram efter 3 halveringstider")["answer"] == \
+        "Der er 100 gram tilbage."
+    lang(monkeypatch, "en-US")
+    assert skill.answer_question("does light go through baking paper")["answer"] == \
+        "Light goes through baking paper: a little."
+    assert skill.answer_question("which sounds deeper, a big drum or a small drum")["answer"] == \
+        "A big drum sounds deeper."

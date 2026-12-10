@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Insegnante di scienze",
- "description": "Fisica e chimica spiegate e calcolate insieme, per tutti: la legge di Ohm con il circuito alla lavagna, quanto peseresti su altri corpi celesti, la tavola periodica e l'atomo, galleggia o affonda, la scala del pH, la temperatura, l'energia e i chilowattora, la pressione, le calamite, le onde, la velocità, le leve, la legge di Newton, la radioattività ed esperimenti a casa con cose della cucina – ogni spiegazione su tre livelli. I testi non sono ancora stati rivisti da un insegnante di fisica e sono tradotti automaticamente.",
+ "description": "Fisica e chimica spiegate e calcolate insieme, per tutti: la legge di Ohm con il circuito alla lavagna, quanto peseresti su altri corpi celesti, la tavola periodica e l'atomo, galleggia o affonda, la scala del pH, la temperatura, l'energia e i chilowattora, la pressione, le calamite, le onde, la velocità, le leve, la legge di Newton, la radioattività, per i più piccoli caldo e freddo, solido-liquido-gas, luce e ombra e i suoni ed esperimenti a casa con cose della cucina – ogni spiegazione su tre livelli. I testi non sono ancora stati rivisti da un insegnante di fisica e sono tradotti automaticamente.",
  "examples": [
   "Come si calcola la corrente se U è 9 volt e R è 3 ohm?",
   "Quanto peserei sulla Luna se peso 30 chili?",

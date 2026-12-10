@@ -1,0 +1,12 @@
+# How warm everyday things are, in °C – rough, round numbers for comparing
+# "what is warmer?" with the youngest. Our own small table; each line says why.
+freezer:        {c: -18, source: "own: the usual setting of a home freezer", checked: 2026-12-10}
+snowball:       {c: -2,  source: "own: snow is frozen water, at or just below 0 °C", checked: 2026-12-10}
+ice_cube:       {c: 0,   source: "own: ice melts at 0 °C (the Celsius scale's zero point)", checked: 2026-12-10}
+fridge:         {c: 5,   source: "own: the usual setting of a fridge, 4–5 °C", checked: 2026-12-10}
+living_room:    {c: 20,  source: "own: an ordinary room temperature", checked: 2026-12-10}
+your_body:      {c: 37,  source: "own: the normal body temperature of a person", checked: 2026-12-10}
+bath_water:     {c: 38,  source: "own: bath water is about as warm as your body", checked: 2026-12-10}
+hot_cocoa:      {c: 60,  source: "own: a cup of cocoa you can drink carefully", checked: 2026-12-10}
+boiling_water:  {c: 100, source: "own: water boils at 100 °C at sea level (the Celsius scale's 100)", checked: 2026-12-10}
+oven:           {c: 200, source: "own: a usual oven setting for baking", checked: 2026-12-10}

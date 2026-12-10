@@ -25,12 +25,14 @@ CONCEPTS = {
     "vacuum": "pressure",
     "light": "waves", "sound": "waves", "waves": "waves", "speed": "motion", "friction": None, "lever": "lever",
     "newtons_laws": "newton", "radioactivity": "half_life",
+    "states_of_matter": "states", "shadow": "light", "sky_blue": None,
 }
 #: the concept a topic's lesson is about – what "explain it simpler" means there
 FOR_ENGINE = {"ohms_law": "ohms_law", "planet_weight": "mass_weight", "periodic_table": "periodic_table",
               "density": "density", "ph_scale": "ph", "temperature": "temperature", "energy": "energy",
               "pressure": "pressure", "magnetism": "magnetism", "waves": "waves", "motion": "speed",
-              "lever": "lever", "newton": "newtons_laws", "half_life": "radioactivity"}
+              "lever": "lever", "newton": "newtons_laws", "half_life": "radioactivity",
+              "hot_cold": "temperature", "states": "states_of_matter", "light": "shadow", "sound": "sound"}
 #: concepts with a picture drawn on the board while they are explained
 PICTURES = {"ohms_law": "water_pipe", "voltage": "water_pipe", "current": "water_pipe",
             "resistance": "water_pipe", "atom": "atom", "ph": "ph_scale", "acids_bases": "ph_scale"}

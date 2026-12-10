@@ -1,0 +1,7 @@
+# Deep and high sounds: which is deepest (grade 1), and highest too (grade 2).
+- id: deep
+  grade: g1
+  params: {forms: [deeper]}
+- id: deep_or_high
+  grade: g2
+  params: {forms: [deeper, higher]}

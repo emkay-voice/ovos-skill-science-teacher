@@ -1,6 +1,6 @@
 # The experiments
 
-10 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
+13 experiments at home, each as **guess → do → see → explain**. Only harmless things from an ordinary kitchen – never fire, sockets or chemicals that aren't in an ordinary kitchen. The teacher always asks the child to ask a grown-up before taking the things, and a grown-up has to be there when something is hot or sharp. The tests check every text for words that don't belong.
 
 The guess is never wrong: whatever the child guessed, the teacher says what happened and why, and "you thought something else – that's what experiments are for".
 
@@ -223,3 +223,69 @@ The guess is never wrong: whatever the child guessed, the teacher says what happ
 - *Simple:* The towel is rough with lots of little threads that grab the book. The smooth table doesn't grab as much. What slows it down is called friction – and it's why you can walk without slipping!
 - *Normal:* Friction is a force that works against two surfaces sliding over each other. Rough surfaces have lots of little bumps that catch on each other, so the friction is bigger. Without friction we couldn't walk, cycle or hold a cup – and with too much friction things wear out and get hot.
 - *Technical:* The friction force is roughly proportional to the force pressing the surfaces together: F = μ · N, where μ is the coefficient of friction. It depends on the two materials and is bigger for cloth against paper than for a smooth table against paper. Static friction is bigger than sliding friction, so it takes the most force to get the book moving. The energy becomes heat in the surfaces.
+
+## The growing shadow
+
+*Now we're going to play with shadows!*
+
+**Grade:** grade 1 · **About:** Shadows · **Grown-up:** ask first
+
+**You need:** a torch, a small toy.
+
+**Guess.** You shine a torch on a toy so it makes a shadow on the wall. Then you move the toy closer to the torch. What do you think happens to the shadow? Does it get bigger, smaller or stay the same?
+
+1. Make the room a bit dark, and put the toy on the table near a wall. Tell me when you're ready.
+2. Shine the torch on the toy, so its shadow is on the wall. Tell me when you can see the shadow.
+3. Now move the torch closer to the toy, slowly – and watch the shadow. Tell me when you've seen it.
+
+**See.** What happened to the shadow? Did it get bigger, smaller or stay the same? – What usually happens is that the shadow gets bigger when the torch comes closer.
+
+**Explain** (at the learner's level):
+
+- *Simple:* The toy stops the light, and that's the shadow. When the torch is close, the toy blocks much more of the light – like when you hold your hand close to your eyes, it hides almost everything. So the shadow gets big!
+- *Normal:* Light goes in straight lines out from the torch. The toy stops some of them, and behind it is the shadow. When the torch is close, the lines spread out a lot after the toy, so the shadow on the wall is big. When the torch is far away, the lines are almost parallel, and the shadow is about as big as the toy.
+- *Technical:* The shadow's size follows from similar triangles: with the lamp at distance a from the toy and distance b from the wall, the shadow is the toy's size times b : a. Moving the lamp closer makes a smaller and the shadow bigger. A small lamp gives a sharp shadow; a big lamp gives a soft edge, the half-shadow, where only part of the lamp is hidden.
+
+## The ice cube race
+
+*Now we're going to have a race – between two ice cubes!*
+
+**Grade:** grade 1 · **About:** Solid, liquid and gas · **Grown-up:** ask first
+
+**You need:** two ice cubes, a plate.
+
+**Guess.** One ice cube lies in your hand, and one lies on a plate. Which one do you think melts first? The one in your hand, the one on the plate, or the same?
+
+1. Ask a grown-up for two ice cubes and a plate. Put one ice cube on the plate. Tell me when you're ready.
+2. Hold the other ice cube in your closed hand. It's cold – you can swap hands. Tell me when you're holding it.
+3. Wait a little while, and then look at both. Tell me when you've looked.
+
+**See.** Which one melted first? The one in your hand, the one on the plate, or the same? – What usually happens is that the ice cube in your hand melts much faster.
+
+**Explain** (at the learner's level):
+
+- *Simple:* Your hand is about 37 degrees, and the room is about 20. The ice gets more warmth from your hand, so it melts faster. Ice is a solid, and when it melts it becomes water – a liquid.
+- *Normal:* Ice melts when it gets warmth. Your hand is warmer than the air in the room, and it touches the ice all the way round, so the warmth goes into the ice much faster. The ice uses the warmth to change from solid to liquid. That's also why your hand feels so cold: the warmth leaves your hand.
+- *Technical:* Heat flows from warm to cold, faster the bigger the difference in temperature and the better the contact. Skin at about 33 °C in close contact conducts far more heat into the ice than room air at 20 °C. Melting ice takes about 334 joules per gram, the heat of fusion, without the temperature changing – it stays at 0 °C until it has all melted.
+
+## The cup phone
+
+*Now we're going to make a telephone out of two cups and a string!*
+
+**Grade:** grade 2 · **About:** Sound · **Grown-up:** ask first
+
+**You need:** two plastic or paper cups, a pencil, a long piece of string.
+
+**Guess.** Two cups are joined by a string. One person whispers into one cup, and the other listens in the other. When do you think you hear best: when the string is tight, when it hangs loose, or the same?
+
+1. Ask a grown-up to poke a small hole in the bottom of each cup with a pencil. Tell me when it's done.
+2. Push the ends of the string through the holes and tie a big knot inside each cup. Tell me when it's done.
+3. Each take a cup and walk apart. Whisper into one cup while the other listens – first with the string tight, then with it hanging loose. Tell me when you've tried both.
+
+**See.** When did you hear best? With the string tight, hanging loose, or the same? – What usually happens is that you hear the whisper much better when the string is tight.
+
+**Explain** (at the learner's level):
+
+- *Simple:* Your voice makes the bottom of the cup shake. The shaking runs along the string to the other cup, and that cup shakes the air by the ear. A loose string doesn't pass on the shaking – it has to be tight!
+- *Normal:* Sound is vibrations. When you talk into the cup, the bottom vibrates and pulls on the string, and the vibrations travel along the tight string to the other cup, whose bottom vibrates the air into the ear. Sound travels better through a tight string than through the air, so a whisper can be heard far away. A loose string flops about and loses the vibrations.
+- *Technical:* The cup bottoms work as membranes: one turns the pressure waves of your voice into vibrations along the string, and the other turns them back into pressure waves. The wave speed in a string grows with the tension (v = √(T : μ), with μ the mass per metre), and a slack string can't carry a wave at all. The vibrations are spread over the string instead of out into the air in every direction, so less of the sound is lost.

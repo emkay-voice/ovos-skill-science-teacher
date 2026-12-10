@@ -35,13 +35,15 @@ PICS = join(GUIDE, "boards")
 LANG = "en-US"
 PREFIX = {"ohms_law": "oh_", "planet_weight": "pw_", "periodic_table": "pt_", "density": "dn_", "ph_scale": "ph_",
           "temperature": "tc_", "energy": "en_", "pressure": "pr_", "magnetism": "mg_",
-          "waves": "wv_", "motion": "mo_", "lever": "lv_", "newton": "nw_", "half_life": "hl_"}
+          "waves": "wv_", "motion": "mo_", "lever": "lv_", "newton": "nw_", "half_life": "hl_",
+          "hot_cold": "hc_", "states": "st_", "light": "li_", "sound": "so_"}
 #: the topics in the guide, and the level whose lesson is shown
 SHOWN = [("ohms_law", "with_units"), ("planet_weight", "moon_and_mars"), ("periodic_table", "protons"),
          ("density", "float_or_sink"), ("ph_scale", "more_acidic"), ("temperature", "fahrenheit"),
          ("energy", "minutes"), ("pressure", "with_the_air"), ("magnetism", "what_sticks"),
          ("waves", "thunder"), ("motion", "all_three"), ("lever", "where_to_sit"), ("newton", "falling"),
-         ("half_life", "years")]
+         ("half_life", "years"), ("hot_cold", "warmer"), ("states", "melting_and_freezing"), ("light", "shadows"),
+         ("sound", "deep")]
 GENERATED = ["10-topics.md", "11-curriculum-map.md", "12-explanations.md", "13-experiments.md",
              "14-data-and-sources.md", "15-questions.md"]
 
@@ -320,7 +322,11 @@ def questions_page():
              "What is the speed if I drive 120 kilometres in 2 hours?",
              "What is the force on 3 kilos with an acceleration of 2 metres per second squared?",
              "How fast does a stone fall after 3 seconds?", "What is friction?", "What is a lever?",
-             "What is radioactivity?"]
+             "What is radioactivity?", "What is the wavelength of a 170 hertz note?",
+             "On a seesaw 30 kilograms sit 2 metres out, where must 40 kilograms sit?",
+             "How much is left of 800 grams after 3 half-lives?", "What is colder, the fridge or the freezer?",
+             "Is steam a gas?", "Does light go through baking paper?", "Which sounds deeper, a big drum or a small drum?",
+             "Why is the sky blue?"]
     out = ["# Questions it answers", "", "Asked of the assistant at any time – not only in a lesson – the science "
            "teacher answers these through OpenVoiceOS' common query, before Wikipedia and the like, with the same "
            "lines the lessons say, and then offers more: to show how it's worked out, an experiment, or a lesson. "

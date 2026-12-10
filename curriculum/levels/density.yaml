@@ -1,4 +1,7 @@
-# Does it float or sink? From what floats (grade 5) to working out the density (grade 8–9).
+# Does it float or sink? From does it float (grade 2) and what floats (grade 5) to working out the density (grade 8–9).
+- id: does_it_float
+  grade: g2
+  params: {forms: [material]}
 - id: what_floats
   grade: g5
   params: {forms: [material]}

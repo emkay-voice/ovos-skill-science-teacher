@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professeur de sciences",
- "description": "La physique et la chimie expliquées et calculées ensemble, pour tous : la loi d'Ohm avec le circuit au tableau, ce que tu pèserais sur d'autres astres, le tableau périodique et l'atome, flotter ou couler, l'échelle de pH, la température, l'énergie et les kilowattheures, la pression, les aimants, les ondes, la vitesse, les leviers, la loi de Newton et la radioactivité, et des expériences à la maison avec des choses de la cuisine – chaque explication à trois niveaux. Les textes n'ont pas encore été relus par un professeur de physique et sont traduits automatiquement.",
+ "description": "La physique et la chimie expliquées et calculées ensemble, pour tous : la loi d'Ohm avec le circuit au tableau, ce que tu pèserais sur d'autres astres, le tableau périodique et l'atome, flotter ou couler, l'échelle de pH, la température, l'énergie et les kilowattheures, la pression, les aimants, les ondes, la vitesse, les leviers, la loi de Newton, la radioactivité, et pour les petits le chaud et le froid, solide-liquide-gaz, la lumière et l'ombre et les sons, et des expériences à la maison avec des choses de la cuisine – chaque explication à trois niveaux. Les textes n'ont pas encore été relus par un professeur de physique et sont traduits automatiquement.",
  "examples": [
   "Comment on calcule le courant quand U vaut 9 volts et R 3 ohms ?",
   "Combien je pèserais sur la Lune si je pèse 30 kilos ?",

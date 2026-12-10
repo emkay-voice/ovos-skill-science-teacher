@@ -58,3 +58,11 @@ class HalfLife(Engine):
             if wrong != answer and wrong >= 0:
                 p.add_mistake(wrong, name)
         return p
+
+    # ---- homework help ---------------------------------------------------------
+    def problem_for(self, data):
+        """"How much is left of 800 grams after 3 half-lives?" – {"start": 800, "n": 3}."""
+        n = data.get("n")
+        if data.get("start") and n and float(n).is_integer() and 1 <= n <= 10:
+            return self.left(tidy(data["start"]), int(n))
+        return None

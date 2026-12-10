@@ -34,7 +34,7 @@ DECIMAL = [(0.8, 50), (0.9, 100), (0.75, 40), (0.25, 80), (1.2, 50), (2.7, 10), 
 
 class Density(UnitCheck, Engine):
     id = "density"
-    grade_from, grade_to = "g5", "a"
+    grade_from, grade_to = "g2", "a"
     voice_fit = BOTH
     explain_after_right = False
     params = [

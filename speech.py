@@ -20,20 +20,25 @@ from .units import VOC, Measured, written
 #: data fields that hold an id, and the dialog that says it
 WORDS = {"thing": "thing_", "body": "body_", "unit": "unitword_", "kind": "word_", "state": "word_",
          "material": "material_", "thing_ph": "phthing_", "thing_ph_2": "phthing_", "lower": "phthing_",
-         "shape": "shape_", "device": "device_", "material_m": "material_m_", "pole_a": "pole_", "pole_b": "pole_"}
+         "shape": "shape_", "device": "device_", "material_m": "material_m_", "pole_a": "pole_", "pole_b": "pole_",
+         "item": "item_", "item_2": "item_", "warm": "item_", "cold": "item_", "deep": "item_", "high": "item_",
+         "side": "word_"}
 #: fields whose value may be any choice: an element, a thing on the pH scale or a word
 CHOICE_FIELDS = ("answer", "choices")
 
 
 def word(value, lang, line):
-    """A choice said: an element's name, a thing on the pH scale, or ``word_<id>``."""
+    """A choice said: an element's name, a thing on the pH scale, ``word_<id>`` – or an
+    everyday thing, ``item_<id>`` ("which is warmer: the oven or the fridge?")."""
     from .tables import elements, name, ph
     if value in elements():
         return name(value, lang)
-    try:
-        return line(("phthing_" if value in ph() else "word_") + value)
-    except KeyError:
-        return None
+    for prefix in ("phthing_" if value in ph() else "word_", "item_"):
+        try:
+            return line(prefix + value)
+        except KeyError:
+            pass
+    return None
 
 
 def say_value(value, field, lang, line):

@@ -156,6 +156,7 @@ Every topic is taught the same way – I show you, we do one together, you pract
 
 | Level | Grade | What is asked |
 |---|---|---|
+| does it float | grade 2 | forms: material |
 | what floats | grade 5 | forms: material |
 | float or sink | grade 7 | forms: float, material; values: whole |
 | work it out | grade 8 | forms: compute; values: whole |
@@ -681,6 +682,172 @@ Every topic is taught the same way – I show you, we do one together, you pract
 ![](boards/half_life-years-0.svg) ![](boards/half_life-years-1.svg)
 
 
+## 15. Hot and cold
+
+*Some things are cold, like a snowball, and some are hot, like a cup of cocoa. A thermometer tells you how warm something is, in degrees. Ice is 0 degrees, your body is about 37, and boiling water is 100.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| warmer | grade 1 | forms: warmer |
+| warmer or colder | grade 2 | forms: warmer, colder |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Hot and cold, here we go, Ida!  
+> **Emkay:** Some things are cold, like a snowball, and some are hot, like a cup of cocoa. A thermometer tells you how warm something is, in degrees. Ice is 0 degrees, your body is about 37, and boiling water is 100.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** What is warmer: the fridge or boiling water?  
+> **Emkay:** Boiling water is about 100 degrees, and the fridge is about 5 degrees. So boiling water is warmer.  
+> **Emkay:** Boiling water is warmer.  
+> **Emkay:** The next one we'll do together.  
+> **Emkay:** Which one is warmest – a snowball or the living room?  
+> *Learner:* the living room  
+> **Emkay:** Well done, the living room is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** What is warmer: the freezer or a snowball?  
+> *Learner:* 1  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** Think of touching them – which would feel warm, and which cold?  
+> **Emkay:** What do you think now?  
+> *Learner:* a snowball  
+> **Emkay:** That's it – a snowball. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** Which one is warmest – boiling water or the oven?  
+> *Learner:* the oven  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/hot_cold-warmer-0.svg) ![](boards/hot_cold-warmer-1.svg)
+
+
+## 16. Solid, liquid and gas
+
+*Everything is solid, liquid or a gas. A solid keeps its shape, like a stone. A liquid flows and takes the shape of the glass, like juice. A gas spreads out everywhere, like air. And things can change: ice melts when it gets warm, and water freezes in the freezer.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| solid liquid gas | grade 1 | forms: state |
+| melting and freezing | grade 2 | forms: change |
+| everything | grade 3 | forms: state, change |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Solid, liquid and gas, here we go, Ida!  
+> **Emkay:** Everything is solid, liquid or a gas. A solid keeps its shape, like a stone. A liquid flows and takes the shape of the glass, like juice. A gas spreads out everywhere, like air. And things can change: ice melts when it gets warm, and water freezes in the freezer.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** You put water in the freezer. What does it become: a solid, a liquid or a gas?  
+> **Emkay:** When a liquid gets cold enough, it freezes and becomes a solid – so water becomes a solid.  
+> **Emkay:** It becomes a solid.  
+> **Emkay:** The next one we'll do together.  
+> **Emkay:** Butter goes into a warm pan. What does it become: a solid, a liquid or a gas?  
+> *Learner:* a liquid  
+> **Emkay:** Well done, a liquid is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** An ice cube gets warm. What does it become: a solid, a liquid or a gas?  
+> *Learner:* 1  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** Does it keep its shape, does it flow, or does it spread out in the air?  
+> **Emkay:** What do you think now?  
+> *Learner:* a liquid  
+> **Emkay:** That's it – a liquid. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** You put juice in the freezer. What does it become: a solid, a liquid or a gas?  
+> *Learner:* a solid  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/states-melting_and_freezing-0.svg) ![](boards/states-melting_and_freezing-1.svg)
+
+
+## 17. Light and shadow
+
+*Light goes straight ahead. Some things let all the light through, so you can see through them, like a window. Some let a little through, like baking paper. And some stop the light – then there is a shadow behind them, on the side away from the lamp.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| see through | grade 1 | forms: through |
+| shadows | grade 2 | forms: shadow |
+| everything | grade 3 | forms: through, shadow |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Light and shadow, here we go, Ida!  
+> **Emkay:** Light goes straight ahead. Some things let all the light through, so you can see through them, like a window. Some let a little through, like baking paper. And some stop the light – then there is a shadow behind them, on the side away from the lamp.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** A lamp shines on a toy car from the right. Which side is the shadow on: the left or the right?  
+> **Emkay:** Light goes straight ahead from the lamp, and a toy car stops it. So the shadow is on the other side, away from the lamp – on the left.  
+> **Emkay:** The shadow is on the left.  
+> **Emkay:** The next one we'll do together.  
+> **Emkay:** A lamp shines on a cup from the left. Which side is the shadow on: the left or the right?  
+> *Learner:* right  
+> **Emkay:** Well done, right is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** A lamp shines on a book from the left. Which side is the shadow on: the left or the right?  
+> *Learner:* 1  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** The shadow is always on the side away from the lamp.  
+> **Emkay:** What do you think now?  
+> *Learner:* right  
+> **Emkay:** That's it – right. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** A lamp shines on a wooden board from the right. Which side is the shadow on: the left or the right?  
+> *Learner:* left  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/light-shadows-0.svg) ![](boards/light-shadows-1.svg)
+
+
+## 18. Deep and high sounds
+
+*A sound is something shaking the air. Big, long and thick things shake slowly and sound deep. Small, short and thin things shake fast and sound high. A big drum booms, and a small drum ticks.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| deep | grade 1 | forms: deeper |
+| deep or high | grade 2 | forms: deeper, higher |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Deep and high sounds, here we go, Ida!  
+> **Emkay:** A sound is something shaking the air. Big, long and thick things shake slowly and sound deep. Small, short and thin things shake fast and sound high. A big drum booms, and a small drum ticks.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** Which sounds deeper: a long guitar string or a short guitar string?  
+> **Emkay:** The longer one shakes more slowly, so it sounds deeper. A long guitar string sounds deep, and a short guitar string sounds high.  
+> **Emkay:** A long guitar string sounds deeper.  
+> **Emkay:** The next one we'll do together.  
+> **Emkay:** Which sounds deeper: a bottle with a little water or a bottle with lots of water?  
+> *Learner:* a bottle with a little water  
+> **Emkay:** Well done, a bottle with a little water is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** Which sounds deeper: a thin guitar string or a thick guitar string?  
+> *Learner:* 1  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** Big things sound deep, and small things sound high.  
+> **Emkay:** What do you think now?  
+> *Learner:* a thick guitar string  
+> **Emkay:** That's it – a thick guitar string. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** Which sounds deeper: a short guitar string or a long guitar string?  
+> *Learner:* a long guitar string  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/sound-deep-0.svg) ![](boards/sound-deep-1.svg)
+
+
 ## Typical mistakes
 
 When an answer is wrong in a way we know, the teacher says what probably happened instead of just "no":
@@ -808,3 +975,25 @@ When an answer is wrong in a way we know, the teacher says what probably happene
 - **Divides by twice the number**
 - **Halves only once**
 - **Takes away half the start each time**
+
+**Hot and cold:**
+
+- **Picks the warmer one**
+- **Picks the colder one**
+
+**Solid, liquid and gas:**
+
+- **Forgets that boiling water becomes steam**
+- **Forgets that steam becomes drops**
+- **Forgets that it freezes**
+- **Forgets that it melts**
+- **Mixes up solid, liquid and gas**
+
+**Light and shadow:**
+
+- **Puts the shadow on the lamp's side**
+- **Mixes up see-through and not**
+
+**Deep and high sounds:**
+
+- **Mixes up deep and high**

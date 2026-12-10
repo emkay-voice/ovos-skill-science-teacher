@@ -107,7 +107,13 @@ class Waves(UnitCheck, Engine):
 
     # ---- homework help ---------------------------------------------------------
     def problem_for(self, data):
-        """"How far away is the lightning if the thunder comes after 6 seconds?" – {"t": 6}."""
+        """"How far away is the lightning if the thunder comes after 6 seconds?" – {"t": 6};
+        "what is the wavelength of a 170 hertz note?" – {"f": 170}; "what is the frequency of
+        a sound wave 2 metres long?" – {"l": 2}. Sound at the school's 340 m/s."""
         if data.get("t"):
             return self.thunder(tidy(data["t"]), units=True)
+        if data.get("f"):
+            return self.wavelength(tidy(data["f"]), units=True)
+        if data.get("l"):
+            return self.frequency(tidy(data["l"]), units=True)
         return None

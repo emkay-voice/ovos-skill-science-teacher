@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "NO-lärare",
- "description": "Fysik och kemi förklarat och uträknat tillsammans för alla: Ohms lag med kretsen på tavlan, vad du skulle väga på andra himlakroppar, periodiska systemet och atomen, flyta eller sjunka, pH-skalan, temperatur, energi och kilowattimmar, tryck, magneter, vågor, fart, hävstänger, Newtons lag och radioaktivitet, och experiment hemma med saker från köket – varje förklaring i tre nivåer. Texterna är inte granskade av en fysiklärare än och är maskinöversatta.",
+ "description": "Fysik och kemi förklarat och uträknat tillsammans för alla: Ohms lag med kretsen på tavlan, vad du skulle väga på andra himlakroppar, periodiska systemet och atomen, flyta eller sjunka, pH-skalan, temperatur, energi och kilowattimmar, tryck, magneter, vågor, fart, hävstänger, Newtons lag, radioaktivitet, och för de minsta varmt och kallt, fast-flytande-gas, ljus och skugga och ljud, och experiment hemma med saker från köket – varje förklaring i tre nivåer. Texterna är inte granskade av en fysiklärare än och är maskinöversatta.",
  "examples": [
   "Hur räknar man ut strömmen när U är 9 volt och R är 3 ohm?",
   "Vad väger jag på månen om jag väger 30 kilo?",

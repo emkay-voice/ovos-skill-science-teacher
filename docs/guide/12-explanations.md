@@ -226,6 +226,30 @@ Every idea is explained at three levels, with a picture in your head. The teache
 
 **Technical.** In alpha decay the nucleus gives off a helium nucleus, in beta decay an electron or a positron, and gamma rays are high-energy photons. Decay is random for a single atom, but for many atoms the amount halves every half-life: N = N₀ · (½)^(t : T). Carbon-14 has a half-life of about 5700 years. Radiation dose is measured in sieverts.
 
+## Solid, liquid and gas
+
+**Simple.** Everything is solid, liquid or a gas. A stone is solid, juice is a liquid, and air is a gas. Ice, water and steam are the same thing – water – just cold, ordinary and very hot.
+
+**Normal.** Everything is made of tiny particles. In a solid they sit tight and only wiggle, so it keeps its shape. In a liquid they are close but tumble past each other, so it flows. In a gas they fly about far apart and fill the whole room. Warming something makes the particles move faster: a solid melts, a liquid boils. Cooling it makes them slow down again.
+
+**Technical.** The states of matter depend on how the particles' energy compares with the forces between them. Melting and boiling points depend on the substance and the pressure: water melts at 0 °C and boils at 100 °C at sea level, but boils at a lower temperature high on a mountain. While a substance melts or boils, the temperature stays the same: the energy goes into breaking the bonds (latent heat). Beside solid, liquid and gas there is plasma, as in the Sun and in lightning.
+
+## Shadows
+
+**Simple.** A shadow is the dark place behind something that stops the light. Light goes straight ahead, so the shadow is always on the side away from the lamp. In the evening, when the sun is low, your shadow gets long.
+
+**Normal.** Light goes in straight lines. Things that let no light through are called opaque, and they make a shadow behind them; things that let some light through, like baking paper, give a faint shadow, and see-through things almost none. The closer something is to the lamp, the bigger its shadow. When the sun is low in the sky, shadows are long; at midday they are short.
+
+**Technical.** A point source of light gives a sharp shadow, the umbra. A large source, like the Sun or a lampshade, also gives a half-shadow, the penumbra, where only part of the source is hidden. A shadow's size follows from similar triangles. An eclipse of the Moon is the Earth's shadow on the Moon, and an eclipse of the Sun is the Moon's shadow on the Earth.
+
+## Why the sky is blue
+
+**Simple.** Sunlight looks white, but it is all the colours mixed. When it comes through the air, the blue light bounces around the most and comes at us from the whole sky. So the sky looks blue!
+
+**Normal.** Sunlight has all the colours of the rainbow. The tiny particles in the air bounce blue light off in every direction much more than red light – it's called scattering. So when you look up, blue light comes at you from all over the sky. At sunset the light has to go through much more air, the blue is scattered away on the way, and the sky turns red and orange.
+
+**Technical.** It is Rayleigh scattering: light scattered by molecules much smaller than its wavelength is scattered in proportion to one over the wavelength to the fourth power. Blue light at about 450 nanometres is scattered about four times as much as red at about 700. Violet is scattered even more, but the Sun sends out less of it and our eyes are less sensitive to it, so the sky looks blue. Clouds are white because water drops are big enough to scatter all colours equally.
+
 ## The picture in your head
 
 Ohm's law is drawn as water in a pipe while it is said:

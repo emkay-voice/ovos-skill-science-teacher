@@ -1,0 +1,12 @@
+# Does light go through it? All the way (transparent), a little (translucent)
+# or not at all (opaque). Our own small table; each line says why.
+window_glass:   {light: through,     source: "own: clear glass is transparent", checked: 2026-12-10}
+glass_of_water: {light: through,     source: "own: clear water in a clear glass is transparent", checked: 2026-12-10}
+clear_plastic:  {light: through,     source: "own: a clear plastic bag is transparent", checked: 2026-12-10}
+baking_paper:   {light: a_little,    source: "own: baking paper is translucent – light gets through, but you can't see through it", checked: 2026-12-10}
+tissue_paper:   {light: a_little,    source: "own: thin tissue paper is translucent", checked: 2026-12-10}
+cardboard:      {light: not_through, source: "own: cardboard is opaque", checked: 2026-12-10}
+wooden_board:   {light: not_through, source: "own: wood is opaque", checked: 2026-12-10}
+book:           {light: not_through, source: "own: a book is opaque", checked: 2026-12-10}
+toy_car:        {light: not_through, source: "own: a toy car is opaque – it makes a shadow", checked: 2026-12-10}
+cup:            {light: not_through, source: "own: a cup is opaque – it makes a shadow", checked: 2026-12-10}

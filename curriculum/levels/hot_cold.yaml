@@ -1,0 +1,7 @@
+# Hot and cold for the youngest: which is warmer (grade 1), and colder too (grade 2).
+- id: warmer
+  grade: g1
+  params: {forms: [warmer]}
+- id: warmer_or_colder
+  grade: g2
+  params: {forms: [warmer, colder]}

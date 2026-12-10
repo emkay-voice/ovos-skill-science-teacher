@@ -50,15 +50,22 @@ into the other twelve (see [Languages](#languages)):
   falls.
 - **Half-life** – from 9th grade: halving again and again, in half-lives and
   in years.
-- **Ten experiments at home** – the jumping pepper, the lid and the paper,
+- **For the youngest, from 1st grade** – hot and cold (what is warmer: a
+  snowball or the living room?), solid, liquid and gas (and melting, freezing
+  and boiling), light and shadow (does light go through baking paper? which
+  side is the shadow on?), and deep and high sounds. Float or sink starts in
+  2nd grade.
+- **Thirteen experiments at home** – the jumping pepper, the lid and the paper,
   the kitchen scale, the red cabbage, the fridge magnet, the cup upside down,
-  ice cubes with salt, the rainbow in a glass, the ruler seesaw and the book
-  on a towel – each as *guess → do → see → explain*.
+  ice cubes with salt, the rainbow in a glass, the ruler seesaw, the book
+  on a towel, the growing shadow, the ice cube race and the cup phone – each
+  as *guess → do → see → explain*.
 - **Explanations at three levels** – simple, normal and technical – for Ohm's
   law, voltage, current, resistance, power, mass and weight, gravity, static
   electricity, falling, the atom, elements, the periodic table, density, acids
   and bases, pH, magnetism, temperature, energy, pressure, the vacuum, light, sound, waves, speed,
-  friction, the lever, Newton's laws and radioactivity. **"Explain it simpler"** and **"more technical"** always
+  friction, the lever, Newton's laws, radioactivity, solid-liquid-gas, shadows and
+  why the sky is blue. **"Explain it simpler"** and **"more technical"** always
   work – teacher-core's levels and commands, shared with the other teachers.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
@@ -84,6 +91,8 @@ you practise.
 - "How many kelvin is 20 degrees Celsius?", "how many kilowatt hours does a 2000 watt kettle use in 6 minutes?", "hvad er trykket 30 meter under vandet?", "er kobber magnetisk?"
 - "How far away is the lightning if the thunder comes after 9 seconds?", "what is the speed if I drive 120 kilometres in 2 hours?", "hvor hurtigt falder en sten efter 3 sekunder?"
 - "Teach me levers", "what is friction?", "hvad er radioaktivitet?"
+- "What is colder, the fridge or the freezer?", "er damp en gas?", "does light go through baking paper?", "hvorfor er himlen blå?"
+- "How much is left of 800 grams after 3 half-lives?", "what is the wavelength of a 170 hertz note?"
 - "Let's do an experiment", "let's do the experiment with the pepper", "lad os lave forsøget med rødkål"
 - "Show me all the physics examples"
 - "How am I doing in physics?", "it's Sofie's turn"
@@ -120,7 +129,8 @@ pepper, a plate, the lid of a plastic box, kitchen roll, a kitchen scale, an
 apple, red cabbage, glasses, vinegar, baking soda, tap water, a fridge magnet,
 a metal spoon, kitchen foil, a plastic cup, a piece of a cereal box, a bowl,
 ice cubes, two plates, white paper, a sunny window or a torch, a ruler, a
-pencil, three coins, a book and a towel. Never fire,
+pencil, three coins, a book, a towel, a torch, a small toy, a long string
+and two plastic or paper cups. Never fire,
 sockets or chemicals that aren't in an ordinary kitchen. The teacher always
 asks the child to ask a grown-up before taking the things, and a grown-up has
 to be there when something is hot or sharp – in the red cabbage experiment a
@@ -144,6 +154,9 @@ Every number has a source and the date it was checked, on its own line in
 - **pH** of everyday things: NOAA PMEL's [pH scale with some common examples](https://www.pmel.noaa.gov/co2/file/The+pH+scale+with+some+common+examples) (US government work).
 - **What a magnet pulls on**: our own small table, each line saying why
   (iron, nickel and cobalt are ferromagnetic – Wikidata).
+- **How warm everyday things are, what is solid, liquid or a gas, and what light
+  goes through**: our own small tables for the youngest, each line saying why
+  (`data/warmth.yaml`, `data/states.yaml`, `data/light.yaml`).
 - Our own small tables – the rules of thumb, the kitchen list – say so.
 - [OpenStax](https://openstax.org) (CC BY 4.0) may be read as a source; every
   text here is our own.

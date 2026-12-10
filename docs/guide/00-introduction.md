@@ -44,10 +44,13 @@ So far it has:
   crowbar's force.
 - **Forces and Newton's law** – F = m · a, and a falling stone.
 - **Half-life** – from 9th grade: halving again and again.
-- **Ten experiments at home** – the jumping pepper, the lid and the paper,
+- **For the youngest, from 1st grade** – hot and cold, solid, liquid and
+  gas, light and shadow, and deep and high sounds.
+- **Thirteen experiments at home** – the jumping pepper, the lid and the paper,
   the kitchen scale, the red cabbage, the fridge magnet, the cup upside down,
-  ice cubes with salt, the rainbow in a glass, the ruler seesaw and the book
-  on a towel – each as *guess → do → see → explain*.
+  ice cubes with salt, the rainbow in a glass, the ruler seesaw, the book
+  on a towel, the growing shadow, the ice cube race and the cup phone – each
+  as *guess → do → see → explain*.
 
 Every idea is explained at three levels, with a picture in your head (current
 as water in a pipe), and **"explain it simpler"** and **"more technical"**
@@ -58,7 +61,7 @@ R is 3 ohms?"* – the teacher answers, and offers to show how it's done.
 
 ## Who it is for
 
-From about 2nd grade (the experiments and magnets) to grown-ups (Ohm's law with power and
+From 1st grade (hot and cold, solid-liquid-gas, light and shadow, sounds and the first experiments) to grown-ups (Ohm's law with power and
 milliamperes, and the technical explanations). The teacher picks its level
 from the learner's grade, which a parent sets in the control panel or by
 voice ("Sofie goes to 5th grade").

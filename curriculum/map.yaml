@@ -2,7 +2,35 @@
 # physics/chemistry (level 3) on the shared grade ladder – not an official
 # curriculum. Each goal names the levels that practise it; practical goals
 # give an experiment at home instead.
+g1:
+  - goal: warmer_and_colder
+    practise: [hot_cold/warmer]
+  - goal: solid_liquid_gas
+    practise: [states/solid_liquid_gas]
+  - goal: light_through
+    practise: [light/see_through]
+  - goal: deep_and_high
+    practise: [sound/deep]
+  - goal: shadow_play
+    kind: practical
+    activity: activity_shadow_torch
+  - goal: ice_race
+    kind: practical
+    activity: activity_ice_race
 g2:
+  - goal: hot_and_cold
+    practise: [hot_cold/warmer_or_colder]
+  - goal: melting_and_freezing
+    practise: [states/melting_and_freezing]
+  - goal: shadows
+    practise: [light/shadows]
+  - goal: high_and_low_sounds
+    practise: [sound/deep_or_high]
+  - goal: sound_travels
+    kind: practical
+    activity: activity_cup_phone
+  - goal: does_it_float
+    practise: [density/does_it_float]
   - goal: what_magnets_pull
     practise: [magnetism/what_sticks]
   - goal: magnets_in_the_kitchen

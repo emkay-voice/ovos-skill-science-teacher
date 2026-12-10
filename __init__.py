@@ -28,8 +28,12 @@ from ovos_workshop.decorators import intent_handler
 from . import explain, homework, speech
 from .drawing import draw
 from .engines import all_engines
+from .engines.sound import PAIRS
 from .sessions import Again, Experiment, Explain, experiment_for, experiments
 from .tables import gravity, load, materials, ph
+
+#: the things the sound questions compare
+SOUND_THINGS = [t for p in PAIRS for t in p[:2]]
 
 
 class ScienceTeacherSkill(TeacherSkill):
@@ -101,7 +105,17 @@ class ScienceTeacherSkill(TeacherSkill):
                           ("magnetism", lambda u: homework.magnetic(u, self._phrases(), list(load("magnetic")))),
                           ("waves", lambda u: homework.thunder(u, self.lang, self._phrases())),
                           ("motion", lambda u: homework.motion(u, self.lang, self._phrases())),
-                          ("newton", lambda u: homework.newton(u, self.lang, self._phrases()))):
+                          ("newton", lambda u: homework.newton(u, self.lang, self._phrases())),
+                          ("waves", lambda u: homework.wave(u, self.lang, self._phrases())),
+                          ("lever", lambda u: homework.seesaw(u, self.lang, self._phrases())),
+                          ("half_life", lambda u: homework.half_life(u, self.lang, self._phrases())),
+                          ("hot_cold", lambda u: homework.compare(u, self._phrases(), list(load("warmth")),
+                                                                  "warmer", "colder")),
+                          ("sound", lambda u: homework.compare(u, self._phrases(), SOUND_THINGS, "deeper", "higher")),
+                          ("states", lambda u: homework.item_question(u, self._phrases(), list(load("states")),
+                                                                      "state")),
+                          ("light", lambda u: homework.item_question(u, self._phrases(), list(load("light")),
+                                                                     "light"))):
             found = find(utterance)
             p = self.engines[eid].problem_for(found) if found else None
             if p:
