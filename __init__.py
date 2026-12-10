@@ -15,10 +15,11 @@ teacher-core's (``explain_levels``); this skill adds its experiments to them.
 import random
 from os.path import dirname, join
 
+from ovos_teacher_core.answer import Answer
 from ovos_teacher_core.engine import CHOICE, Problem
 from ovos_teacher_core.explain import sentences
 from ovos_teacher_core.grades import GRADE_IDS
-from ovos_teacher_core.lesson import Homework
+from ovos_teacher_core.lesson import Homework, Lesson
 from ovos_teacher_core.skill import TeacherSkill
 from ovos_teacher_core.speech import Renderer
 from ovos_utils import classproperty
@@ -141,52 +142,72 @@ class ScienceTeacherSkill(TeacherSkill):
     def answer_question(self, utterance):
         """Questions asked of the whole assistant: worked out when there are
         numbers, explained when it is a concept – with an offer to show how,
-        to practise or to try it at home."""
+        to practise or to try it at home (teacher-core's Answer)."""
         r = self._teacher().renderer
         found = self._problem_in(utterance)
         if found:
             eid, p = found
-            out = {"answer": r.line("answer_" + p.question, p.data), "conf": 0.9, "engine": eid}
+            a = Answer(r.line("topic_" + eid) if r.has("topic_" + eid) else "", conf=0.9)
+            a.add(r.pair("answer_" + p.question, p.data))
             if p.kind != CHOICE:
-                return {**out, "offer": "qa_offer_how", "problem": p.to_dict()}
+                a.offer, a.then = "qa_offer_how", "example"
+                a.offer_data = {"engine": eid, "problem": p.to_dict()}
+                return a
             # "is steam a gas?": nothing to work out – an experiment that shows it, or a lesson
-            eid_exp = experiment_for(explain.FOR_ENGINE.get(eid))
-            return {**out, "offer": "offer_experiment", "experiment": eid_exp, "lesson": False} if eid_exp else out
+            return self._offer(a, experiment_for(explain.FOR_ENGINE.get(eid)), eid)
         weight = homework.planet_weight(utterance, self.lang, self._phrases(), list(gravity()))
         if weight and weight["body"] != "earth":
             # "hvor meget vejer man på Mars?" – no weight said: how much it shows, with an example
             g = gravity()[weight["body"]]["g"]
             pct = round(g / gravity()["earth"]["g"] * 100)
-            return {"answer": r.line("qa_pw_general", {"body": weight["body"], "pct": pct,
-                                                       "example": round(30 * pct / 100)}),
-                    "conf": 0.85, "engine": "planet_weight"}
+            a = Answer(r.line("topic_planet_weight") if r.has("topic_planet_weight") else "", conf=0.85)
+            a.add(r.pair("qa_pw_general", {"body": weight["body"], "pct": pct, "example": round(30 * pct / 100)}))
+            return self._offer(a, None, "planet_weight")
         name = explain.find(utterance, self._phrases())
         if name:
+            # the explanation at the learner's level, sentence by sentence, with its picture beside it
             level = self.explain_level()
-            out = {"answer": r.line(f"concept_{name}_{level}"), "conf": 0.85, "concept": name, "level": level}
-            eid = experiment_for(name)
-            if eid:
-                out.update({"offer": "offer_experiment", "experiment": eid, "lesson": False})
-            elif explain.CONCEPTS.get(name):
-                out["engine"] = explain.CONCEPTS[name]
-            return out
+            a = Answer(r.pair("concept_title_" + name)[1], conf=0.85, kind=f"concept:{name}:{level}",
+                       drawing=self.concept_drawings.get(name))
+            for sentence in sentences(r.line(f"concept_{name}_{level}")):
+                a.add(sentence)
+            return self._offer(a, experiment_for(name), explain.CONCEPTS.get(name))
         return None
 
+    def _offer(self, a: Answer, experiment, eid) -> Answer:
+        """An experiment that shows it, or else a lesson in the topic."""
+        r = self._teacher().renderer
+        if experiment:
+            a.offer, a.then, a.offer_data = "offer_experiment", "experiment", {"experiment": experiment}
+        elif eid in self.engines:
+            # emkay-voice/ovos-teacher-core#60: core could offer the lesson itself
+            a.offer, a.then = "qa_offer_lesson", "lesson"
+            a.offer_data = {"topic": r.line("topic_" + eid) if r.has("topic_" + eid) else eid, "eid": eid}
+        return a
+
     def handle_question_action(self, message):
+        # emkay-voice/ovos-teacher-core#62: "explain it simpler" after an answer about a concept
         data = (message.data or {}).get("callback_data") or {}
-        if message.data.get("skill_id") == self.skill_id and data.get("concept"):
-            self.remember_explained(data["concept"], data.get("level") or "normal")
+        kind = data.get("answer_kind") or ""
+        if message.data.get("skill_id") == self.skill_id and kind.startswith("concept:"):
+            _, concept, level = kind.split(":")
+            self.remember_explained(concept, level)
         super().handle_question_action(message)
 
-    def after_answer(self, data):
-        if data.get("problem") and data.get("engine") in self.engines:
-            # "yes, show me how": the problem worked through, as homework
-            self.run(Homework(self._teacher(), data["engine"], Problem.from_dict(data["problem"])))
-            return
-        if data.get("experiment"):
-            self._experiment(data["experiment"])
-            return
-        super().after_answer(data)
+    def then_example(self, data):
+        """"Yes, show me how": the problem worked through, as homework."""
+        d = data.get("offer_data") or {}
+        if d.get("engine") in self.engines and d.get("problem"):
+            self.run(Homework(self._teacher(), d["engine"], Problem.from_dict(d["problem"])))
+
+    def then_experiment(self, data):
+        self._experiment((data.get("offer_data") or {}).get("experiment"))
+
+    def then_lesson(self, data):
+        eid = (data.get("offer_data") or {}).get("eid")
+        learner = self._learner() if eid in self.engines else None
+        if learner:
+            self.run(Lesson(self._teacher(), learner, eid))
 
     def handle_concept(self, message):
         # "hvad er Ohms lov?", "forklar spænding": with its picture, then an offer
