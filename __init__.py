@@ -15,7 +15,7 @@ teacher-core's (``explain_levels``); this skill adds its experiments to them.
 import random
 from os.path import dirname, join
 
-from ovos_teacher_core.engine import Problem
+from ovos_teacher_core.engine import CHOICE, Problem
 from ovos_teacher_core.explain import sentences
 from ovos_teacher_core.grades import GRADE_IDS
 from ovos_teacher_core.lesson import Homework
@@ -86,6 +86,11 @@ class ScienceTeacherSkill(TeacherSkill):
     # ---- homework, words and questions -------------------------------------------
     def _problem_in(self, utterance):
         """(engine_id, Problem) for a problem in what was said, or None."""
+        # two resistors in series or parallel – before Ohm's law, which would take only one of them
+        found = homework.circuit(utterance, self.lang, self._phrases())
+        p = self.engines["circuits"].problem_for(found) if found else None
+        if p:
+            return "circuits", p
         found = homework.ohms_law(utterance, self.lang, self._phrases())
         if found:
             p = self.engines["ohms_law"].problem_for(found)
@@ -139,8 +144,12 @@ class ScienceTeacherSkill(TeacherSkill):
         found = self._problem_in(utterance)
         if found:
             eid, p = found
-            return {"answer": r.line("answer_" + p.question, p.data), "conf": 0.9, "engine": eid,
-                    "offer": "qa_offer_how", "problem": p.to_dict()}
+            out = {"answer": r.line("answer_" + p.question, p.data), "conf": 0.9, "engine": eid}
+            if p.kind != CHOICE:
+                return {**out, "offer": "qa_offer_how", "problem": p.to_dict()}
+            # "is steam a gas?": nothing to work out – an experiment that shows it, or a lesson
+            eid_exp = experiment_for(explain.FOR_ENGINE.get(eid))
+            return {**out, "offer": "offer_experiment", "experiment": eid_exp, "lesson": False} if eid_exp else out
         weight = homework.planet_weight(utterance, self.lang, self._phrases(), list(gravity()))
         if weight and weight["body"] != "earth":
             # "hvor meget vejer man på Mars?" – no weight said: how much it shows, with an example

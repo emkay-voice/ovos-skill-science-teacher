@@ -1,0 +1,7 @@
+# The electromagnet: what makes it stronger (grade 5), and weaker and switched off (grade 6).
+- id: stronger
+  grade: g5
+  params: {forms: [stronger]}
+- id: on_and_off
+  grade: g6
+  params: {forms: [stronger, weaker, "off"]}

@@ -467,3 +467,15 @@ def test_review_sheet_and_mark():
     assert review.mark("da-DK", r, "A teacher", ["exp_ice_race_title"]) == 1
     assert "exp_ice_race_title" not in review.sheet("da-DK", r, ["experiments"])
     assert "da-DK/exp_ice_race_title" not in review.left(r)
+
+
+@pytest.mark.parametrize("lang,said,data,answer", [
+    ("da-DK", "hvad er den samlede modstand af 6 ohm og 3 ohm i parallel", {"layout": "parallel", "r1": 6, "r2": 3}, 2),
+    ("en-US", "what is the total resistance of 4 ohms and 2 ohms in series", {"layout": "series", "r1": 4, "r2": 2}, 6),
+    ("da-DK", "hvad er strømmen, når 12 volt går gennem 4 ohm og 2 ohm i serie",
+     {"layout": "series", "r1": 4, "r2": 2, "u": 12}, 2),
+])
+def test_circuit_homework(lang, said, data, answer):
+    found = homework.circuit(said, lang, voc(lang))
+    assert found == data
+    assert next(e for e in ENGINES if e.id == "circuits").problem_for(found).answer == answer

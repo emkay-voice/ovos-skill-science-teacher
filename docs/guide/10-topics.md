@@ -848,6 +848,104 @@ Every topic is taught the same way – I show you, we do one together, you pract
 ![](boards/sound-deep-0.svg) ![](boards/sound-deep-1.svg)
 
 
+## 19. Series and parallel circuits
+
+*Two lamps can be connected in two ways. In series they sit one after the other on the same wire: the same current goes through both, and if one breaks, the other goes out too. In parallel each lamp has its own wire to the battery: if one breaks, the other stays lit – that's how the lights in a house are wired.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| lamps | grade 4 | forms: broken |
+| series | grade 7 | forms: series, broken |
+| parallel | grade 8 | forms: parallel |
+| current | grade 8 | forms: series_current |
+| everything | grade 9 | forms: series, parallel, series_current; units |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Series and parallel circuits, here we go, Ida!  
+> **Emkay:** Two lamps can be connected in two ways. In series they sit one after the other on the same wire: the same current goes through both, and if one breaks, the other goes out too. In parallel each lamp has its own wire to the battery: if one breaks, the other stays lit – that's how the lights in a house are wired.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** Two resistors of 6 ohm and 12 ohm are connected in parallel. What is the total resistance?  
+> **Emkay:** In parallel the current has two ways, so it gets easier – the total is smaller than either. For two resistors: the product divided by the sum.  
+> **Emkay:** The product: 6 times 12 is 72.  
+> **Emkay:** The sum: 6 plus 12 is 18.  
+> **Emkay:** 72 divided by 18 is 4 ohm.  
+> **Emkay:** The total resistance is 4 ohm.  
+> **Emkay:** Now you help me with this one.  
+> **Emkay:** Two resistors of 30 ohm and 6 ohm are connected in parallel. What is the total resistance?  
+> **Emkay:** In parallel the current has two ways, so it gets easier – the total is smaller than either. For two resistors: the product divided by the sum.  
+> **Emkay:** What is 30 times 6?  
+> *Learner:* 180  
+> **Emkay:** Right.  
+> **Emkay:** The product: 30 times 6 is 180.  
+> **Emkay:** What is 30 plus 6?  
+> *Learner:* 72  
+> **Emkay:** Let's look at it together:  
+> **Emkay:** The sum: 30 plus 6 is 36.  
+> **Emkay:** What is 180 divided by 36?  
+> *Learner:* 5  
+> **Emkay:** Yes!  
+> **Emkay:** 180 divided by 36 is 5 ohm.  
+> **Emkay:** And the answer is?  
+> *Learner:* 5  
+> **Emkay:** Right! It's 5.  
+> **Emkay:** Now you try on your own. 2 of them.  
+> **Emkay:** Two resistors of 6 ohm and 3 ohm are connected in parallel. What is the total resistance?  
+> *Learner:* 2  
+> **Emkay:** Exactly!  
+> **Emkay:** And another.  
+> **Emkay:** Two resistors of 8 ohm and 8 ohm are connected in parallel. What is the total resistance?  
+> *Learner:* 4  
+> **Emkay:** That's it!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Thanks for today!  
+
+**On the screen:**
+
+![](boards/circuits-parallel-0.svg) ![](boards/circuits-parallel-1.svg)
+
+
+## 20. Electromagnets
+
+*Wind a wire round an iron nail and send a current through it, and the nail becomes a magnet – an electromagnet. Switch the current off, and it lets go. It gets stronger with more turns of wire, more current, and an iron core. Electromagnets lift scrap cars, ring doorbells and turn every electric motor.*
+
+| Level | Grade | What is asked |
+|---|---|---|
+| stronger | grade 5 | forms: stronger |
+| on and off | grade 6 | forms: stronger, weaker, off |
+
+**A lesson, as it goes** (the learner's second answer is wrong on purpose):
+
+> **Emkay:** Electromagnets, here we go, Ida!  
+> **Emkay:** Wind a wire round an iron nail and send a current through it, and the nail becomes a magnet – an electromagnet. Switch the current off, and it lets go. It gets stronger with more turns of wire, more current, and an iron core. Electromagnets lift scrap cars, ring doorbells and turn every electric motor.  
+> **Emkay:** Let me show you one first.  
+> **Emkay:** Which electromagnet is stronger: one with more current, or one with less current?  
+> **Emkay:** The current is what makes the magnetism, so more current makes a stronger magnet.  
+> **Emkay:** The one with more current is stronger.  
+> **Emkay:** The next one we'll do together.  
+> **Emkay:** An electromagnet holds some paper clips. You switch the current off. Does it still hold them, or does it let go?  
+> *Learner:* it lets go  
+> **Emkay:** Well done, it lets go is right.  
+> **Emkay:** Your turn! Here come 2.  
+> **Emkay:** Which electromagnet is weaker: one wound round an iron nail, or the same wire with nothing inside?  
+> *Learner:* 1  
+> **Emkay:** Hmm, not that one.  
+> **Emkay:** More turns, more current and an iron core all make it stronger.  
+> **Emkay:** What do you think now?  
+> *Learner:* nothing inside  
+> **Emkay:** That's it – nothing inside. Well done.  
+> **Emkay:** Number 2.  
+> **Emkay:** Which electromagnet is stronger: one with more turns of wire, or one with fewer turns?  
+> *Learner:* more turns  
+> **Emkay:** Correct!  
+> **Emkay:** You got 2 out of 2 right, Ida.  
+> **Emkay:** Nicely done. Bye for now!  
+
+**On the screen:**
+
+![](boards/electromagnet-on_and_off-0.svg) ![](boards/electromagnet-on_and_off-1.svg)
+
+
 ## Typical mistakes
 
 When an answer is wrong in a way we know, the teacher says what probably happened instead of just "no":
@@ -997,3 +1095,20 @@ When an answer is wrong in a way we know, the teacher says what probably happene
 **Deep and high sounds:**
 
 - **Mixes up deep and high**
+
+**Series and parallel circuits:**
+
+- **Adds resistances in parallel**
+- **Mixes up series and parallel**
+- **Forgets to divide by the sum**
+- **Multiplies resistances in series**
+- **Multiplies voltage and resistance**
+- **Uses only one resistor**
+- **Uses the parallel rule in series**
+- **Forgets the unit**
+- **Wrong unit**
+
+**Electromagnets:**
+
+- **Thinks it stays a magnet when switched off**
+- **Mixes up stronger and weaker**

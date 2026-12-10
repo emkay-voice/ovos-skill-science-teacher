@@ -55,6 +55,11 @@ into the other twelve (see [Languages](#languages)):
   and boiling), light and shadow (does light go through baking paper? which
   side is the shadow on?), and deep and high sounds. Float or sink starts in
   2nd grade.
+- **Series and parallel** – from 4th grade: one lamp breaks, does the other
+  go out? From 7th grade the total resistance in series and in parallel
+  (product over sum), and the current through two resistors in series.
+- **Electromagnets** – from 5th grade: what makes one stronger, and what
+  happens when the current is switched off.
 - **Thirteen experiments at home** – the jumping pepper, the lid and the paper,
   the kitchen scale, the red cabbage, the fridge magnet, the cup upside down,
   ice cubes with salt, the rainbow in a glass, the ruler seesaw, the book
@@ -64,8 +69,8 @@ into the other twelve (see [Languages](#languages)):
   law, voltage, current, resistance, power, mass and weight, gravity, static
   electricity, falling, the atom, elements, the periodic table, density, acids
   and bases, pH, magnetism, temperature, energy, pressure, the vacuum, light, sound, waves, speed,
-  friction, the lever, Newton's laws, radioactivity, solid-liquid-gas, shadows and
-  why the sky is blue. **"Explain it simpler"** and **"more technical"** always
+  friction, the lever, Newton's laws, radioactivity, solid-liquid-gas, shadows,
+  why the sky is blue, series and parallel circuits and the electromagnet. **"Explain it simpler"** and **"more technical"** always
   work – teacher-core's levels and commands, shared with the other teachers.
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
@@ -92,6 +97,7 @@ you practise.
 - "How far away is the lightning if the thunder comes after 9 seconds?", "what is the speed if I drive 120 kilometres in 2 hours?", "hvor hurtigt falder en sten efter 3 sekunder?"
 - "Teach me levers", "what is friction?", "hvad er radioaktivitet?"
 - "What is colder, the fridge or the freezer?", "er damp en gas?", "does light go through baking paper?", "hvorfor er himlen blå?"
+- "What is the current when 12 volts go through 4 ohms and 2 ohms in series?", "hvad er en elektromagnet?"
 - "How much is left of 800 grams after 3 half-lives?", "what is the wavelength of a 170 hertz note?"
 - "Let's do an experiment", "let's do the experiment with the pepper", "lad os lave forsøget med rødkål"
 - "Show me all the physics examples"

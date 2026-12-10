@@ -250,6 +250,22 @@ Every idea is explained at three levels, with a picture in your head. The teache
 
 **Technical.** It is Rayleigh scattering: light scattered by molecules much smaller than its wavelength is scattered in proportion to one over the wavelength to the fourth power. Blue light at about 450 nanometres is scattered about four times as much as red at about 700. Violet is scattered even more, but the Sun sends out less of it and our eyes are less sensitive to it, so the sky looks blue. Clouds are white because water drops are big enough to scatter all colours equally.
 
+## Series and parallel
+
+**Simple.** A circuit is a round trip for the current: out of the battery, through the lamp and back. Two lamps in a row – in series – go out together if one breaks. Two lamps side by side – in parallel – each have their own way, so one can break and the other stays lit.
+
+**Normal.** In series the same current goes through every part, and the resistances add up: R = R₁ + R₂. The voltage is shared between them, so two lamps in series glow more weakly. In parallel every part gets the whole voltage, the currents add up, and the total resistance is smaller than the smallest one. The sockets in a house are in parallel, so switching off one lamp doesn't switch off the rest.
+
+**Technical.** In parallel the conductances add up: 1/R = 1/R₁ + 1/R₂, which for two gives R = R₁ · R₂ : (R₁ + R₂). Kirchhoff's laws hold in every circuit: the currents into a junction equal the currents out of it, and the voltages round any closed loop add up to zero. A short circuit is a parallel path with almost no resistance, so a very large current flows – that's why fuses are there.
+
+## The electromagnet
+
+**Simple.** An electromagnet is a magnet you can switch on and off. You wind a wire round an iron nail and send electricity through it – then the nail can pick up paper clips. Switch it off, and they fall.
+
+**Normal.** A current in a wire makes a magnetic field round it. Wind the wire into a coil and the fields add up; put iron inside and the iron becomes a magnet too. More turns, more current and an iron core make it stronger, and turning the current the other way swaps north and south. Electromagnets are in cranes, doorbells, loudspeakers and every electric motor.
+
+**Technical.** The magnetic field inside a long coil is B = μ · n · I, where n is the number of turns per metre, I the current and μ the permeability of the core – for iron hundreds to thousands of times that of air. Oersted found in 1820 that a current moves a compass needle. An electric motor uses the force between electromagnets and permanent magnets, with the current switched round each half turn; a generator does the opposite and turns motion into current.
+
 ## The picture in your head
 
 Ohm's law is drawn as water in a pipe while it is said:

@@ -43,6 +43,8 @@ g2:
     kind: practical
     activity: activity_pepper_spoon
 g4:
+  - goal: lamps_in_a_row
+    practise: [circuits/lamps]
   - goal: the_seesaw
     practise: [lever/seesaw]
   - goal: seesaw_with_a_ruler
@@ -62,6 +64,8 @@ g4:
     kind: practical
     activity: activity_scale_press
 g5:
+  - goal: electromagnets
+    practise: [electromagnet/stronger]
   - goal: thunder_and_lightning
     practise: [waves/thunder]
   - goal: speed
@@ -84,6 +88,8 @@ g5:
   - goal: gravity_on_other_worlds
     practise: [planet_weight/moon_and_mars]
 g6:
+  - goal: switching_magnets_on_and_off
+    practise: [electromagnet/on_and_off]
   - goal: time_and_distance
     practise: [motion/time_and_distance]
   - goal: elements
@@ -93,6 +99,8 @@ g6:
   - goal: mass_and_weight
     practise: [planet_weight/giants, planet_weight/every_world]
 g7:
+  - goal: resistors_in_series
+    practise: [circuits/series]
   - goal: where_to_sit
     practise: [lever/where_to_sit]
   - goal: speed_distance_time
@@ -112,6 +120,10 @@ g7:
   - goal: ohms_law
     practise: [ohms_law/current, ohms_law/voltage]
 g8:
+  - goal: resistors_in_parallel
+    practise: [circuits/parallel]
+  - goal: current_in_series
+    practise: [circuits/current]
   - goal: wave_speed
     practise: [waves/wave_speed]
   - goal: metres_per_second

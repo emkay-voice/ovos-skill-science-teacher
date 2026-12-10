@@ -26,6 +26,7 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 4
 
+- series and parallel circuits (lamps)
 - levers and the seesaw (seesaw)
 - *Do the experiment with the ruler seesaw: say "let's do the experiment with the ruler".*
 - *Do the experiment with the book and the towel: say "let's do the experiment with the book".*
@@ -36,6 +37,7 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 5
 
+- electromagnets (stronger)
 - waves and sound (thunder)
 - speed and motion (speed)
 - *Do the experiment with the rainbow in a glass: say "let's do the experiment with the rainbow".*
@@ -48,6 +50,7 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 6
 
+- electromagnets (on and off)
 - speed and motion (time and distance)
 - the periodic table (first names), the periodic table (metals and gases)
 - the pH scale (in the kitchen)
@@ -55,6 +58,7 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 7
 
+- series and parallel circuits (series)
 - levers and the seesaw (where to sit)
 - speed and motion (all three)
 - temperature (kelvin), temperature (both ways)
@@ -67,6 +71,8 @@ Our own reading of what a science lesson can cover, grade by grade, on teacher-c
 
 ## Grade 8
 
+- series and parallel circuits (parallel)
+- series and parallel circuits (current)
 - waves and sound (wave speed)
 - speed and motion (metres per second)
 - levers and the seesaw (crowbar)

@@ -36,14 +36,15 @@ LANG = "en-US"
 PREFIX = {"ohms_law": "oh_", "planet_weight": "pw_", "periodic_table": "pt_", "density": "dn_", "ph_scale": "ph_",
           "temperature": "tc_", "energy": "en_", "pressure": "pr_", "magnetism": "mg_",
           "waves": "wv_", "motion": "mo_", "lever": "lv_", "newton": "nw_", "half_life": "hl_",
-          "hot_cold": "hc_", "states": "st_", "light": "li_", "sound": "so_"}
+          "hot_cold": "hc_", "states": "st_", "light": "li_", "sound": "so_",
+          "circuits": "cc_", "electromagnet": "em_"}
 #: the topics in the guide, and the level whose lesson is shown
 SHOWN = [("ohms_law", "with_units"), ("planet_weight", "moon_and_mars"), ("periodic_table", "protons"),
          ("density", "float_or_sink"), ("ph_scale", "more_acidic"), ("temperature", "fahrenheit"),
          ("energy", "minutes"), ("pressure", "with_the_air"), ("magnetism", "what_sticks"),
          ("waves", "thunder"), ("motion", "all_three"), ("lever", "where_to_sit"), ("newton", "falling"),
          ("half_life", "years"), ("hot_cold", "warmer"), ("states", "melting_and_freezing"), ("light", "shadows"),
-         ("sound", "deep")]
+         ("sound", "deep"), ("circuits", "parallel"), ("electromagnet", "on_and_off")]
 GENERATED = ["10-topics.md", "11-curriculum-map.md", "12-explanations.md", "13-experiments.md",
              "14-data-and-sources.md", "15-questions.md"]
 
@@ -195,7 +196,7 @@ def topics_page():
         out += ["", f"**{cap(line('topic_' + e.id))}:**", ""]
         for k in names:
             m = k[len("mistake_name_"):]
-            if m.startswith(PREFIX[e.id]) or (m in ("forgot_unit", "wrong_unit") and e.id in ("ohms_law", "planet_weight", "density", "temperature", "energy", "pressure", "waves", "motion", "lever", "newton")):
+            if m.startswith(PREFIX[e.id]) or (m in ("forgot_unit", "wrong_unit") and e.id in ("ohms_law", "planet_weight", "density", "temperature", "energy", "pressure", "waves", "motion", "lever", "newton", "circuits")):
                 out.append(f"- **{line(k)}**")
     return "\n".join(out)
 
@@ -326,7 +327,8 @@ def questions_page():
              "On a seesaw 30 kilograms sit 2 metres out, where must 40 kilograms sit?",
              "How much is left of 800 grams after 3 half-lives?", "What is colder, the fridge or the freezer?",
              "Is steam a gas?", "Does light go through baking paper?", "Which sounds deeper, a big drum or a small drum?",
-             "Why is the sky blue?"]
+             "Why is the sky blue?", "What is the total resistance of 6 ohms and 3 ohms in parallel?",
+             "What is the current when 12 volts go through 4 ohms and 2 ohms in series?", "What is an electromagnet?"]
     out = ["# Questions it answers", "", "Asked of the assistant at any time – not only in a lesson – the science "
            "teacher answers these through OpenVoiceOS' common query, before Wikipedia and the like, with the same "
            "lines the lessons say, and then offers more: to show how it's worked out, an experiment, or a lesson. "

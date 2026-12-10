@@ -3,7 +3,9 @@
 A new kind of problem = a new module here with an ``Engine`` subclass, its
 levels in ``curriculum/levels/<id>.yaml`` and its texts in ``locale/``.
 """
+from .circuits import Circuits
 from .density import Density
+from .electromagnet import Electromagnet
 from .energy import Energy
 from .half_life import HalfLife
 from .hot_cold import HotCold
@@ -26,4 +28,4 @@ from .waves import Waves
 def all_engines():
     return [PlanetWeight(), OhmsLaw(), PeriodicTable(), Density(), PhScale(), Temperature(), Energy(), Pressure(),
             Magnetism(), Waves(), Motion(), Lever(), Newton(), HalfLife(),
-            HotCold(), States(), Light(), Sound()]
+            HotCold(), States(), Light(), Sound(), Circuits(), Electromagnet()]

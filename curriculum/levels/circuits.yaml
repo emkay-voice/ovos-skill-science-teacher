@@ -1,0 +1,17 @@
+# Two lamps or resistors in series and in parallel: which goes out (grade 4),
+# the total resistance (grades 7–8), and the current in series (grade 8).
+- id: lamps
+  grade: g4
+  params: {forms: [broken]}
+- id: series
+  grade: g7
+  params: {forms: [series, broken]}
+- id: parallel
+  grade: g8
+  params: {forms: [parallel]}
+- id: current
+  grade: g8
+  params: {forms: [series_current]}
+- id: everything
+  grade: g9
+  params: {forms: [series, parallel, series_current], units: true}

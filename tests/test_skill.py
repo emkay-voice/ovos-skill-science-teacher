@@ -160,7 +160,10 @@ def test_motion_answered_in_the_pipeline(skill, monkeypatch):
 def test_little_ones_answered_in_the_pipeline(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
     assert skill.answer_question("hvad er varmest, en kop kakao eller badevand")["answer"] == "En kop kakao er varmest."
-    assert skill.answer_question("er damp en gas")["answer"] == "Damp er en gas."
+    steam = skill.answer_question("er damp en gas")
+    assert steam["answer"] == "Damp er en gas."
+    # nothing to work out: an experiment that shows it, not "shall I show you how to work it out?"
+    assert steam["offer"] == "offer_experiment" and steam["experiment"] == "ice_race" and "problem" not in steam
     assert skill.answer_question("hvorfor er himlen blå")["concept"] == "sky_blue"
     assert skill.answer_question("hvad er en skygge")["experiment"] == "shadow_torch"
     assert skill.answer_question("hvor meget er der tilbage af 800 gram efter 3 halveringstider")["answer"] == \
@@ -170,3 +173,11 @@ def test_little_ones_answered_in_the_pipeline(skill, monkeypatch):
         "Light goes through baking paper: a little."
     assert skill.answer_question("which sounds deeper, a big drum or a small drum")["answer"] == \
         "A big drum sounds deeper."
+
+
+def test_circuits_answered_in_the_pipeline(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    # two resistors: not Ohm's law with only one of them
+    a = skill.answer_question("hvad er strømmen, når 12 volt går gennem 4 ohm og 2 ohm i serie")
+    assert a["engine"] == "circuits" and a["answer"] == "Strømmen er 2 ampere."
+    assert skill.answer_question("hvad er en elektromagnet")["concept"] == "electromagnet"

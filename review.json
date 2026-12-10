@@ -55,6 +55,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -64,6 +84,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -328,6 +376,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -731,6 +803,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -752,6 +836,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -1051,11 +1147,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -1767,11 +1871,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -1967,7 +2091,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -2403,6 +2535,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -2412,6 +2572,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -2511,6 +2679,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -2520,6 +2716,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -3051,6 +3255,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -3060,6 +3284,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -3451,6 +3703,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -3476,6 +3768,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -4031,7 +4339,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -4263,6 +4579,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -4275,7 +4595,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -4291,7 +4627,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -4332,6 +4680,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -4595,11 +4951,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -4871,6 +5235,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -4884,6 +5252,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -5111,6 +5483,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -5135,6 +5511,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -5148,6 +5528,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -5172,6 +5556,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -5207,7 +5599,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -5335,11 +5739,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -5427,7 +5839,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -5720,6 +6140,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -5729,6 +6169,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -5993,6 +6461,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -6396,6 +6888,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -6417,6 +6921,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -6716,11 +7232,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -7432,11 +7956,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -7632,7 +8176,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -8068,6 +8620,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -8077,6 +8657,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -8176,6 +8764,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -8185,6 +8801,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -8716,6 +9340,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -8725,6 +9369,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -9116,6 +9788,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -9141,6 +9853,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -9696,7 +10424,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -9928,6 +10664,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -9940,7 +10680,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -9956,7 +10712,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -9997,6 +10765,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -10260,11 +11036,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -10536,6 +11320,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -10549,6 +11337,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -10776,6 +11568,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -10800,6 +11596,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -10813,6 +11613,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -10837,6 +11641,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -10872,7 +11684,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -11000,11 +11824,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -11092,7 +11924,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -11385,6 +12225,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -11394,6 +12254,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -11658,6 +12546,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -12061,6 +12973,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -12082,6 +13006,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -12381,11 +13317,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -13097,11 +14041,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -13297,7 +14261,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -13733,6 +14705,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -13742,6 +14742,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -13841,6 +14849,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -13850,6 +14886,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -14381,6 +15425,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -14390,6 +15454,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -14781,6 +15873,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -14806,6 +15938,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -15361,7 +16509,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -15593,6 +16749,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -15605,7 +16765,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -15621,7 +16797,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -15662,6 +16850,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -15925,11 +17121,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -16201,6 +17405,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -16214,6 +17422,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -16441,6 +17653,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -16465,6 +17681,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -16478,6 +17698,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -16502,6 +17726,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -16537,7 +17769,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -16665,11 +17909,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -16757,7 +18009,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -17050,6 +18310,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -17059,6 +18339,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -17323,6 +18631,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -17726,6 +19058,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -17747,6 +19091,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -18046,11 +19402,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -18762,11 +20126,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -18962,7 +20346,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -19398,6 +20790,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -19407,6 +20827,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -19506,6 +20934,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -19515,6 +20971,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -20046,6 +21510,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -20055,6 +21539,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -20446,6 +21958,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -20471,6 +22023,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -21026,7 +22594,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -21258,6 +22834,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -21270,7 +22850,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -21286,7 +22882,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -21327,6 +22935,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -21590,11 +23206,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -21866,6 +23490,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -21879,6 +23507,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -22106,6 +23738,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -22130,6 +23766,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -22143,6 +23783,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -22167,6 +23811,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -22202,7 +23854,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -22330,11 +23994,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -22422,7 +24094,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -22715,6 +24395,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -22724,6 +24424,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -22988,6 +24716,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -23391,6 +25143,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -23412,6 +25176,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -23711,11 +25487,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -24427,11 +26211,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -24627,7 +26431,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -25063,6 +26875,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -25072,6 +26912,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -25171,6 +27019,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -25180,6 +27056,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -25711,6 +27595,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -25720,6 +27624,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -26111,6 +28043,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -26136,6 +28108,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -26691,7 +28679,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -26923,6 +28919,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -26935,7 +28935,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -26951,7 +28967,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -26992,6 +29020,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -27255,11 +29291,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -27531,6 +29575,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -27544,6 +29592,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -27771,6 +29823,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -27795,6 +29851,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -27808,6 +29868,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -27832,6 +29896,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -27867,7 +29939,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -27995,11 +30079,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -28087,7 +30179,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -28380,6 +30480,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -28389,6 +30509,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -28653,6 +30801,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -29056,6 +31228,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -29077,6 +31261,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -29376,11 +31572,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -30092,11 +32296,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -30292,7 +32516,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -30728,6 +32960,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -30737,6 +32997,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -30836,6 +33104,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -30845,6 +33141,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -31376,6 +33680,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -31385,6 +33709,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -31776,6 +34128,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -31801,6 +34193,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -32356,7 +34764,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -32588,6 +35004,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -32600,7 +35020,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -32616,7 +35052,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -32657,6 +35105,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -32920,11 +35376,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -33196,6 +35660,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -33209,6 +35677,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -33436,6 +35908,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -33460,6 +35936,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -33473,6 +35953,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -33497,6 +35981,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -33532,7 +36024,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -33660,11 +36164,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -33752,7 +36264,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -34045,6 +36565,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -34054,6 +36594,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -34318,6 +36886,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -34721,6 +37313,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -34742,6 +37346,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -35041,11 +37657,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -35757,11 +38381,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -35957,7 +38601,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -36393,6 +39045,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -36402,6 +39082,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -36501,6 +39189,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -36510,6 +39226,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -37041,6 +39765,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -37050,6 +39794,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -37441,6 +40213,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -37466,6 +40278,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -38021,7 +40849,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -38253,6 +41089,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -38265,7 +41105,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -38281,7 +41137,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -38322,6 +41190,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -38585,11 +41461,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -38861,6 +41745,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -38874,6 +41762,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -39101,6 +41993,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -39125,6 +42021,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -39138,6 +42038,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -39162,6 +42066,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -39197,7 +42109,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -39325,11 +42249,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -39417,7 +42349,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -39710,6 +42650,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -39719,6 +42679,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -39983,6 +42971,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -40386,6 +43398,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -40407,6 +43431,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -40706,11 +43742,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -41422,11 +44466,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -41622,7 +44686,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -42058,6 +45130,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -42067,6 +45167,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -42166,6 +45274,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -42175,6 +45311,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -42706,6 +45850,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -42715,6 +45879,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -43106,6 +46298,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -43131,6 +46363,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -43686,7 +46934,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -43918,6 +47174,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -43930,7 +47190,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -43946,7 +47222,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -43987,6 +47275,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -44250,11 +47546,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -44526,6 +47830,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -44539,6 +47847,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -44766,6 +48078,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -44790,6 +48106,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -44803,6 +48123,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -44827,6 +48151,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -44862,7 +48194,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -44990,11 +48334,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -45082,7 +48434,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -45375,6 +48735,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -45384,6 +48764,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -45648,6 +49056,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -46051,6 +49483,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -46072,6 +49516,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -46371,11 +49827,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -47087,11 +50551,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -47287,7 +50771,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -47723,6 +51215,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -47732,6 +51252,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -47831,6 +51359,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -47840,6 +51396,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -48371,6 +51935,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -48380,6 +51964,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -48771,6 +52383,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -48796,6 +52448,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -49351,7 +53019,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -49583,6 +53259,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -49595,7 +53275,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -49611,7 +53307,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -49652,6 +53360,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -49915,11 +53631,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -50191,6 +53915,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -50204,6 +53932,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -50431,6 +54163,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -50455,6 +54191,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -50468,6 +54208,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -50492,6 +54236,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -50527,7 +54279,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -50655,11 +54419,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -50747,7 +54519,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -51040,6 +54820,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -51049,6 +54849,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -51313,6 +55141,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -51716,6 +55568,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -51737,6 +55601,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -52036,11 +55912,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -52752,11 +56636,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -52952,7 +56856,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -53388,6 +57300,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -53397,6 +57337,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -53496,6 +57444,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -53505,6 +57481,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -54036,6 +58020,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -54045,6 +58049,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -54436,6 +58468,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -54461,6 +58533,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -55016,7 +59104,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -55248,6 +59344,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -55260,7 +59360,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -55276,7 +59392,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -55317,6 +59445,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -55580,11 +59716,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -55856,6 +60000,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -55869,6 +60017,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -56096,6 +60248,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -56120,6 +60276,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -56133,6 +60293,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -56157,6 +60321,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -56192,7 +60364,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -56320,11 +60504,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -56412,7 +60604,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -56705,6 +60905,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -56714,6 +60934,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -56978,6 +61226,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -57381,6 +61653,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -57402,6 +61686,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -57701,11 +61997,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -58417,11 +62721,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -58617,7 +62941,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -59053,6 +63385,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -59062,6 +63422,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -59161,6 +63529,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -59170,6 +63566,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -59701,6 +64105,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -59710,6 +64134,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -60101,6 +64553,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -60126,6 +64618,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -60681,7 +65189,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -60913,6 +65429,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -60925,7 +65445,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -60941,7 +65477,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -60982,6 +65530,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -61245,11 +65801,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -61521,6 +66085,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -61534,6 +66102,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -61761,6 +66333,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -61785,6 +66361,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -61798,6 +66378,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -61822,6 +66406,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -61857,7 +66449,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -61985,11 +66589,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -62077,7 +66689,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -62370,6 +66990,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -62379,6 +67019,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -62643,6 +67311,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -63046,6 +67738,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -63067,6 +67771,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -63366,11 +68082,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -64082,11 +68806,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -64282,7 +69026,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -64718,6 +69470,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -64727,6 +69507,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -64826,6 +69614,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -64835,6 +69651,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -65366,6 +70190,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -65375,6 +70219,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -65766,6 +70638,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -65791,6 +70703,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -66346,7 +71274,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -66578,6 +71514,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -66590,7 +71530,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -66606,7 +71562,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -66647,6 +71615,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -66910,11 +71886,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -67186,6 +72170,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -67199,6 +72187,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -67426,6 +72418,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -67450,6 +72446,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -67463,6 +72463,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -67487,6 +72491,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -67522,7 +72534,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -67650,11 +72674,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -67742,7 +72774,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -68035,6 +73075,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -68044,6 +73104,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -68308,6 +73396,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -68711,6 +73823,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -68732,6 +73856,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -69031,11 +74167,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -69747,11 +74891,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -69947,7 +75111,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -70383,6 +75555,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -70392,6 +75592,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -70491,6 +75699,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -70500,6 +75736,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -71031,6 +76275,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -71040,6 +76304,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -71431,6 +76723,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -71456,6 +76788,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -72011,7 +77359,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -72243,6 +77599,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -72255,7 +77615,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -72271,7 +77647,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -72312,6 +77700,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -72575,11 +77971,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -72851,6 +78255,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -72864,6 +78272,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -73091,6 +78503,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -73115,6 +78531,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -73128,6 +78548,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -73152,6 +78576,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -73187,7 +78619,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -73315,11 +78759,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -73407,7 +78859,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -73700,6 +79160,26 @@
     "by": null,
     "date": null
    },
+   "answer_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "answer_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "answer_dn_compute": {
     "by": null,
     "date": null
@@ -73709,6 +79189,34 @@
     "date": null
    },
    "answer_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_off": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "answer_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -73973,6 +79481,30 @@
     "date": null
    },
    "answer_wv_wavelength": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "ask_cc_total": {
     "by": null,
     "date": null
    },
@@ -74376,6 +79908,18 @@
     "by": null,
     "date": null
    },
+   "concept_circuits_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_circuits_technical": {
+    "by": null,
+    "date": null
+   },
    "concept_current_normal": {
     "by": null,
     "date": null
@@ -74397,6 +79941,18 @@
     "date": null
    },
    "concept_density_technical": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_normal": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_simple": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet_technical": {
     "by": null,
     "date": null
    },
@@ -74696,11 +80252,19 @@
     "by": null,
     "date": null
    },
+   "concept_title_circuits": {
+    "by": null,
+    "date": null
+   },
    "concept_title_current": {
     "by": null,
     "date": null
    },
    "concept_title_density": {
+    "by": null,
+    "date": null
+   },
+   "concept_title_electromagnet": {
     "by": null,
     "date": null
    },
@@ -75412,11 +80976,31 @@
     "by": null,
     "date": null
    },
+   "hint_cc_broken": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "hint_cc_series": {
+    "by": null,
+    "date": null
+   },
    "hint_dn_triangle": {
     "by": null,
     "date": null
    },
    "hint_dn_water": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_off": {
+    "by": null,
+    "date": null
+   },
+   "hint_em_stronger": {
     "by": null,
     "date": null
    },
@@ -75612,7 +81196,15 @@
     "by": null,
     "date": null
    },
+   "intro_circuits": {
+    "by": null,
+    "date": null
+   },
    "intro_density": {
+    "by": null,
+    "date": null
+   },
+   "intro_electromagnet": {
     "by": null,
     "date": null
    },
@@ -76048,6 +81640,34 @@
     "by": null,
     "date": null
    },
+   "mistake_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -76057,6 +81677,14 @@
     "date": null
    },
    "mistake_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_em_swapped": {
     "by": null,
     "date": null
    },
@@ -76156,6 +81784,34 @@
     "by": null,
     "date": null
    },
+   "mistake_name_cc_added": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_broken_swapped": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_forgot_divide": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_multiplied_u": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_one_resistor": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_cc_used_parallel": {
+    "by": null,
+    "date": null
+   },
    "mistake_name_dn_float_upside_down": {
     "by": null,
     "date": null
@@ -76165,6 +81821,14 @@
     "date": null
    },
    "mistake_name_dn_upside_down": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_off_stays": {
+    "by": null,
+    "date": null
+   },
+   "mistake_name_em_swapped": {
     "by": null,
     "date": null
    },
@@ -76696,6 +82360,26 @@
     "by": null,
     "date": null
    },
+   "q_cc_broken_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_broken_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series": {
+    "by": null,
+    "date": null
+   },
+   "q_cc_series_current": {
+    "by": null,
+    "date": null
+   },
    "q_dn_compute": {
     "by": null,
     "date": null
@@ -76705,6 +82389,34 @@
     "date": null
    },
    "q_dn_material": {
+    "by": null,
+    "date": null
+   },
+   "q_em_off": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_stronger_turns": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_core": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_current": {
+    "by": null,
+    "date": null
+   },
+   "q_em_weaker_turns": {
     "by": null,
     "date": null
    },
@@ -77096,6 +82808,46 @@
     "by": null,
     "date": null
    },
+   "step_cc_broken_parallel_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_broken_series_why": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_current": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_calc_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_product": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_parallel": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_rule_series": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_sum": {
+    "by": null,
+    "date": null
+   },
+   "step_cc_total": {
+    "by": null,
+    "date": null
+   },
    "step_dn_calc": {
     "by": null,
     "date": null
@@ -77121,6 +82873,22 @@
     "date": null
    },
    "step_dn_rule": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_core": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_current": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_off": {
+    "by": null,
+    "date": null
+   },
+   "step_em_why_turns": {
     "by": null,
     "date": null
    },
@@ -77676,7 +83444,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits": {
+    "by": null,
+    "date": null
+   },
    "topic_density": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet": {
     "by": null,
     "date": null
    },
@@ -77908,6 +83684,10 @@
     "by": null,
     "date": null
    },
+   "word_fewer_turns": {
+    "by": null,
+    "date": null
+   },
    "word_floats": {
     "by": null,
     "date": null
@@ -77920,7 +83700,23 @@
     "by": null,
     "date": null
    },
+   "word_goes_out": {
+    "by": null,
+    "date": null
+   },
+   "word_iron_core": {
+    "by": null,
+    "date": null
+   },
    "word_left": {
+    "by": null,
+    "date": null
+   },
+   "word_less_current": {
+    "by": null,
+    "date": null
+   },
+   "word_lets_go": {
     "by": null,
     "date": null
    },
@@ -77936,7 +83732,19 @@
     "by": null,
     "date": null
    },
+   "word_more_current": {
+    "by": null,
+    "date": null
+   },
+   "word_more_turns": {
+    "by": null,
+    "date": null
+   },
    "word_neutral": {
+    "by": null,
+    "date": null
+   },
+   "word_no_core": {
     "by": null,
     "date": null
    },
@@ -77977,6 +83785,14 @@
     "date": null
    },
    "word_south": {
+    "by": null,
+    "date": null
+   },
+   "word_stays_lit": {
+    "by": null,
+    "date": null
+   },
+   "word_still_holds": {
     "by": null,
     "date": null
    },
@@ -78240,11 +84056,19 @@
     "by": null,
     "date": null
    },
+   "concept_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "concept_current.voc": {
     "by": null,
     "date": null
    },
    "concept_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "concept_electromagnet.voc": {
     "by": null,
     "date": null
    },
@@ -78516,6 +84340,10 @@
     "by": null,
     "date": null
    },
+   "find_parallel.voc": {
+    "by": null,
+    "date": null
+   },
    "find_ph.voc": {
     "by": null,
     "date": null
@@ -78529,6 +84357,10 @@
     "date": null
    },
    "find_r.voc": {
+    "by": null,
+    "date": null
+   },
+   "find_series.voc": {
     "by": null,
     "date": null
    },
@@ -78756,6 +84588,10 @@
     "by": null,
     "date": null
    },
+   "opt_fewer_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_floats.voc": {
     "by": null,
     "date": null
@@ -78780,6 +84616,10 @@
     "by": null,
     "date": null
    },
+   "opt_goes_out.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_green.voc": {
     "by": null,
     "date": null
@@ -78793,6 +84633,10 @@
     "date": null
    },
    "opt_in_hand.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_iron_core.voc": {
     "by": null,
     "date": null
    },
@@ -78817,6 +84661,14 @@
     "date": null
    },
    "opt_less.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_less_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_lets_go.voc": {
     "by": null,
     "date": null
    },
@@ -78852,7 +84704,19 @@
     "by": null,
     "date": null
    },
+   "opt_more_current.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_more_turns.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_neutral.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_no_core.voc": {
     "by": null,
     "date": null
    },
@@ -78980,11 +84844,19 @@
     "by": null,
     "date": null
    },
+   "opt_stays_lit.voc": {
+    "by": null,
+    "date": null
+   },
    "opt_steam.voc": {
     "by": null,
     "date": null
    },
    "opt_sticks.voc": {
+    "by": null,
+    "date": null
+   },
+   "opt_still_holds.voc": {
     "by": null,
     "date": null
    },
@@ -79072,7 +84944,15 @@
     "by": null,
     "date": null
    },
+   "topic_circuits.voc": {
+    "by": null,
+    "date": null
+   },
    "topic_density.voc": {
+    "by": null,
+    "date": null
+   },
+   "topic_electromagnet.voc": {
     "by": null,
     "date": null
    },

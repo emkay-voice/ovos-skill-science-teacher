@@ -46,6 +46,8 @@ So far it has:
 - **Half-life** – from 9th grade: halving again and again.
 - **For the youngest, from 1st grade** – hot and cold, solid, liquid and
   gas, light and shadow, and deep and high sounds.
+- **Series and parallel** – which lamp goes out, and the total resistance.
+- **Electromagnets** – what makes one stronger, and switching it off.
 - **Thirteen experiments at home** – the jumping pepper, the lid and the paper,
   the kitchen scale, the red cabbage, the fridge magnet, the cup upside down,
   ice cubes with salt, the rainbow in a glass, the ruler seesaw, the book

@@ -398,3 +398,25 @@ def item_question(utterance: str, phrases, ids, find: str):
         return None
     items = _items_said(utterance, phrases, ids)
     return {"item": items[0]} if items else None
+
+
+def circuit(utterance: str, lang: str, phrases):
+    """{"layout", "r1", "r2"} for "what is the total resistance of 6 ohm and 3 ohm in parallel?",
+    with "u" for "what is the current when 12 volts go through 4 ohm and 2 ohm in series?" – or None."""
+    layout = "parallel" if said(utterance, phrases, "find_parallel") else \
+        "series" if said(utterance, phrases, "find_series") else None
+    if not layout:
+        return None
+    ohms, volts = [], []
+    for value, symbol in measures(utterance, lang, phrases):
+        base_value, base = to_base(value, symbol)
+        if base == "Ω":
+            ohms.append(base_value)
+        elif base == "V":
+            volts.append(base_value)
+    if len(ohms) != 2:
+        return None
+    found = {"layout": layout, "r1": ohms[0], "r2": ohms[1]}
+    if volts and layout == "series":
+        found["u"] = volts[0]
+    return found
