@@ -13,6 +13,14 @@ and English are machine-translated, and say so here.
 
     python tools/review.py           # add new texts, drop gone ones, keep every review given
     python tools/review.py --check   # exit 1 if review.json is out of date (the tests do this)
+    python tools/review.py --sheet da-DK experiments > review-da.md
+                                     # the texts not reviewed yet, to read through – with the
+                                     # English beside them for a machine-translated language
+    python tools/review.py --mark da-DK "Name" experiments
+                                     # those texts reviewed by Name today (or name the texts: KEY …)
+
+The parts are ``explanations`` (concept_*), ``experiments`` (exp_*, q_exp_*,
+activity_*, kitchen_*) and ``lessons`` (everything else); ``all`` is every text.
 
 A final release needs every text reviewed: the publish workflow's
 ``reviewed`` job refuses a tag without a/b/rc before that. Alphas may go out,
@@ -21,6 +29,7 @@ the Emkay store.
 """
 import json
 import sys
+from datetime import date
 from os import listdir
 from os.path import dirname, isdir, join
 
@@ -67,6 +76,62 @@ def left(review: dict) -> list:
             for name, state in part["texts"].items() if not (state.get("by") and state.get("date"))]
 
 
+PARTS = {"explanations": ("concept_",), "experiments": ("exp_", "q_exp_", "activity_", "kitchen_")}
+
+
+def part_of(name: str) -> str:
+    for part, prefixes in PARTS.items():
+        if name.startswith(prefixes):
+            return part
+    return "lessons"
+
+
+def chosen(lang: str, review: dict, which: list) -> list:
+    """The texts of a language named in ``which``: a part ("experiments", "all") or the texts' own names."""
+    texts = review[lang]["texts"]
+    if which in (["all"], []):
+        return list(texts)
+    if len(which) == 1 and which[0] in (*PARTS, "lessons"):
+        return [n for n in texts if part_of(n) == which[0]]
+    unknown = [n for n in which if n not in texts]
+    if unknown:
+        sys.exit(f"{lang} has no text {', '.join(unknown)}")
+    return which
+
+
+def _text(lang: str, name: str) -> str:
+    path = join(LOCALE, lang, "teacher.json")
+    with open(path, encoding="utf-8") as f:
+        texts = json.load(f)
+    if name in texts:
+        return " / ".join(texts[name])
+    with open(join(LOCALE, lang, name), encoding="utf-8") as f:
+        return " / ".join(ln.strip() for ln in f if ln.strip())
+
+
+def sheet(lang: str, review: dict, which: list) -> str:
+    """A checklist of the texts not reviewed yet, to read through and correct."""
+    beside = review[lang]["_machine_translated"]
+    out = [f"# Review: {lang} – {' '.join(which) or 'all'}", "",
+           "Tick a text when it is right, or write how it should be. Machine-translated: the English is beside it."
+           if beside else "Tick a text when it is right, or write how it should be.", ""]
+    for name in chosen(lang, review, which):
+        state = review[lang]["texts"][name]
+        if state.get("by") and state.get("date"):
+            continue
+        out.append(f"- [ ] `{name}`: {_text(lang, name)}")
+        if beside:
+            out.append(f"  - en-US: {_text('en-US', name)}")
+    return "\n".join(out) + "\n"
+
+
+def mark(lang: str, review: dict, by: str, which: list) -> int:
+    names = chosen(lang, review, which)
+    for name in names:
+        review[lang]["texts"][name] = {"by": by, "date": date.today().isoformat()}
+    return len(names)
+
+
 def load() -> dict:
     try:
         with open(PATH, encoding="utf-8") as f:
@@ -80,6 +145,13 @@ if __name__ == "__main__":
     new = build(old)
     if "--check" in sys.argv:
         sys.exit(0 if new == old else "review.json is out of date: run python tools/review.py")
+    if "--sheet" in sys.argv:
+        k = sys.argv.index("--sheet")
+        sys.stdout.write(sheet(sys.argv[k + 1], new, sys.argv[k + 2:]))
+        sys.exit(0)
+    if "--mark" in sys.argv:
+        k = sys.argv.index("--mark")
+        print(f"{mark(sys.argv[k + 1], new, sys.argv[k + 2], sys.argv[k + 3:])} texts marked as reviewed")
     with open(PATH, "w", encoding="utf-8") as f:
         json.dump(new, f, ensure_ascii=False, indent=1)
         f.write("\n")

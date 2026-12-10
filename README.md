@@ -189,6 +189,11 @@ the language. A final release is blocked until every text in every language is
 reviewed – the publish workflow's `reviewed` job. Until then it goes out only
 as alphas (`v0.1.0aN`).
 
+Reviewing needs no code: `python tools/review.py --sheet <lang> <part>` makes a
+checklist of the texts not reviewed yet (with the English beside a
+machine-translated language), and `--mark <lang> "Name" <part>` records the
+review – see [the guide](https://github.com/emkay-voice/ovos-skill-science-teacher/blob/main/docs/guide/20-review-privacy-languages.md).
+
 ## Languages
 
 Danish and English are written by hand. Swedish, Norwegian, German, French,

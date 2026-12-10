@@ -12,6 +12,21 @@ this guide, PyPI, the control panel and the Emkay store.
 I'd like to ask physics and chemistry teachers to read the explanations and
 experiments through – the experiments most of all, since they are done at home.
 
+### How to review
+
+You don't need to know any code. I make a checklist of the texts you are
+reviewing and send it to you; you tick what is right and write how the rest
+should be:
+
+    python tools/review.py --sheet da-DK experiments > review-da-experiments.md
+
+The parts are `explanations` (every idea at its three levels), `experiments`
+(what to do at home, and why it happens) and `lessons` (the questions, steps
+and answers). In a machine-translated language the English stands beside every
+text. When it comes back, I correct the texts and mark them as reviewed by you:
+
+    python tools/review.py --mark da-DK "Your name" experiments
+
 ## Privacy
 
 Everything happens on the device: the problems, the texts, the drawings and

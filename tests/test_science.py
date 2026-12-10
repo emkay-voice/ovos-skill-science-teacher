@@ -453,3 +453,17 @@ def test_little_ones_homework():
     # never two things the youngest can't tell apart without a thermometer
     from ovos_skill_science_teacher.engines.hot_cold import pairs
     assert ("bath_water", "your_body") not in pairs()
+
+
+def test_review_sheet_and_mark():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("review", join(ROOT, "tools", "review.py"))
+    review = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(review)
+    r = review.build(review.load())
+    assert "`exp_ice_race_title`" in review.sheet("sv-SE", r, ["experiments"])
+    assert "en-US: The ice cube race" in review.sheet("sv-SE", r, ["experiments"])
+    assert "concept_" not in review.sheet("da-DK", r, ["experiments"])
+    assert review.mark("da-DK", r, "A teacher", ["exp_ice_race_title"]) == 1
+    assert "exp_ice_race_title" not in review.sheet("da-DK", r, ["experiments"])
+    assert "da-DK/exp_ice_race_title" not in review.left(r)
