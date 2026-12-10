@@ -103,7 +103,7 @@ def _atom(out, e, d, done, cx=650, cy=280):
                 colour = plain.AMBER if asked == "e" and not done else plain.ACCENT
                 out.append(f'<circle cx="{cx + r * cos(a):.1f}" cy="{cy + r * sin(a):.1f}" r="8" fill="{colour}"/>')
             r += 38
-    e_text = str(z) if asked != "e" or done else "?"
+    e_text = str(z) if asked not in ("e", "p") or done else "?"      # as many electrons as protons
     out.append(_text(cx + 220, cy - 160 if z <= 20 else cy + 110, f"e⁻ {e_text}", 28,
                      plain.AMBER if e_text == "?" else plain.ACCENT, "end", bold=True))
 
