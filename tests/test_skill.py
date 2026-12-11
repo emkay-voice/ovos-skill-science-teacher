@@ -164,7 +164,7 @@ def test_little_ones_answered_in_the_pipeline(skill, monkeypatch):
     assert steam.said == "Damp er en gas."
     # nothing to work out: an experiment that shows it, not "shall I show you how to work it out?"
     assert steam.offer == "offer_experiment" and steam.offer_data["experiment"] == "ice_race" and steam.then != "example"
-    assert skill.answer_question("hvorfor er himlen blå").kind.split(":")[1] == "sky_blue"
+    assert skill.answer_question("hvorfor er himlen blå").concept == "sky_blue"
     assert skill.answer_question("hvad er en skygge").offer_data["experiment"] == "shadow_torch"
     assert skill.answer_question("hvor meget er der tilbage af 800 gram efter 3 halveringstider").said == \
         "Der er 100 gram tilbage."
@@ -180,7 +180,7 @@ def test_circuits_answered_in_the_pipeline(skill, monkeypatch):
     # two resistors: not Ohm's law with only one of them
     a = skill.answer_question("hvad er strømmen, når 12 volt går gennem 4 ohm og 2 ohm i serie")
     assert a.offer_data["engine"] == "circuits" and a.said == "Strømmen er 2 ampere."
-    assert skill.answer_question("hvad er en elektromagnet").kind.split(":")[1] == "electromagnet"
+    assert skill.answer_question("hvad er en elektromagnet").concept == "electromagnet"
 
 
 def test_reactions_answered_in_the_pipeline(skill, monkeypatch):
@@ -198,6 +198,6 @@ def test_an_answered_concept_is_what_simpler_is_about(skill, monkeypatch):
     a = skill.answer_question("hvad er spænding")
     assert len(a.lines) > 1 and a.drawing == {"kind": "picture", "name": "water_pipe"}
     skill.handle_question_action(Message("question:action", {"skill_id": skill.skill_id,
-                                                             "callback_data": {"kind": "own", **a.to_data()}}))
+                                                             "callback_data": skill.prepared(a).to_data()}))
     assert skill._explained[0] == "voltage"
     assert any(b and b.get("drawing") == {"kind": "picture", "name": "water_pipe"} for b in skill.boards)

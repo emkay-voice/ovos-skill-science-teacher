@@ -19,7 +19,7 @@ from ovos_teacher_core.answer import Answer
 from ovos_teacher_core.engine import CHOICE, Problem
 from ovos_teacher_core.explain import sentences
 from ovos_teacher_core.grades import GRADE_IDS
-from ovos_teacher_core.lesson import Homework, Lesson
+from ovos_teacher_core.lesson import Homework
 from ovos_teacher_core.skill import TeacherSkill
 from ovos_teacher_core.speech import Renderer
 from ovos_utils import classproperty
@@ -167,8 +167,8 @@ class ScienceTeacherSkill(TeacherSkill):
         if name:
             # the explanation at the learner's level, sentence by sentence, with its picture beside it
             level = self.explain_level()
-            a = Answer(r.pair("concept_title_" + name)[1], conf=0.85, kind=f"concept:{name}:{level}",
-                       drawing=self.concept_drawings.get(name))
+            a = Answer(r.pair("concept_title_" + name)[1], conf=0.85, drawing=self.concept_drawings.get(name))
+            a.concept, a.level = name, level          # "explain it simpler" is about it afterwards
             for sentence in sentences(r.line(f"concept_{name}_{level}")):
                 a.add(sentence)
             return self._offer(a, experiment_for(name), explain.CONCEPTS.get(name))
@@ -176,23 +176,11 @@ class ScienceTeacherSkill(TeacherSkill):
 
     def _offer(self, a: Answer, experiment, eid) -> Answer:
         """An experiment that shows it, or else a lesson in the topic."""
-        r = self._teacher().renderer
         if experiment:
             a.offer, a.then, a.offer_data = "offer_experiment", "experiment", {"experiment": experiment}
-        elif eid in self.engines:
-            # emkay-voice/ovos-teacher-core#60: core could offer the lesson itself
-            a.offer, a.then = "qa_offer_lesson", "lesson"
-            a.offer_data = {"topic": r.line("topic_" + eid) if r.has("topic_" + eid) else eid, "eid": eid}
+        else:
+            a.lesson = eid          # teacher-core offers "shall we practise it?" and runs then_lesson
         return a
-
-    def handle_question_action(self, message):
-        # emkay-voice/ovos-teacher-core#62: "explain it simpler" after an answer about a concept
-        data = (message.data or {}).get("callback_data") or {}
-        kind = data.get("answer_kind") or ""
-        if message.data.get("skill_id") == self.skill_id and kind.startswith("concept:"):
-            _, concept, level = kind.split(":")
-            self.remember_explained(concept, level)
-        super().handle_question_action(message)
 
     def then_example(self, data):
         """"Yes, show me how": the problem worked through, as homework."""
@@ -202,12 +190,6 @@ class ScienceTeacherSkill(TeacherSkill):
 
     def then_experiment(self, data):
         self._experiment((data.get("offer_data") or {}).get("experiment"))
-
-    def then_lesson(self, data):
-        eid = (data.get("offer_data") or {}).get("eid")
-        learner = self._learner() if eid in self.engines else None
-        if learner:
-            self.run(Lesson(self._teacher(), learner, eid))
 
     def handle_concept(self, message):
         # "hvad er Ohms lov?", "forklar spænding": with its picture, then an offer
